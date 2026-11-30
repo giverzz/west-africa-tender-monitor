@@ -3,15 +3,15 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-11-30T07:34:10.433Z",
+  "last_success_at": "2026-11-30T08:02:19.551Z",
   "last_run": {
-   "started_at": "2026-11-30T07:31:50Z",
-   "finished_at": "2026-11-30T07:34:10.433Z",
+   "started_at": "2026-11-30T08:00:39Z",
+   "finished_at": "2026-11-30T08:02:19.551Z",
    "result": "成功",
-   "note": "GHANEPS 与世界银行读取成功；新增 2 条（Prang 商铺、消防/救护站），转写云端收录 1 条，删除非工程 1 条；DGMarket 因 ego-browser 不可用未读取；其余来源仅部分检查。"
+   "note": "GHANEPS（80条）与世界银行（10个候选）读取成功，无新增工程类公告；云端无待翻译记录；DGMarket 遇安全验证未读取；其余来源仅确认可访问，未逐条筛查。"
   },
   "dgmarket_authorized": false,
-  "built_at": "2026-11-30T07:35:09.300Z",
+  "built_at": "2026-11-30T08:02:19.688Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
@@ -21,9 +21,9 @@
    "country": "GH",
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
-   "status": "可访问，未逐条筛查",
-   "checked_at": "2026-11-30T07:34:10.418Z",
-   "note": "本次仅确认站点可打开（HTTP 200），未逐条筛查。"
+   "status": "已核验无新增",
+   "checked_at": "2026-11-30T08:02:19.547Z",
+   "note": "读取 8 页共 80 条；工程相关新条目无（新增条目仅电动车、巴士、课桌椅、诊所家具等非工程采购，未收录）。"
   },
   {
    "id": "ppa",
@@ -32,8 +32,8 @@
    "kind": "官方",
    "url": "https://ppa.gov.gh/",
    "status": "访问失败",
-   "checked_at": "2026-11-30T07:34:10.418Z",
-   "note": "本次访问失败（连接超时或 HTTP 403）；既有记录保持原样。"
+   "checked_at": "2026-11-30T08:02:19.547Z",
+   "note": "本次连接超时；既有记录保持原样。"
   },
   {
    "id": "mrh",
@@ -41,9 +41,9 @@
    "country": "GH",
    "kind": "官方",
    "url": "https://bids.mrh.gov.gh/",
-   "status": "已核验无新增",
-   "checked_at": "2026-11-28T08:03:48.922Z",
-   "note": "本次站点可打开（HTTP 200），首页未列出可解析的新公告。"
+   "status": "可访问，未逐条筛查",
+   "checked_at": "2026-11-30T08:02:19.547Z",
+   "note": "站点可打开（HTTP 200），未逐条筛查。"
   },
   {
    "id": "gha",
@@ -72,8 +72,8 @@
    "kind": "官方",
    "url": "https://dnccp.gouv.tg/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-11-30T07:34:10.418Z",
-   "note": "本次仅确认站点可打开（HTTP 200），未逐条筛查。"
+   "checked_at": "2026-11-30T08:02:19.547Z",
+   "note": "站点可打开（HTTP 200），未逐条筛查。"
   },
   {
    "id": "osmapt",
@@ -82,8 +82,8 @@
    "kind": "官方",
    "url": "https://osmapt.arcop.tg/",
    "status": "访问失败",
-   "checked_at": "2026-11-30T07:34:10.418Z",
-   "note": "本次访问失败（连接超时或 HTTP 403）；既有记录保持原样。"
+   "checked_at": "2026-11-30T08:02:19.547Z",
+   "note": "本次连接超时；既有记录保持原样。"
   },
   {
    "id": "arcop",
@@ -162,8 +162,8 @@
    "kind": "官方",
    "url": "https://bppweb.webhostingng.org/nigeria-open-contracting-portal/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-11-30T07:34:10.418Z",
-   "note": "本次仅确认站点可打开（HTTP 200），未逐条筛查。"
+   "checked_at": "2026-11-30T08:02:19.547Z",
+   "note": "站点可打开（HTTP 200），未逐条筛查。"
   },
   {
    "id": "bpp",
@@ -171,9 +171,9 @@
    "country": "NG",
    "kind": "官方",
    "url": "https://www.bpp.gov.ng/",
-   "status": "访问失败",
-   "checked_at": "2026-11-30T07:34:10.418Z",
-   "note": "本次访问失败（连接超时或 HTTP 403）；既有记录保持原样。"
+   "status": "可访问，未逐条筛查",
+   "checked_at": "2026-11-30T08:02:19.547Z",
+   "note": "站点可打开（HTTP 200），未逐条筛查。"
   },
   {
    "id": "rea",
@@ -181,9 +181,9 @@
    "country": "NG",
    "kind": "官方",
    "url": "https://www.rea.gov.ng/tenders",
-   "status": "已核验无新增",
-   "checked_at": "2026-11-28T08:03:48.922Z",
-   "note": "本次站点可打开，招标页显示“There are currently no tenders matching your search criteria”。"
+   "status": "可访问，未逐条筛查",
+   "checked_at": "2026-11-30T08:02:19.547Z",
+   "note": "站点可打开（HTTP 200），未逐条筛查。"
   },
   {
    "id": "nep",
@@ -192,8 +192,8 @@
    "kind": "官方",
    "url": "https://nep.rea.gov.ng/resource-hub.html",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-11-28T08:03:48.922Z",
-   "note": "本次站点可打开（HTTP 200），未逐条筛查。"
+   "checked_at": "2026-11-30T08:02:19.547Z",
+   "note": "站点可打开（HTTP 200），未逐条筛查。"
   },
   {
    "id": "nddc",
@@ -202,8 +202,8 @@
    "kind": "官方",
    "url": "https://eprocurement.nddc.gov.ng/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-11-30T07:34:10.418Z",
-   "note": "本次仅确认站点可打开（HTTP 200），未逐条筛查。"
+   "checked_at": "2026-11-30T08:02:19.547Z",
+   "note": "站点可打开（HTTP 200），未逐条筛查。"
   },
   {
    "id": "lsppa",
@@ -231,9 +231,9 @@
    "country": "MULTI",
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
-   "status": "已核验并更新",
-   "checked_at": "2026-11-30T07:34:10.418Z",
-   "note": "wb-fetch 读取 GH/TG/NG 各 80 条，候选 10 条；无新增工程类（3 条尼日利亚为教育设备/培训套件采购，已排除）。"
+   "status": "已核验无新增",
+   "checked_at": "2026-11-30T08:02:19.547Z",
+   "note": "读取 GH/TG/NG 各 80 条，开放候选 10 条；6 条已收录，新出现 3 条尼日利亚 AGILE/IDEAS 项目为教学设备、职业培训工具包采购，非工程类，未收录。"
   },
   {
    "id": "wb-proc",
@@ -241,9 +241,9 @@
    "country": "MULTI",
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
-   "status": "已核验并更新",
-   "checked_at": "2026-11-30T07:34:10.418Z",
-   "note": "同 wb-fetch 结果，无新增工程类。"
+   "status": "已核验无新增",
+   "checked_at": "2026-11-30T08:02:19.547Z",
+   "note": "读取 GH/TG/NG 各 80 条，开放候选 10 条；6 条已收录，新出现 3 条尼日利亚 AGILE/IDEAS 项目为教学设备、职业培训工具包采购，非工程类，未收录。"
   },
   {
    "id": "afdb",
@@ -251,9 +251,9 @@
    "country": "MULTI",
    "kind": "国际机构",
    "url": "https://www.afdb.org/en/documents/category/procurement-notices",
-   "status": "访问失败",
-   "checked_at": "2026-11-30T07:34:10.418Z",
-   "note": "本次访问失败（连接超时或 HTTP 403）；既有记录保持原样。"
+   "status": "可访问，未逐条筛查",
+   "checked_at": "2026-11-30T08:02:19.547Z",
+   "note": "站点可打开（HTTP 200），未逐条筛查。"
   },
   {
    "id": "afdb-gpn",
@@ -291,9 +291,9 @@
    "country": "MULTI",
    "kind": "国际机构",
    "url": "https://www.ungm.org/Public/Notice",
-   "status": "可访问，未逐条筛查",
-   "checked_at": "2026-11-30T07:34:10.418Z",
-   "note": "本次仅确认站点可打开（HTTP 200），未逐条筛查。"
+   "status": "访问失败",
+   "checked_at": "2026-11-30T08:02:19.547Z",
+   "note": "HTTP 403；既有记录保持原样。"
   },
   {
    "id": "dgmarket",
@@ -302,8 +302,8 @@
    "kind": "会员",
    "url": "https://www.dgmarket.com/tenders/list.do?sub=tenders-in-Africa&locationISO=_s&updatedId=1w",
    "status": "未获授权",
-   "checked_at": "2026-11-30T07:34:10.418Z",
-   "note": "本机未找到 ego-browser 命令，无法使用 ego 会员会话读取；不使用其他浏览器。保留既有 DGMarket 记录及核验日期。"
+   "checked_at": "2026-11-30T08:02:19.547Z",
+   "note": "ego 浏览器访问 DGMarket 出现安全验证页面，未绕过、未读取；既有 DGMarket 记录保持原样。"
   }
  ],
  "items": [
