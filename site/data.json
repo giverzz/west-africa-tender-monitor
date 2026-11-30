@@ -11,7 +11,7 @@
    "note": "GHANEPS 与世界银行读取成功；新增 2 条（Prang 商铺、消防/救护站），转写云端收录 1 条，删除非工程 1 条；DGMarket 因 ego-browser 不可用未读取；其余来源仅部分检查。"
   },
   "dgmarket_authorized": false,
-  "built_at": "2026-11-30T07:34:10.688Z",
+  "built_at": "2026-11-30T07:35:09.300Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
