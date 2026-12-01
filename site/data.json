@@ -12,7 +12,7 @@
    "note": "GHANEPS 与世界银行读取成功；新增 0、删除 1（非工程自动收录）、刷新核验 52；DGMarket 遇安全验证未读取；PPA/OSMAPT/CEET 无响应、AfDB 403；其余站点仅确认可访问。"
   },
   "dgmarket_authorized": false,
-  "built_at": "2026-12-01T08:09:03.063Z",
+  "built_at": "2026-12-01T08:10:02.999Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
