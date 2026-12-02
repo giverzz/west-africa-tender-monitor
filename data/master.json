@@ -3,13 +3,13 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-02T04:51:34.862Z",
+  "last_success_at": "2026-12-02T08:36:16.091Z",
   "last_run": {
-   "started_at": "2026-12-02T04:51:15Z",
-   "finished_at": "2026-12-02T04:51:34.862Z",
+   "started_at": "2026-12-02T08:34:37Z",
+   "finished_at": "2026-12-02T08:36:16.091Z",
    "result": "成功",
-   "runner": "GitHub Actions 云端",
-   "note": "云端更新：GHANEPS 新增 1、世界银行新增 2；DGMarket 与其他来源由本机任务读取。"
+   "runner": "本机任务",
+   "note": "GHANEPS、世界银行已读取；翻译复核 2 条，排除 1 条非工程记录；DGMarket 遇安全验证未读取；PPA、OSMAPT、AfDB 访问失败。"
   },
   "dgmarket_authorized": false
  },
@@ -21,8 +21,8 @@
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
    "status": "已核验并更新",
-   "checked_at": "2026-12-02T04:51:34.862Z",
-   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 1 条工程类招标，刷新 45 条既有记录核验日期。"
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 读取 80 行，新增项 1 条为家具采购（Nungua 诊所陈设），非工程，已排除"
   },
   {
    "id": "ppa",
@@ -31,8 +31,8 @@
    "kind": "官方",
    "url": "https://ppa.gov.gh/",
    "status": "访问失败",
-   "checked_at": "2026-12-01T08:09:02.920Z",
-   "note": "本次请求 25 秒内无响应，既有记录保持原样。"
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 连接失败（无响应）"
   },
   {
    "id": "mrh",
@@ -41,8 +41,8 @@
    "kind": "官方",
    "url": "https://bids.mrh.gov.gh/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-01T08:09:02.920Z",
-   "note": "本次站点可打开（HTTP 200），首页未列出可解析的公告条目。"
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 本机 HTTP 可访问，未逐条筛查"
   },
   {
    "id": "gha",
@@ -71,8 +71,8 @@
    "kind": "官方",
    "url": "https://dnccp.gouv.tg/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-01T08:09:02.920Z",
-   "note": "本次站点可打开（HTTP 200），首页仅见 2026 年采购计划（PPM）文件与周报，未逐条筛查。"
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 本机 HTTP 可访问，未逐条筛查"
   },
   {
    "id": "osmapt",
@@ -81,8 +81,8 @@
    "kind": "官方",
    "url": "https://osmapt.arcop.tg/",
    "status": "访问失败",
-   "checked_at": "2026-12-01T08:09:02.920Z",
-   "note": "本次请求 25 秒内无响应，既有记录保持原样。"
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 连接失败（无响应）"
   },
   {
    "id": "arcop",
@@ -130,9 +130,9 @@
    "country": "TG",
    "kind": "官方",
    "url": "https://www.ceet.tg/tg/?cat=15",
-   "status": "访问失败",
-   "checked_at": "2026-12-01T08:09:02.920Z",
-   "note": "本次请求 25 秒内无响应，既有记录保持原样。"
+   "status": "可访问，未逐条筛查",
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 本机 HTTP 可访问，未逐条筛查"
   },
   {
    "id": "at2er",
@@ -150,9 +150,9 @@
    "country": "TG",
    "kind": "辅助",
    "url": "https://intercom.tg/opportunites/appels-d-offres",
-   "status": "已核验无新增",
-   "checked_at": "2026-12-01T08:09:02.920Z",
-   "note": "本次读取列表：CEET Lomé B 电厂 HTA 开关柜更换（AOI 017，11-09 已截止）、CEET 路灯材料（仅限多哥青年/女性企业的货物采购）、AT2ER 光伏与 PRIMA-TOGO 路网咨询等均为旧公告，无新增。"
+   "status": "可访问，未逐条筛查",
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 本机 HTTP 可访问，未逐条筛查"
   },
   {
    "id": "nocopo",
@@ -161,8 +161,8 @@
    "kind": "官方",
    "url": "https://bppweb.webhostingng.org/nigeria-open-contracting-portal/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-01T08:09:02.920Z",
-   "note": "本次站点可打开（HTTP 200），页面未含可解析的工程公告条目，未逐条筛查。"
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 本机 HTTP 可访问，未逐条筛查"
   },
   {
    "id": "bpp",
@@ -171,8 +171,8 @@
    "kind": "官方",
    "url": "https://www.bpp.gov.ng/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-01T08:09:02.920Z",
-   "note": "本次站点可打开（HTTP 200），页面未含可解析的工程公告条目，未逐条筛查。"
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 本机 HTTP 可访问，未逐条筛查"
   },
   {
    "id": "rea",
@@ -180,9 +180,9 @@
    "country": "NG",
    "kind": "官方",
    "url": "https://www.rea.gov.ng/tenders",
-   "status": "已核验无新增",
-   "checked_at": "2026-12-01T08:09:02.920Z",
-   "note": "本次招标页显示“There are currently no tenders matching your search criteria”。"
+   "status": "可访问，未逐条筛查",
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 本机 HTTP 可访问，未逐条筛查"
   },
   {
    "id": "nep",
@@ -191,8 +191,8 @@
    "kind": "官方",
    "url": "https://nep.rea.gov.ng/resource-hub.html",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-01T08:09:02.920Z",
-   "note": "本次站点可打开（HTTP 200），页面未含可解析的工程公告条目，未逐条筛查。"
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 本机 HTTP 可访问，未逐条筛查"
   },
   {
    "id": "nddc",
@@ -201,8 +201,8 @@
    "kind": "官方",
    "url": "https://eprocurement.nddc.gov.ng/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-01T08:09:02.920Z",
-   "note": "本次站点返回极简页面（HTTP 200，约 0.8 KB，脚本渲染），未逐条筛查。"
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 本机 HTTP 可访问，未逐条筛查"
   },
   {
    "id": "lsppa",
@@ -231,8 +231,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
    "status": "已核验并更新",
-   "checked_at": "2026-12-02T04:51:34.862Z",
-   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 11 条，自动新增 2 条。"
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 候选 11 条；新增 2 条工程类（已翻译）；另 2 条为IT/设备供应，已排除"
   },
   {
    "id": "wb-proc",
@@ -241,8 +241,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
    "status": "已核验并更新",
-   "checked_at": "2026-12-02T04:51:34.862Z",
-   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 11 条，自动新增 2 条。"
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 同上"
   },
   {
    "id": "afdb",
@@ -251,8 +251,8 @@
    "kind": "国际机构",
    "url": "https://www.afdb.org/en/documents/category/procurement-notices",
    "status": "访问失败",
-   "checked_at": "2026-12-01T08:09:02.920Z",
-   "note": "本次请求返回 HTTP 403（拒绝自动访问），既有记录保持原样。"
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 返回 HTTP 403"
   },
   {
    "id": "afdb-gpn",
@@ -261,8 +261,8 @@
    "kind": "国际机构",
    "url": "https://www.afdb.org/en/documents/category/general-procurement-notices",
    "status": "访问失败",
-   "checked_at": "2026-12-01T08:09:02.920Z",
-   "note": "本次请求返回 HTTP 403（拒绝自动访问），既有记录保持原样。"
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 返回 HTTP 403"
   },
   {
    "id": "wapp",
@@ -291,8 +291,8 @@
    "kind": "国际机构",
    "url": "https://www.ungm.org/Public/Notice",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-01T08:09:02.920Z",
-   "note": "本次公告列表页可打开（HTTP 200），列表为脚本加载，未逐条筛查；既有 UNGM 记录保持原样。"
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 本机 HTTP 可访问，未逐条筛查"
   },
   {
    "id": "dgmarket",
@@ -301,8 +301,8 @@
    "kind": "会员",
    "url": "https://www.dgmarket.com/tenders/list.do?sub=tenders-in-Africa&locationISO=_s&updatedId=1w",
    "status": "未获授权",
-   "checked_at": "2026-12-01T08:09:02.920Z",
-   "note": "ego 浏览器打开 DGMarket 时显示安全验证页面，未读取（不绕过验证、不输入账号密码）；既有 DGMarket 记录及其核验日期保持不变。"
+   "checked_at": "2026-12-02T08:36:16.091Z",
+   "note": "2026-12-02 DGMarket 显示安全验证页面，未读取、未绕过；保留既有记录"
   }
  ],
  "items": [
@@ -4273,67 +4273,29 @@
    "status": "开放中"
   },
   {
-   "location": "",
-   "ref_no": "",
-   "amount": "未披露",
-   "dgmarket_url": "",
-   "dgmarket": false,
-   "funder": "",
-   "conditions": "",
-   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "云端自动收录，中文标题与工程范围待人工复核；金额未披露。",
-   "verified_at": "2026-12-02",
-   "terminal_at": null,
-   "added_at": "2026-12-02T04:51:34.862Z",
-   "auto_ingested": true,
-   "id": "88733ab19167",
-   "title": "Furnishing of Nungua Poly Clinic（中文标题待翻译）",
-   "title_original": "Furnishing of Nungua Poly Clinic",
-   "country": "GH",
-   "sectors": [
-    "建筑基础设施"
-   ],
-   "sector_raw": "自动分类",
-   "entity": "KROWOR MUNICIPAL ASSEMBLY",
-   "scope": "Furnishing of Nungua Poly Clinic",
-   "stage": "正式招标",
-   "stage_note": "National Competitive Tendering",
-   "published_at": "2026-11-26 13:01",
-   "deadline": "2026-12-15 08:17",
-   "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4107045",
-   "origin": "GHANEPS",
-   "origin_type": "政府官方",
-   "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "2026-12-02 GHANEPS 官方列表读取",
-   "status": "开放中"
-  },
-  {
-   "location": "",
+   "location": "尼日尔州（Niger State）",
    "ref_no": "NG-NIGER STATE SPIN-581263-CS-QCBS",
    "amount": "未披露",
    "dgmarket_url": "",
    "dgmarket": false,
    "funder": "世界银行（项目 P179684）",
    "conditions": "",
-   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "云端自动收录，中文标题待复核；截止时刻以公告正文为准（未提取到）",
+   "action": "提交意向书（EOI），准备公司资质与同类监理业绩；截止前核对公告正文。",
+   "risk": "意向征集阶段，仅为短名单入围；截止时刻以公告正文为准（官方列表 12:00）。",
    "verified_at": "2026-12-02",
    "terminal_at": null,
    "added_at": "2026-12-02T04:51:34.862Z",
-   "auto_ingested": true,
    "id": "f28f2a6d75c1",
-   "title": "Consultancy services for design review and construction supervision for the Rabbah irrigation Scheme modernization（中文标题待翻译）",
+   "title": "Rabbah灌溉工程现代化设计复核与施工监理咨询服务",
    "title_original": "Consultancy services for design review and construction supervision for the Rabbah irrigation Scheme modernization",
    "country": "NG",
    "sectors": [
-    "电力电气",
     "水利灌溉",
-    "建筑基础设施",
     "工程咨询"
    ],
    "sector_raw": "自动分类",
    "entity": "Niger State SPIN",
-   "scope": "No. 1 Pam Alamba Street, off Mandela, Minna, Niger State, Nigeria | 09054544448, 09033300337 | nigerspinpiu@gmail.com REQUEST FOR EXPRESSIONS OF INTEREST (CONSULTING SERVICES - FIRMS SELECTION) FEDERAL REPUBLIC OF NIGERIA SUSTAINABLE POWER AND IRRIGATION FOR NIGERIA (SPIN) PROJECT NIGER STATE SPIN PROJECT IMPLEMENTATION UNIT (SPIU) Credit No.: IDA-76370 Consultancy Services for Design Review and C",
+   "scope": "世行SPIN项目：Rabbah灌溉工程现代化的设计复核与施工监理咨询（咨询公司遴选，QCBS）。",
    "stage": "意向征集",
    "stage_note": "Request for Expression of Interest；Quality And Cost-Based Selection",
    "published_at": "2026-11-30",
@@ -4342,34 +4304,32 @@
    "origin": "世界银行",
    "origin_type": "国际机构官方",
    "discovery": "世界银行采购公告 API（云端自动收录）",
-   "verified_note": "2026-12-02 世界银行 API 读取",
+   "verified_note": "2026-12-02 本机核对世界银行公告并补全中文信息",
    "status": "开放中"
   },
   {
-   "location": "",
+   "location": "尼日利亚凯比州（Kebbi State）",
    "ref_no": "NG-KEBBI STATE-582651-CW-RFB",
    "amount": "未披露",
    "dgmarket_url": "",
    "dgmarket": false,
    "funder": "世界银行（项目 P170664）",
    "conditions": "",
-   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "云端自动收录，中文标题待复核；截止时刻以公告正文为准（on or before 12:00pm (local time) Wednesday December 30th, 2026）",
+   "action": "下载招标文件，核对各标段资格要求（业绩、财务、保函）与工程量，评估是否联合体投标。",
+   "risk": "截止时间 2026-12-30 12:00（当地时间，WAT）；以公告正文为准。",
    "verified_at": "2026-12-02",
    "terminal_at": null,
    "added_at": "2026-12-02T04:51:34.862Z",
-   "auto_ingested": true,
    "id": "638d5ed34e4b",
-   "title": "Construction of 23 Secondary Schools, including (4 Nos) Junior Secondary Schools and (19 Nos) Senior Secondary Schools, Lots 1- 4 in Kebbi State.（中文标题待翻译）",
+   "title": "凯比州23所中学建设（含4所初中、19所高中，分1-4标段）",
    "title_original": "Construction of 23 Secondary Schools, including (4 Nos) Junior Secondary Schools and (19 Nos) Senior Secondary Schools, Lots 1- 4 in Kebbi State.",
    "country": "NG",
    "sectors": [
-    "电力电气",
     "建筑基础设施"
    ],
    "sector_raw": "自动分类",
    "entity": "Kebbi State AGILE",
-   "scope": "FEDERAL REPUBLIC OF NIGERIA KEBBI STATE GOVERNMENT MINISTRY FOR BASIC AND SECONDARY EDUCATION Specific procurement notice Invitation for Bids (One-Envelope Bidding Process) Country: Nigeria Project: Kebbi State Adolescent Girls' Initiative for Learning & Empowerment Project (AGILE) Credit No: IDA 67380-NG Contract Tittle: Construction of 23 Secondary Schools, including (4) Junior Secondary School ",
+   "scope": "世行AGILE项目：23所中学新建工程，分4个标段，单信封招标。",
    "stage": "正式招标",
    "stage_note": "Invitation for Bids；Request for Bids",
    "published_at": "2026-11-30",
@@ -4378,7 +4338,7 @@
    "origin": "世界银行",
    "origin_type": "国际机构官方",
    "discovery": "世界银行采购公告 API（云端自动收录）",
-   "verified_note": "2026-12-02 世界银行 API 读取",
+   "verified_note": "2026-12-02 本机核对世界银行公告并补全中文信息",
    "status": "开放中"
   }
  ]
