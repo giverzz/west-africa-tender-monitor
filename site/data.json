@@ -12,7 +12,7 @@
    "note": "GHANEPS、世界银行已读取；翻译复核 2 条，排除 1 条非工程记录；DGMarket 遇安全验证未读取；PPA、OSMAPT、AfDB 访问失败。"
   },
   "dgmarket_authorized": false,
-  "built_at": "2026-12-02T08:36:16.235Z",
+  "built_at": "2026-12-02T08:37:14.304Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
