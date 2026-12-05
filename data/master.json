@@ -3,13 +3,13 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-05T08:03:38.057Z",
+  "last_success_at": "2026-12-05T16:29:37.504Z",
   "last_run": {
-   "started_at": "2026-12-05T08:01:14Z",
-   "finished_at": "2026-12-05T08:03:38.057Z",
+   "started_at": "2026-12-05T16:29:21Z",
+   "finished_at": "2026-12-05T16:29:37.504Z",
    "result": "成功",
-   "runner": "本机任务",
-   "note": "GHANEPS、世界银行已读取；新增 0 条，译校云端收录 3 条，删除非工程自动收录 1 条，刷新核验 56 条；DGMarket 遇安全验证未读取；OSMAPT 无响应、AfDB 403。"
+   "runner": "GitHub Actions 云端",
+   "note": "云端更新：GHANEPS 新增 1、世界银行新增 0；DGMarket 与其他来源由本机任务读取。"
   },
   "dgmarket_authorized": false
  },
@@ -21,8 +21,8 @@
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
    "status": "已核验并更新",
-   "checked_at": "2026-12-05T08:03:38.055Z",
-   "note": "2026-12-05 本机读取 8 页 80 行；云端自动收录的 3 条 Medie 排水/箱涵工程已译中文并核验；删除云端再次收录的诊所家具采购 1 条；其余 33 条未在库公告均为车辆、家具、IT、医疗设备、餐饮、废物收集等非工程采购，未新增"
+   "checked_at": "2026-12-05T16:29:37.504Z",
+   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 1 条工程类招标，刷新 0 条既有记录核验日期。"
   },
   {
    "id": "ppa",
@@ -231,8 +231,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
    "status": "已核验无新增",
-   "checked_at": "2026-12-05T08:03:38.055Z",
-   "note": "2026-12-05 本机读取加纳/多哥/尼日利亚开放工程类候选 12 条；10 条已在库并刷新核验日期；2 条（卡诺州、阿达马瓦州 AGILE 学校电脑/投影等数字设备供货）为 IT 采购，已排除；无新增"
+   "checked_at": "2026-12-05T16:29:37.504Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 11 条，自动新增 0 条。"
   },
   {
    "id": "wb-proc",
@@ -241,8 +241,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
    "status": "已核验无新增",
-   "checked_at": "2026-12-05T08:03:38.055Z",
-   "note": "2026-12-05 本机读取加纳/多哥/尼日利亚开放工程类候选 12 条；10 条已在库并刷新核验日期；2 条（卡诺州、阿达马瓦州 AGILE 学校电脑/投影等数字设备供货）为 IT 采购，已排除；无新增"
+   "checked_at": "2026-12-05T16:29:37.504Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 11 条，自动新增 0 条。"
   },
   {
    "id": "afdb",
@@ -966,42 +966,6 @@
    "status": "开放中"
   },
   {
-   "id": "1e2e9749823f",
-   "title": "加纳水力发电厂技术及运营监管审计",
-   "title_original": "Technical and Quality of Service Audit of Hydro-Generation Plants",
-   "country": "GH",
-   "sectors": [
-    "清洁能源/光伏",
-    "电力电气",
-    "工程咨询"
-   ],
-   "sector_raw": "清洁能源、水电、电力电气、工程咨询",
-   "entity": "Public Utilities Regulatory Commission",
-   "location": "",
-   "scope": "选择顾问对水力发电厂开展技术及运营监管审计；采购编号 GR/PURC/CS/05/26。",
-   "ref_no": "GR/PURC/CS/05/26",
-   "stage": "意向征集",
-   "stage_note": "4-意向征集（QCBS）",
-   "published_at": "2026-11-04 08:05",
-   "deadline": "2026-12-02 13:00",
-   "amount": "未披露",
-   "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=3892851",
-   "origin": "GHANEPS",
-   "origin_type": "政府官方",
-   "discovery": "GHANEPS（官方电子采购系统）",
-   "dgmarket_url": "",
-   "dgmarket": false,
-   "funder": "",
-   "conditions": "",
-   "action": "准备水电站技术审计、运维和水文相关项目业绩及专家团队。",
-   "risk": "两阶段顾问遴选，当前不是施工或设备供货；无参与费及投标保证金。",
-   "verified_at": "2026-11-18",
-   "verified_note": "GHANEPS 官方列表 2026-11-15 仍显示为投标阶段",
-   "terminal_at": "2026-12-02T13:00:00.000Z",
-   "migrated_from": "ghana-togo-engineering-monitor 参考站（2026-11-05 07:28 快照）",
-   "status": "已截止（待评审）"
-  },
-  {
    "id": "1a919304877c",
    "country": "NG",
    "location": "尼日利亚埃多州",
@@ -1242,40 +1206,6 @@
    "status": "开放中"
   },
   {
-   "id": "f533514e9a4e",
-   "amount": "未披露",
-   "dgmarket_url": "",
-   "dgmarket": false,
-   "funder": "",
-   "conditions": "",
-   "location": "加纳西北地区（Western North）Aowin 市 Omanpe",
-   "ref_no": "",
-   "terminal_at": "2026-12-02T10:00:00.000Z",
-   "added_at": "2026-11-12T08:22:39.329Z",
-   "verified_at": "2026-11-27",
-   "title": "西北地区 Aowin 市 Omanpe 6 间小学教学楼（含办公室、仓库及 6 位水厕）建设",
-   "title_original": "Construction of 1No 6 Unit Primary School with Office, Store and 6-Seater WC Toilet facility at Omanpe and Aowin Municipality",
-   "country": "GH",
-   "sectors": [
-    "建筑基础设施"
-   ],
-   "sector_raw": "建筑工程（Works）",
-   "entity": "WESTERN NORTH REGIONAL CO-ORDINATING COUNCIL",
-   "scope": "Construction of 1No 6 Unit Primary School with Office, Store and 6-Seater WC Toilet facility at Omanpe and Aowin Municipality",
-   "stage": "正式招标",
-   "stage_note": "National Competitive Tendering；GHANEPS 状态 Bid Submission",
-   "published_at": "2026-11-12 07:25",
-   "deadline": "2026-12-02 10:00",
-   "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=3978210",
-   "origin": "GHANEPS",
-   "origin_type": "政府官方",
-   "discovery": "GHANEPS 当前招标列表（本机筛查）",
-   "action": "在 GHANEPS 平台登录下载招标文件，核实工程量清单、投标保证金与资格要求；2026-12-02 10:00（加纳时间）前投标。",
-   "risk": "公告未披露预算金额；地方议会土建项目付款多依赖 DACF/GETFund 拨款，需核实资金到位情况。",
-   "verified_note": "GHANEPS 官方列表 2026-11-25 仍显示为投标阶段",
-   "status": "已截止（待评审）"
-  },
-  {
    "id": "c7759f5128f6",
    "amount": "未披露",
    "dgmarket_url": "",
@@ -1377,40 +1307,6 @@
    "risk": "当前为初选（资格预审）阶段，通过后才获邀投标；公告未披露合同估价，所列金额为申请人经验门槛而非合同额；须以采购方发售的 ISD 文件为准。",
    "verified_note": "2026-11-12 世界银行采购公告页读取",
    "status": "开放中"
-  },
-  {
-   "id": "keta3992693",
-   "title": "建设 1 座 24 间可上锁商铺，位于 Keta 市场",
-   "title_original": "Construction of 1 NO. 24-Unit Lockable Stores at Keta Market",
-   "country": "GH",
-   "sectors": [
-    "建筑基础设施"
-   ],
-   "sector_raw": "建筑及其他基础设施（人工判断）",
-   "entity": "KETA MUNICIPAL ASSEMBLY",
-   "location": "加纳 Volta 地区 Keta",
-   "scope": "建设 1 座 24 间可上锁商铺（Keta 市场）。",
-   "ref_no": "",
-   "stage": "正式招标",
-   "stage_note": "National Competitive Tendering",
-   "published_at": "2026-11-13 23:45",
-   "deadline": "2026-12-02 09:30",
-   "amount": "未披露",
-   "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=3992693",
-   "origin": "GHANEPS",
-   "origin_type": "政府官方",
-   "discovery": "GHANEPS 当前招标列表",
-   "dgmarket_url": "",
-   "dgmarket": false,
-   "funder": "",
-   "conditions": "",
-   "action": "登录 GHANEPS 下载招标文件，核实资格与工程量。",
-   "risk": "金额未披露；国内竞争性招标，可能有本地注册要求；规模偏小。；GHANEPS 列表显示截止改为 2026-12-02 09:30（原 2026-12-01 10:00）",
-   "verified_at": "2026-12-02",
-   "verified_note": "GHANEPS 官方列表 2026-12-02 仍显示为投标阶段",
-   "terminal_at": "2026-12-02T09:30:00.000Z",
-   "added_at": "2026-11-14T08:02:35.812Z",
-   "status": "已截止（待评审）"
   },
   {
    "location": "加纳大阿克拉地区克罗沃市（Krowor）Nungua Zongo",
@@ -1548,40 +1444,6 @@
    "risk": "属监管审计类咨询服务，非施工项目；需具备输电系统技术与运营审计业绩。",
    "id": "9b98f7e6afaa",
    "status": "开放中"
-  },
-  {
-   "location": "加纳博诺东部地区 Nkoranza",
-   "ref_no": "",
-   "amount": "未披露",
-   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=117933058",
-   "dgmarket": true,
-   "funder": "未披露",
-   "conditions": "具体资格、标书费与保证金以 GHANEPS 公告文件为准。",
-   "action": "在 GHANEPS 平台登录后下载招标文件，核实资格要求、保证金、工程量清单与工期，评估是否参与。",
-   "risk": "地方议会小型土建工程，金额未披露，通常以加纳本地承包商为主，外资企业需核实资格限制。；GHANEPS 列表显示截止改为 2026-12-02 13:50（原 2026-12-02 13:30）",
-   "verified_at": "2026-12-04",
-   "terminal_at": "2026-12-02T13:30:00.000Z",
-   "added_at": "2026-11-16T17:18:09.497Z",
-   "id": "1fba13632b23",
-   "title": "诺兰扎南市政议会 Nkoranza 两层警察分区总部办公楼建设",
-   "title_original": "Construction of 2-storey Divisional Police Headquarters Office Complex at Nkoranza",
-   "country": "GH",
-   "sectors": [
-    "建筑基础设施"
-   ],
-   "sector_raw": "GHANEPS 工程类（Works）",
-   "entity": "NKORANZA SOUTH MUNICIPAL ASSEMBLY",
-   "scope": "新建 1 栋两层警察分区总部办公综合楼。",
-   "stage": "正式招标",
-   "stage_note": "National Competitive Tendering",
-   "published_at": "2026-11-16 15:37",
-   "deadline": "2026-12-02 13:50",
-   "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4011556",
-   "origin": "GHANEPS",
-   "origin_type": "政府官方",
-   "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-02 仍显示为投标阶段",
-   "status": "已截止（待评审）"
   },
   {
    "location": "加纳沃尔特地区霍霍市（Hohoe）市场",
@@ -4266,6 +4128,41 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "2026-12-05 本机读取 GHANEPS 官方列表仍在，中文标题与范围按原公告标题整理",
+   "status": "开放中"
+  },
+  {
+   "location": "",
+   "ref_no": "",
+   "amount": "未披露",
+   "dgmarket_url": "",
+   "dgmarket": false,
+   "funder": "",
+   "conditions": "",
+   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
+   "risk": "云端自动收录，中文标题与工程范围待人工复核；金额未披露。",
+   "verified_at": "2026-12-05",
+   "terminal_at": null,
+   "added_at": "2026-12-05T16:29:37.504Z",
+   "auto_ingested": true,
+   "id": "88733ab19167",
+   "title": "Furnishing of Nungua Poly Clinic（中文标题待翻译）",
+   "title_original": "Furnishing of Nungua Poly Clinic",
+   "country": "GH",
+   "sectors": [
+    "建筑基础设施"
+   ],
+   "sector_raw": "自动分类",
+   "entity": "KROWOR MUNICIPAL ASSEMBLY",
+   "scope": "Furnishing of Nungua Poly Clinic",
+   "stage": "正式招标",
+   "stage_note": "National Competitive Tendering",
+   "published_at": "2026-11-26 13:01",
+   "deadline": "2026-12-15 08:17",
+   "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4107045",
+   "origin": "GHANEPS",
+   "origin_type": "政府官方",
+   "discovery": "GHANEPS 当前招标列表（云端自动收录）",
+   "verified_note": "2026-12-05 GHANEPS 官方列表读取",
    "status": "开放中"
   }
  ]
