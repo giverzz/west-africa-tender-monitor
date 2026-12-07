@@ -1318,5 +1318,29 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-03T11:00:00.000Z",
   "purged_at": "2026-12-06T16:30:58.305Z"
+ },
+ {
+  "id": "3c123d6603c2",
+  "title": "卡拉加区议会（Karaga）区议会办公楼翻修",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4039973",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-04T14:00:00.000Z",
+  "purged_at": "2026-12-07T20:57:00.423Z"
+ },
+ {
+  "id": "3f3c043f901d",
+  "title": "北达伊区议会卫生与教育局两层办公综合楼建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4050112",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-04T10:00:00.000Z",
+  "purged_at": "2026-12-07T20:57:00.423Z"
+ },
+ {
+  "id": "cea91b6ec0b1",
+  "title": "Construction of 11 unit 2 storey classroom block for Soko Cluster of schools（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4036573",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-03T17:00:00.000Z",
+  "purged_at": "2026-12-07T20:57:00.423Z"
  }
 ]
