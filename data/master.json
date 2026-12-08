@@ -5,11 +5,10 @@
   "timezone": "Africa/Accra",
   "last_success_at": "2026-12-07T20:57:00.369Z",
   "last_run": {
-   "started_at": "2026-12-07T20:56:45Z",
-   "finished_at": "2026-12-07T20:57:00.369Z",
-   "result": "成功",
-   "runner": "GitHub Actions 云端",
-   "note": "云端更新：GHANEPS 新增 3、世界银行新增 1；DGMarket 与其他来源由本机任务读取。"
+   "started_at": "2026-12-08T08:00:47Z",
+   "finished_at": "2026-12-08T08:01:55.482Z",
+   "result": "失败",
+   "note": "GHANEPS 本机抓取返回 503（云端 07:30 UTC 已成功读取 GHANEPS 与世界银行）；世界银行本机读取成功；DGMarket 遇安全验证未读取；其余来源本次未逐条筛查，保持原状态。已复核云端自动收录 3 条（翻译 2 条、删除 1 条非工程）。"
   },
   "dgmarket_authorized": false
  },
@@ -20,9 +19,9 @@
    "country": "GH",
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
-   "status": "已核验并更新",
-   "checked_at": "2026-12-07T20:57:00.369Z",
-   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 3 条工程类招标，刷新 0 条既有记录核验日期。"
+   "status": "访问失败",
+   "checked_at": "2026-12-08T08:01:55.482Z",
+   "note": "本机 2026-12-08 抓取两次均返回 HTTP 503；当日云端 GitHub Actions（07:30 UTC）已读取并新增，既有记录保持原样。"
   },
   {
    "id": "ppa",
@@ -231,8 +230,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
    "status": "已核验并更新",
-   "checked_at": "2026-12-07T20:57:00.369Z",
-   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 12 条，自动新增 1 条。"
+   "checked_at": "2026-12-08T08:01:55.482Z",
+   "note": "wb-fetch 读取加纳/多哥/尼日利亚各 80 条，工程类候选 12 条，其中 10 条已收录；新增候选 2 条（尼日利亚 AGILE 计算机/数码设备采购）属 IT 设备，已排除。"
   },
   {
    "id": "wb-proc",
@@ -241,8 +240,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
    "status": "已核验并更新",
-   "checked_at": "2026-12-07T20:57:00.369Z",
-   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 12 条，自动新增 1 条。"
+   "checked_at": "2026-12-08T08:01:55.482Z",
+   "note": "同 Business Opportunities，由 wb-fetch 覆盖，无新增工程类公告。"
   },
   {
    "id": "afdb",
@@ -301,8 +300,8 @@
    "kind": "会员",
    "url": "https://www.dgmarket.com/tenders/list.do?sub=tenders-in-Africa&locationISO=_s&updatedId=1w",
    "status": "未获授权",
-   "checked_at": "2026-12-07T07:58:11.684Z",
-   "note": "2026-12-07 ego 浏览器读取时 DGMarket 显示安全验证页面，未读取、未绕过、未输入账号；保留既有记录及其核验日期"
+   "checked_at": "2026-12-08T08:01:55.482Z",
+   "note": "2026-12-08 ego 浏览器访问 DGMarket 出现安全验证页面，未读取、不绕过；保留既有 DGMarket 记录及核验日期。"
   }
  ],
  "items": [
@@ -787,41 +786,6 @@
    "verified_note": "GHANEPS 官方列表 2026-11-15 仍显示为投标阶段",
    "terminal_at": "2026-12-07T13:00:00.000Z",
    "migrated_from": "ghana-togo-engineering-monitor 参考站（2026-11-05 07:28 快照）",
-   "status": "已截止（待评审）"
-  },
-  {
-   "id": "1a919304877c",
-   "country": "NG",
-   "location": "尼日利亚埃多州",
-   "ref_no": "NEWMAP-EIB/ED/PMU/2026/001",
-   "amount": "未披露",
-   "url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=117345936",
-   "origin": "DGMarket",
-   "origin_type": "会员来源",
-   "discovery": "DGMarket 会员公告",
-   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=117345936",
-   "dgmarket": true,
-   "funder": "欧洲投资银行（EIB）",
-   "conditions": "",
-   "published_at": "",
-   "deadline": "2026-12-04",
-   "entity": "Edo State SPIU",
-   "title_original": "Provision for Consultancy Services for Engineering Designs for Civil Works",
-   "stage_note": "DGMarket 类型：Request For Expressions of Interest；DGMarket 收录 2026-11-04；公告原发布日期待核实",
-   "verified_at": "2026-11-06",
-   "verified_note": "2026-11-06 经 ego 浏览器 DGMarket 会员会话读取列表与摘要",
-   "terminal_at": "2026-12-04T22:59:00.000Z",
-   "added_at": "2026-11-06T10:45:51.127Z",
-   "action": "登录 DGMarket 查看全文并追溯采购方原始公告，核实截止时刻与资格要求。",
-   "title": "埃多州 NEWMAP（EIB）土建工程设计咨询意向征集",
-   "sectors": [
-    "工程咨询",
-    "水利灌溉"
-   ],
-   "sector_raw": "工程咨询、灌溉及水利",
-   "scope": "为埃多州侵蚀与流域管理项目（NEWMAP，欧洲投资银行融资）提供土建工程设计咨询服务。",
-   "stage": "意向征集",
-   "risk": "仅见于 DGMarket 会员摘要，截止时刻未列明，需以采购方文件为准",
    "status": "已截止（待评审）"
   },
   {
@@ -3437,31 +3401,28 @@
    "status": "开放中"
   },
   {
-   "location": "",
+   "location": "加纳沃尔特大区北通古区（Battor）",
    "ref_no": "",
    "amount": "未披露",
    "dgmarket_url": "",
    "dgmarket": false,
    "funder": "",
    "conditions": "",
-   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "云端自动收录，中文标题与工程范围待人工复核；金额未披露。",
-   "verified_at": "2026-12-07",
+   "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
+   "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
+   "verified_at": "2026-12-08",
    "terminal_at": null,
    "added_at": "2026-12-07T20:57:00.369Z",
-   "auto_ingested": true,
    "id": "91c125cb3191",
-   "title": "Construction of 1No. Storey 24- Units Lockable Stores with 8No. WC Toilet, 1No. Borehole, Electrical Installation, 1No. Revenue Post and 1No. Security Post at Battor Market（中文标题待翻译）",
+   "title": "巴托尔（Battor）市场24间锁式商铺、厕所、钻孔水井、电气安装及收费亭/岗亭建设",
    "title_original": "Construction of 1No. Storey 24- Units Lockable Stores with 8No. WC Toilet, 1No. Borehole, Electrical Installation, 1No. Revenue Post and 1No. Security Post at Battor Market",
    "country": "GH",
    "sectors": [
-    "电力电气",
-    "水利灌溉",
     "建筑基础设施"
    ],
    "sector_raw": "自动分类",
    "entity": "NORTH TONGU DISTRICT ASSEMBLY",
-   "scope": "Construction of 1No. Storey 24- Units Lockable Stores with 8No. WC Toilet, 1No. Borehole, Electrical Installation, 1No. Revenue Post and 1No. Security Post at Battor Market",
+   "scope": "建设1栋2层24间锁式商铺，含8个厕位、1口钻孔水井、电气安装、1个收费站和1个保安岗亭（属地方政府市场基础设施，规模小）。",
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering",
    "published_at": "2026-12-07 16:09",
@@ -3470,60 +3431,24 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "2026-12-07 GHANEPS 官方列表读取",
+   "verified_note": "2026-12-08 复核原标题并整理中文信息",
    "status": "开放中"
   },
   {
-   "location": "",
-   "ref_no": "",
-   "amount": "未披露",
-   "dgmarket_url": "",
-   "dgmarket": false,
-   "funder": "",
-   "conditions": "",
-   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "云端自动收录，中文标题与工程范围待人工复核；金额未披露。",
-   "verified_at": "2026-12-07",
-   "terminal_at": null,
-   "added_at": "2026-12-07T20:57:00.369Z",
-   "auto_ingested": true,
-   "id": "88733ab19167",
-   "title": "Furnishing of Nungua Poly Clinic（中文标题待翻译）",
-   "title_original": "Furnishing of Nungua Poly Clinic",
-   "country": "GH",
-   "sectors": [
-    "建筑基础设施"
-   ],
-   "sector_raw": "自动分类",
-   "entity": "KROWOR MUNICIPAL ASSEMBLY",
-   "scope": "Furnishing of Nungua Poly Clinic",
-   "stage": "正式招标",
-   "stage_note": "National Competitive Tendering",
-   "published_at": "2026-11-26 13:01",
-   "deadline": "2026-12-15 08:17",
-   "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4107045",
-   "origin": "GHANEPS",
-   "origin_type": "政府官方",
-   "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "2026-12-07 GHANEPS 官方列表读取",
-   "status": "开放中"
-  },
-  {
-   "location": "",
+   "location": "加纳沃尔特大区",
    "ref_no": "MOE/STARR-J/WKS/NCB/4/UPG-L9/2026",
    "amount": "未披露",
    "dgmarket_url": "",
    "dgmarket": false,
    "funder": "世界银行（项目 P514793）",
    "conditions": "",
-   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "云端自动收录，中文标题待复核；截止时刻以公告正文为准（on or before 10:00 Hours GMT, on Thursday 14 th January , 202 7 ）",
-   "verified_at": "2026-12-07",
+   "action": "下载招标文件，核实本标包（UPG-L9）工程量、资格要求和投标保证金；截止时间按公告为 GMT 2027-01-14 10:00。",
+   "risk": "世行资助国内竞争性招标，需满足资格与本地经验要求；金额未披露。",
+   "verified_at": "2026-12-08",
    "terminal_at": null,
    "added_at": "2026-12-07T20:57:00.369Z",
-   "auto_ingested": true,
    "id": "18f0c806f584",
-   "title": "Upgrade of Schools - Construction and Rehabilitation of   Structures at Keta SHTS  and Dzodze-Penyi SHS in Volta Region（中文标题待翻译）",
+   "title": "沃尔特大区 Keta 高中及 Dzodze-Penyi 高中校舍建设与修缮（STARR-J 项目）",
    "title_original": "Upgrade of Schools - Construction and Rehabilitation of   Structures at Keta SHTS  and Dzodze-Penyi SHS in Volta Region",
    "country": "GH",
    "sectors": [
@@ -3531,7 +3456,7 @@
    ],
    "sector_raw": "自动分类",
    "entity": "MINISTRY OF EDUCATION -STAR-J",
-   "scope": "GOVERNMENT OF THE REPUBLIC OF GHANA MINISTRY OF EDUCATION S PECIFIC PROCUREMENT NOTICE REQUEST FOR BIDS UPGRADE OF SCHOOLS - CONSTRUCTION AND REHABILITATION OF STRUCTURES IN 20 SENIOR HIGH SCHOOLS IN SELECTED REGIONS (10 PACKAGE S) COUNTRY : GHANA NAME OF PROJECT : SECONDARY EDUCATION TRANSFORMATION FOR ACCESS, RELEVANCE AND RESULTS FOR JOBS (STARR-J) PROJECT IDA CREDIT NO. : P514793 CONTRACT TITL",
+   "scope": "世界银行资助 STARR-J 项目下 20 所高中校舍升级（10 个标包）中的本标包：Keta SHTS 与 Dzodze-Penyi SHS 的校舍建设与修缮。",
    "stage": "正式招标",
    "stage_note": "Invitation for Bids；Request for Bids",
    "published_at": "2026-12-06",
@@ -3540,7 +3465,7 @@
    "origin": "世界银行",
    "origin_type": "国际机构官方",
    "discovery": "世界银行采购公告 API（云端自动收录）",
-   "verified_note": "2026-12-07 世界银行 API 读取",
+   "verified_note": "2026-12-08 复核世行原公告并整理中文信息",
    "status": "开放中"
   }
  ]
