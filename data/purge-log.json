@@ -1374,5 +1374,21 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-03T17:00:00.000Z",
   "purged_at": "2026-12-08T19:41:38.970Z"
+ },
+ {
+  "id": "3f3c043f901d",
+  "title": "Construction of Office Building（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4050112",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-04T10:00:00.000Z",
+  "purged_at": "2026-12-09T22:41:13.778Z"
+ },
+ {
+  "id": "3c123d6603c2",
+  "title": "Renovation of District Assembly offices（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4039973",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-04T14:00:00.000Z",
+  "purged_at": "2026-12-09T22:41:13.778Z"
  }
 ]

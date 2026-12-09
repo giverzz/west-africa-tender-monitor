@@ -3,16 +3,16 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-09T09:49:25.483Z",
+  "last_success_at": "2026-12-09T22:41:13.733Z",
   "last_run": {
-   "started_at": "2026-12-09T09:45:31Z",
-   "finished_at": "2026-12-09T09:49:25.483Z",
+   "started_at": "2026-12-09T22:40:54Z",
+   "finished_at": "2026-12-09T22:41:13.733Z",
    "result": "成功",
-   "runner": "本机任务（手动触发第二次）",
-   "note": "GHANEPS、世界银行复读无新增；DGMarket 会员会话本次读取成功，新增 7 条、补链接 16 条；其余来源沿用当日 08:01 运行的检查结果（未重复筛查）。"
+   "runner": "GitHub Actions 云端",
+   "note": "云端更新：GHANEPS 新增 3、世界银行新增 1；DGMarket 与其他来源由本机任务读取。"
   },
   "dgmarket_authorized": true,
-  "built_at": "2026-12-09T09:50:22.149Z",
+  "built_at": "2026-12-09T22:41:13.778Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
@@ -23,8 +23,8 @@
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
    "status": "已核验并更新",
-   "checked_at": "2026-12-09T09:49:25.478Z",
-   "note": "2026-12-09 09:45 UTC 复读 8 页 80 行，与 08:01 运行相比无新增公告；2026-12-09 本机读取 8 页 80 行；新增 3 条工程招标（纳农巴北 Dangbe CHPS、贝雷库姆东 Saabong Zngo CHPS、贝雷库姆办公楼二期，均为云端 07:30 后发布）；复核翻译云端收录的 Cape Coast 北区办公楼 1 条；删除云端再次收录的 Nungua 诊所家具采购 1 条（已在自动收录规则中排除 “Furnishing of” 开头标题）；其余未在库公告为车辆、家具、IT、医疗设备、餐饮、废物收集等非工程采购，或已截止的小型工程"
+   "checked_at": "2026-12-09T22:41:13.733Z",
+   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 3 条工程类招标，刷新 0 条既有记录核验日期。"
   },
   {
    "id": "ppa",
@@ -232,9 +232,9 @@
    "country": "MULTI",
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
-   "status": "已核验无新增",
-   "checked_at": "2026-12-09T09:49:25.478Z",
-   "note": "2026-12-09 09:45 UTC 复读：候选 12 条，与早间一致，无新增；2026-12-09 本机读取加纳/多哥/尼日利亚开放工程类候选 12 条；10 条已在库并刷新核验日期；2 条（卡诺州、阿达马瓦州 AGILE 学校电脑/投影等数字设备供货）为 IT 采购，已排除；无新增"
+   "status": "已核验并更新",
+   "checked_at": "2026-12-09T22:41:13.733Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 13 条，自动新增 1 条。"
   },
   {
    "id": "wb-proc",
@@ -242,9 +242,9 @@
    "country": "MULTI",
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
-   "status": "已核验无新增",
-   "checked_at": "2026-12-09T09:49:25.478Z",
-   "note": "2026-12-09 09:45 UTC 复读：候选 12 条，与早间一致，无新增；2026-12-09 本机读取加纳/多哥/尼日利亚开放工程类候选 12 条；10 条已在库并刷新核验日期；2 条（卡诺州、阿达马瓦州 AGILE 学校电脑/投影等数字设备供货）为 IT 采购，已排除；无新增"
+   "status": "已核验并更新",
+   "checked_at": "2026-12-09T22:41:13.733Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 13 条，自动新增 1 条。"
   },
   {
    "id": "afdb",
@@ -1191,7 +1191,7 @@
    "funder": "区议会预算",
    "conditions": "具体资格、标书费与投标保证金以 GHANEPS 公告文件为准。",
    "action": "在 GHANEPS 平台登录后下载招标文件，核实资格要求、保证金、工程量清单与工期，评估是否参与。",
-   "risk": "地方议会小型土建工程，金额未披露，通常以加纳本地承包商为主（NCT），外资企业需核实资格限制。",
+   "risk": "地方议会小型土建工程，金额未披露，通常以加纳本地承包商为主（NCT），外资企业需核实资格限制。；GHANEPS 列表显示截止改为 2026-12-14 16:00（原 2026-12-10 12:00）",
    "verified_at": "2026-12-09",
    "terminal_at": null,
    "added_at": "2026-11-19T16:42:50.875Z",
@@ -1208,7 +1208,7 @@
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering",
    "published_at": "2026-11-19 08:04",
-   "deadline": "2026-12-10 12:00",
+   "deadline": "2026-12-14 16:00",
    "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4019748",
    "origin": "GHANEPS",
    "origin_type": "政府官方",
@@ -1216,7 +1216,7 @@
    "verified_note": "GHANEPS 官方列表 2026-12-08 仍显示为投标阶段",
    "status": "开放中",
    "completeness": 11,
-   "deadline_ms": 1796904000000
+   "deadline_ms": 1797264000000
   },
   {
    "location": "加纳北部地区卡拉加区（Karaga）选定社区",
@@ -2543,7 +2543,7 @@
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering（GHANEPS 状态：Bid Submission）",
    "published_at": "2026-11-25 18:27",
-   "deadline": "2026-12-10 10:00",
+   "deadline": "2026-12-10 13:00",
    "amount": "未披露",
    "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4068836",
    "origin": "GHANEPS",
@@ -2554,14 +2554,14 @@
    "funder": "",
    "conditions": "",
    "action": "下载招标文件和工程量清单，核对承包商等级要求。",
-   "risk": "地区级小型工程，招标文件细节（保证金等）需登录 GHANEPS 核实。",
+   "risk": "地区级小型工程，招标文件细节（保证金等）需登录 GHANEPS 核实。；GHANEPS 列表显示截止改为 2026-12-10 13:00（原 2026-12-10 10:00）",
    "verified_at": "2026-12-09",
    "verified_note": "GHANEPS 官方列表 2026-12-08 仍显示为投标阶段",
    "terminal_at": null,
    "added_at": "2026-11-26T17:40:31.408Z",
    "status": "开放中",
    "completeness": 9,
-   "deadline_ms": 1796896800000
+   "deadline_ms": 1796907600000
   },
   {
    "id": "gh4070339",
@@ -2579,7 +2579,7 @@
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering（GHANEPS 状态：Bid Submission）",
    "published_at": "2026-11-25 18:18",
-   "deadline": "2026-12-10 10:00",
+   "deadline": "2026-12-10 13:00",
    "amount": "未披露",
    "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4070339",
    "origin": "GHANEPS",
@@ -2590,14 +2590,14 @@
    "funder": "",
    "conditions": "",
    "action": "下载招标文件和工程量清单，核对承包商等级要求。",
-   "risk": "地区级小型工程，招标文件细节（保证金等）需登录 GHANEPS 核实。",
+   "risk": "地区级小型工程，招标文件细节（保证金等）需登录 GHANEPS 核实。；GHANEPS 列表显示截止改为 2026-12-10 13:00（原 2026-12-10 10:00）",
    "verified_at": "2026-12-09",
    "verified_note": "GHANEPS 官方列表 2026-12-08 仍显示为投标阶段",
    "terminal_at": null,
    "added_at": "2026-11-26T17:40:31.408Z",
    "status": "开放中",
    "completeness": 9,
-   "deadline_ms": 1796896800000
+   "deadline_ms": 1796907600000
   },
   {
    "ref_no": "",
@@ -4052,6 +4052,82 @@
    "status": "开放中",
    "completeness": 9,
    "deadline_ms": 1797980340000
+  },
+  {
+   "location": "",
+   "ref_no": "",
+   "amount": "未披露",
+   "dgmarket_url": "",
+   "dgmarket": false,
+   "funder": "",
+   "conditions": "",
+   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
+   "risk": "云端自动收录，中文标题与工程范围待人工复核；金额未披露。",
+   "verified_at": "2026-12-09",
+   "terminal_at": null,
+   "added_at": "2026-12-09T22:41:13.733Z",
+   "auto_ingested": true,
+   "id": "20a1377e8a8d",
+   "title": "Construction of 1No. 6 Units Classroom Block with Office, 1No. Store, 2 Units Washrooms including PWD&#039;s , 2No. 2 Units Changing Rooms for Boys and Girls and 1No. Mechanized Borehole at Gyedua（中文标题待翻译）",
+   "title_original": "Construction of 1No. 6 Units Classroom Block with Office, 1No. Store, 2 Units Washrooms including PWD&#039;s , 2No. 2 Units Changing Rooms for Boys and Girls and 1No. Mechanized Borehole at Gyedua",
+   "country": "GH",
+   "sectors": [
+    "水利灌溉",
+    "建筑基础设施"
+   ],
+   "sector_raw": "自动分类",
+   "entity": "WASSA AMENFI EAST MUNICIPAL ASSEMBLY",
+   "scope": "Construction of 1No. 6 Units Classroom Block with Office, 1No. Store, 2 Units Washrooms including PWD&#039;s , 2No. 2 Units Changing Rooms for Boys and Girls and 1No. Mechanized Borehole at Gyedua",
+   "stage": "正式招标",
+   "stage_note": "National Competitive Tendering",
+   "published_at": "2026-12-09 14:33",
+   "deadline": "2026-12-24 00:00",
+   "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4175969",
+   "origin": "GHANEPS",
+   "origin_type": "政府官方",
+   "discovery": "GHANEPS 当前招标列表（云端自动收录）",
+   "verified_note": "2026-12-09 GHANEPS 官方列表读取",
+   "status": "开放中",
+   "completeness": 9,
+   "deadline_ms": 1798070400000
+  },
+  {
+   "location": "",
+   "ref_no": "NG-OYO L-PRES-575679-CS-CQS",
+   "amount": "未披露",
+   "dgmarket_url": "",
+   "dgmarket": false,
+   "funder": "世界银行（项目 P160865）",
+   "conditions": "",
+   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
+   "risk": "云端自动收录，中文标题待复核；截止时刻以公告正文为准（later than December 22, 2026 12:00, noon local time）",
+   "verified_at": "2026-12-09",
+   "terminal_at": null,
+   "added_at": "2026-12-09T22:41:13.733Z",
+   "auto_ingested": true,
+   "id": "b9efd17917bb",
+   "title": "ENGAGEMENT OF A CONSULTANCY FIRM FOR SUPERVISION OF CONSTRUCTION WORKS AT THE LIVESTOCK SERVICE CENTRE (LSC), FASHOLA, OYO STATE.（中文标题待翻译）",
+   "title_original": "ENGAGEMENT OF A CONSULTANCY FIRM FOR SUPERVISION OF CONSTRUCTION WORKS AT THE LIVESTOCK SERVICE CENTRE (LSC), FASHOLA, OYO STATE.",
+   "country": "NG",
+   "sectors": [
+    "建筑基础设施",
+    "工程咨询"
+   ],
+   "sector_raw": "自动分类",
+   "entity": "Oyo L-PRES",
+   "scope": "LIVESTOCK PRODUCTIVITY AND RESILIENCE SUPPORT PROJECT (L-PRES) OYO STATE COORDINATION OFFICE OYO STATE AGRIBUSINESS DEVELOPMENT AGENCY (OYSADA) OYSADA Administrative Office, Qtr. 804, Agodi Reservation Area, Secretariat Road, Off Total Garden, Ibadan. Date of Issuance: December 8, 2026 REQUEST FOR EXPRESSIONS OF INTEREST (REOI) FOR THE ENGAGEMENT OF A CONSULTANCY FIRM FOR SUPERVISION OF CONSTRUCTI",
+   "stage": "意向征集",
+   "stage_note": "Request for Expression of Interest；Consultant Qualification  Selection",
+   "published_at": "2026-12-08",
+   "deadline": "2026-12-22 12:00",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486282",
+   "origin": "世界银行",
+   "origin_type": "国际机构官方",
+   "discovery": "世界银行采购公告 API（云端自动收录）",
+   "verified_note": "2026-12-09 世界银行 API 读取",
+   "status": "开放中",
+   "completeness": 10,
+   "deadline_ms": 1797937200000
   }
  ]
 }
