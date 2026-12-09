@@ -13,7 +13,7 @@ const read = (p) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } cat
 const gh = read(ghPath), wb = read(wbPath);
 
 const WORKS = /construct|rehab|renovat|road|bridge|culvert|drain|borehole|water|irrigat|\bdam\b|electri|power|solar|photovolt|mini.?grid|street ?light|transformer|substation|building|block|works|fence|asphalt|pavement|toilet|clinic|chps|classroom|hostel|housing|market|supervision|design review|travaux|énergie|route|forage/i;
-const NOT_WORKS = /furniture|desk|chair|table|vehicle|\bbus\b|station wagon|laptop|computer|software|rice|cooking oil|uniform|security services|cleaning|catering|printing|stationery|drug|consumable|equipment\b(?!.*install)|satellite remote sensing|verification system|vocational|skills kit|resource materials|training materials/i;
+const NOT_WORKS = /^\s*furnishing\b|furniture|desk|chair|table|vehicle|\bbus\b|station wagon|laptop|computer|software|rice|cooking oil|uniform|security services|cleaning|catering|printing|stationery|drug|consumable|equipment\b(?!.*install)|satellite remote sensing|verification system|vocational|skills kit|resource materials|training materials/i;
 const sectorsOf = (t) => {
   const s = [];
   if (/solar|photovolt|mini.?grid|renewable|énergie renouvelable/i.test(t)) s.push('清洁能源/光伏');
