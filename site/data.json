@@ -12,7 +12,7 @@
    "note": "GHANEPS、世界银行已读取；新增 1 条，翻译复核云端收录 4 条，刷新核验 10 条；DGMarket 遇安全验证未读取；AfDB 403、OSMAPT 无响应、BPP 跳转失败；REA、InterCom 已核验无新增；其余来源可访问但未逐条筛查。"
   },
   "dgmarket_authorized": false,
-  "built_at": "2026-12-11T08:03:15.794Z",
+  "built_at": "2026-12-11T08:04:28.846Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
