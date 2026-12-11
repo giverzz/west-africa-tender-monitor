@@ -1390,5 +1390,37 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-04T14:00:00.000Z",
   "purged_at": "2026-12-09T22:41:13.778Z"
+ },
+ {
+  "id": "97081da8a2e8",
+  "title": "加纳光伏、可再生能源电站及微电网监管审计",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=3893752",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-07T13:00:00.000Z",
+  "purged_at": "2026-12-11T00:31:28.930Z"
+ },
+ {
+  "id": "8c958bbbbc69",
+  "title": "卡拉加区议会 12 眼钻井及机械化供水（8 眼机械化、4 眼手压泵）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4039718",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-07T14:00:00.000Z",
+  "purged_at": "2026-12-11T00:31:28.930Z"
+ },
+ {
+  "id": "3f3c043f901d",
+  "title": "Construction of Office Building（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4050112",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-04T10:00:00.000Z",
+  "purged_at": "2026-12-11T00:31:28.930Z"
+ },
+ {
+  "id": "3c123d6603c2",
+  "title": "Renovation of District Assembly offices（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4039973",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-04T14:00:00.000Z",
+  "purged_at": "2026-12-11T00:31:28.930Z"
  }
 ]
