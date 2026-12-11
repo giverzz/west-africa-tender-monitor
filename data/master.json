@@ -3,13 +3,13 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-11T00:31:28.885Z",
+  "last_success_at": "2026-12-11T08:03:15.419Z",
   "last_run": {
-   "started_at": "2026-12-11T00:31:11Z",
-   "finished_at": "2026-12-11T00:31:28.885Z",
+   "started_at": "2026-12-11T08:00:42Z",
+   "finished_at": "2026-12-11T08:03:15.419Z",
    "result": "成功",
-   "runner": "GitHub Actions 云端",
-   "note": "云端更新：GHANEPS 新增 5、世界银行新增 1；DGMarket 与其他来源由本机任务读取。"
+   "runner": "本机任务",
+   "note": "GHANEPS、世界银行已读取；新增 1 条，翻译复核云端收录 4 条，刷新核验 10 条；DGMarket 遇安全验证未读取；AfDB 403、OSMAPT 无响应、BPP 跳转失败；REA、InterCom 已核验无新增；其余来源可访问但未逐条筛查。"
   },
   "dgmarket_authorized": false
  },
@@ -21,8 +21,8 @@
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
    "status": "已核验并更新",
-   "checked_at": "2026-12-11T00:31:28.885Z",
-   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 5 条工程类招标，刷新 45 条既有记录核验日期。"
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 本机读取 8 页 80 行；新增 1 条（泰基曼 Zongo Adventist JHS 6 间教室楼，截止年份显示 2027 疑为录入错误，已在风险中注明）；翻译复核云端收录 3 条（科托巴比幼儿园教学楼、泰基曼 12 间教室楼、阿杰伊科乔产科楼）；其余未在库公告为车辆、家具、IT（含 ECG Cyber Arc 续费、电动车）、医疗设备、碳粉、体检服务等非工程采购，或已截止的小型工程，未收录；刷新 10 条核验日期（含世界银行）"
   },
   {
    "id": "ppa",
@@ -31,8 +31,8 @@
    "kind": "官方",
    "url": "https://ppa.gov.gh/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-10T08:24:17.753Z",
-   "note": "2026-12-10 本机 HTTP 200 可访问，未逐条筛查"
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 本机 HTTP 200 可访问，未逐条筛查"
   },
   {
    "id": "mrh",
@@ -41,8 +41,8 @@
    "kind": "官方",
    "url": "https://bids.mrh.gov.gh/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-10T08:24:17.753Z",
-   "note": "2026-12-10 本机 HTTP 200 可访问，未逐条筛查"
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 本机 HTTP 200 可访问，未逐条筛查"
   },
   {
    "id": "gha",
@@ -71,8 +71,8 @@
    "kind": "官方",
    "url": "https://dnccp.gouv.tg/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-10T08:24:17.753Z",
-   "note": "2026-12-10 本机 HTTP 200 可访问，未逐条筛查"
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 本机 HTTP 200 可访问，未逐条筛查"
   },
   {
    "id": "osmapt",
@@ -81,8 +81,8 @@
    "kind": "官方",
    "url": "https://osmapt.arcop.tg/",
    "status": "访问失败",
-   "checked_at": "2026-12-10T08:24:17.753Z",
-   "note": "2026-12-10 本机请求 osmapt.armp.tg 无响应（HTTP 000）；既有记录保持原样"
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 本机请求 osmapt.armp.tg 无响应（HTTP 000）；既有记录保持原样"
   },
   {
    "id": "arcop",
@@ -131,8 +131,8 @@
    "kind": "官方",
    "url": "https://www.ceet.tg/tg/?cat=15",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-10T08:24:17.753Z",
-   "note": "2026-12-10 本机 HTTP 200 可访问，未逐条筛查"
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 HTTP 200，静态页面仅约 4 KB，未读出公告条目，未逐条筛查"
   },
   {
    "id": "at2er",
@@ -150,9 +150,9 @@
    "country": "TG",
    "kind": "辅助",
    "url": "https://intercom.tg/opportunites/appels-d-offres",
-   "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-10T08:24:17.753Z",
-   "note": "2026-12-10 本机 HTTP 200 可访问，未逐条筛查"
+   "status": "已核验无新增",
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 读取招标列表（13 条），最新发布为 2026-09-14，均为此前已核查项目（PRIMA-TOGO 乡村道路咨询、CEET 路灯材料限制性招标、AT2ER 阿戈埃—尼耶韦光伏资格预审等），无新增"
   },
   {
    "id": "nocopo",
@@ -161,8 +161,8 @@
    "kind": "官方",
    "url": "https://bppweb.webhostingng.org/nigeria-open-contracting-portal/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-10T08:24:17.753Z",
-   "note": "2026-12-10 本机 HTTP 200 可访问，未逐条筛查"
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 本机 HTTP 200 可访问，未逐条筛查"
   },
   {
    "id": "bpp",
@@ -170,9 +170,9 @@
    "country": "NG",
    "kind": "官方",
    "url": "https://www.bpp.gov.ng/",
-   "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-10T08:24:17.753Z",
-   "note": "2026-12-10 本机 HTTP 200 可访问，未逐条筛查"
+   "status": "访问失败",
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 本机请求返回 HTTP 301 跳转后未取得页面；未筛查"
   },
   {
    "id": "rea",
@@ -180,9 +180,9 @@
    "country": "NG",
    "kind": "官方",
    "url": "https://www.rea.gov.ng/tenders",
-   "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-10T08:24:17.753Z",
-   "note": "2026-12-10 本机 HTTP 200 可访问，未逐条筛查（沿用 2026-11 此前核验结论）"
+   "status": "已核验无新增",
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 招标页显示 “No tenders matching your search criteria”，无开放招标"
   },
   {
    "id": "nep",
@@ -191,8 +191,8 @@
    "kind": "官方",
    "url": "https://nep.rea.gov.ng/resource-hub.html",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-10T08:24:17.753Z",
-   "note": "2026-12-10 本机 HTTP 200 可访问，未逐条筛查"
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 本机 HTTP 200 可访问，未逐条筛查"
   },
   {
    "id": "nddc",
@@ -201,8 +201,8 @@
    "kind": "官方",
    "url": "https://eprocurement.nddc.gov.ng/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-10T08:24:17.753Z",
-   "note": "2026-12-10 本机 HTTP 200 可访问，未逐条筛查"
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 HTTP 200，但页面仅约 0.8 KB（脚本加载），未读出公告条目，未逐条筛查"
   },
   {
    "id": "lsppa",
@@ -231,8 +231,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
    "status": "已核验并更新",
-   "checked_at": "2026-12-11T00:31:28.885Z",
-   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 13 条，自动新增 1 条。"
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 本机读取加纳/多哥/尼日利亚开放工程类候选 13 条；11 条已在库并刷新核验日期；翻译复核云端收录的贡贝州巴兰加灌溉咨询意向征集（截止时刻更正为 16:00）；2 条（吉加瓦州、卡诺州 AGILE 数字设备供货）为 IT 采购，已排除；无新增"
   },
   {
    "id": "wb-proc",
@@ -241,8 +241,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
    "status": "已核验并更新",
-   "checked_at": "2026-12-11T00:31:28.885Z",
-   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 13 条，自动新增 1 条。"
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 本机读取加纳/多哥/尼日利亚开放工程类候选 13 条；11 条已在库并刷新核验日期；翻译复核云端收录的贡贝州巴兰加灌溉咨询意向征集（截止时刻更正为 16:00）；2 条（吉加瓦州、卡诺州 AGILE 数字设备供货）为 IT 采购，已排除；无新增"
   },
   {
    "id": "afdb",
@@ -251,8 +251,8 @@
    "kind": "国际机构",
    "url": "https://www.afdb.org/en/documents/category/procurement-notices",
    "status": "访问失败",
-   "checked_at": "2026-12-10T08:24:17.753Z",
-   "note": "2026-12-10 本机请求返回 HTTP 403；既有 AfDB 记录保持原样"
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 本机请求返回 HTTP 403；既有 AfDB 记录保持原样"
   },
   {
    "id": "afdb-gpn",
@@ -261,8 +261,8 @@
    "kind": "国际机构",
    "url": "https://www.afdb.org/en/documents/category/general-procurement-notices",
    "status": "访问失败",
-   "checked_at": "2026-12-10T08:24:17.753Z",
-   "note": "2026-12-10 本机请求返回 HTTP 403；既有 AfDB 记录保持原样"
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 本机请求返回 HTTP 403；既有 AfDB 记录保持原样"
   },
   {
    "id": "wapp",
@@ -290,9 +290,9 @@
    "country": "MULTI",
    "kind": "国际机构",
    "url": "https://www.ungm.org/Public/Notice",
-   "status": "访问失败",
-   "checked_at": "2026-12-10T08:24:17.753Z",
-   "note": "2026-12-10 本机请求返回 HTTP 403；未读取"
+   "status": "可访问，未逐条筛查",
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 HTTP 200（此前为 403），但公告列表由脚本加载，静态页面未读出公告条目，未逐条筛查"
   },
   {
    "id": "dgmarket",
@@ -301,8 +301,8 @@
    "kind": "会员",
    "url": "https://www.dgmarket.com/tenders/list.do?sub=tenders-in-Africa&locationISO=_s&updatedId=1w",
    "status": "未获授权",
-   "checked_at": "2026-12-10T08:24:17.753Z",
-   "note": "2026-12-10 ego 浏览器读取时 DGMarket 显示安全验证页面，按规则不绕过、不输入账号密码；保留既有 DGMarket 记录及其核验日期。"
+   "checked_at": "2026-12-11T08:03:15.416Z",
+   "note": "2026-12-11 ego 浏览器读取时 DGMarket 显示安全验证页面（dgmarket.json：ok=false、logged_in=false），按规则不绕过、不输入账号密码；保留既有 DGMarket 记录及其核验日期"
   }
  ],
  "items": [
@@ -2134,7 +2134,7 @@
    "conditions": "",
    "action": "登录官方平台下载招标文件，核实资格、保证金、工程量与截止时间后决定是否投标。",
    "risk": "意向征集阶段，需提交公司资质与经验；金额未披露；以采购方正式文件为准。",
-   "verified_at": "2026-12-09",
+   "verified_at": "2026-12-11",
    "terminal_at": null,
    "added_at": "2026-11-25T18:06:43.252Z",
    "id": "3265c934bd3a",
@@ -2169,7 +2169,7 @@
    "conditions": "",
    "action": "登录官方平台下载招标文件，核实资格、保证金、工程量与截止时间后决定是否投标。",
    "risk": "意向征集阶段，需提交公司资质与经验；金额未披露；以采购方正式文件为准。",
-   "verified_at": "2026-12-09",
+   "verified_at": "2026-12-11",
    "terminal_at": null,
    "added_at": "2026-11-25T18:06:43.252Z",
    "id": "9795a364363c",
@@ -2204,7 +2204,7 @@
    "conditions": "",
    "action": "登录官方平台下载招标文件，核实资格、保证金、工程量与截止时间后决定是否投标。",
    "risk": "意向征集阶段，需提交公司资质与经验；金额未披露；以采购方正式文件为准。",
-   "verified_at": "2026-12-09",
+   "verified_at": "2026-12-11",
    "terminal_at": null,
    "added_at": "2026-11-25T18:06:43.252Z",
    "id": "52d4e61fbd57",
@@ -2239,7 +2239,7 @@
    "conditions": "",
    "action": "登录官方平台下载招标文件，核实资格、保证金、工程量与截止时间后决定是否投标。",
    "risk": "意向征集阶段，需提交公司资质与经验；金额未披露；以采购方正式文件为准。",
-   "verified_at": "2026-12-09",
+   "verified_at": "2026-12-11",
    "terminal_at": null,
    "added_at": "2026-11-25T18:06:43.252Z",
    "id": "4aad949d00b9",
@@ -2859,7 +2859,7 @@
    "conditions": "",
    "action": "提交意向书（EOI），准备公司资质与同类监理业绩；截止前核对公告正文。",
    "risk": "意向征集阶段，仅为短名单入围；截止时刻以公告正文为准（官方列表 12:00）。",
-   "verified_at": "2026-12-09",
+   "verified_at": "2026-12-11",
    "terminal_at": null,
    "added_at": "2026-12-02T04:51:34.862Z",
    "id": "f28f2a6d75c1",
@@ -2894,7 +2894,7 @@
    "conditions": "",
    "action": "下载招标文件，核对各标段资格要求（业绩、财务、保函）与工程量，评估是否联合体投标。",
    "risk": "截止时间 2026-12-30 12:00（当地时间，WAT）；以公告正文为准。",
-   "verified_at": "2026-12-09",
+   "verified_at": "2026-12-11",
    "terminal_at": null,
    "added_at": "2026-12-02T04:51:34.862Z",
    "id": "638d5ed34e4b",
@@ -3170,7 +3170,7 @@
    "conditions": "",
    "terminal_at": null,
    "added_at": "2026-12-04T08:06:47.905Z",
-   "verified_at": "2026-12-09",
+   "verified_at": "2026-12-11",
    "verified_note": "2026-12-04 本机读取世界银行采购公告",
    "id": "wbOP00480632",
    "title": "多哥 161 kV Légbassito—Notsè—Kpalimé 输电线路及变电站工程（设计、供货与安装，2个标段）",
@@ -3204,7 +3204,7 @@
    "conditions": "",
    "terminal_at": null,
    "added_at": "2026-12-04T08:06:47.905Z",
-   "verified_at": "2026-12-09",
+   "verified_at": "2026-12-11",
    "verified_note": "2026-12-04 本机读取世界银行采购公告",
    "id": "wbOP00484938",
    "title": "纳萨拉瓦州 30 所初高中学校建设（5个标段）",
@@ -3375,7 +3375,7 @@
    "conditions": "",
    "action": "下载招标文件，核实本标包（UPG-L9）工程量、资格要求和投标保证金；截止时间按公告为 GMT 2027-01-14 10:00。",
    "risk": "世行资助国内竞争性招标，需满足资格与本地经验要求；金额未披露。",
-   "verified_at": "2026-12-09",
+   "verified_at": "2026-12-11",
    "terminal_at": null,
    "added_at": "2026-12-07T20:57:00.369Z",
    "id": "18f0c806f584",
@@ -3820,7 +3820,7 @@
    "conditions": "",
    "action": "按公告要求在 2026-12-22 12:00（当地时间）前提交意向书，准备同类施工监理业绩。",
    "risk": "截止时刻以公告正文为准（2026-12-22 正午，当地 WAT）；该项目与已收录的 DGMarket 条目 dg118973851 同一项目，注意不要重复跟进。",
-   "verified_at": "2026-12-10",
+   "verified_at": "2026-12-11",
    "terminal_at": null,
    "added_at": "2026-12-09T22:41:13.733Z",
    "id": "b9efd17917bb",
@@ -3880,29 +3880,28 @@
    "status": "开放中"
   },
   {
-   "location": "",
+   "location": "加纳大阿克拉大区特马西市（Kotobabi）",
    "ref_no": "",
    "amount": "未披露",
    "dgmarket_url": "",
    "dgmarket": false,
    "funder": "",
    "conditions": "",
-   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "云端自动收录，中文标题与工程范围待人工复核；金额未披露。",
+   "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
+   "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
    "verified_at": "2026-12-11",
    "terminal_at": null,
    "added_at": "2026-12-11T00:31:28.885Z",
-   "auto_ingested": true,
    "id": "d5552aecfa24",
-   "title": "CONSTRUCTION OF KG BLOCK AT KOTOBABI BASIC SCHOOL（中文标题待翻译）",
+   "title": "科托巴比（Kotobabi）基础学校幼儿园教学楼建设",
    "title_original": "CONSTRUCTION OF KG BLOCK AT KOTOBABI BASIC SCHOOL",
    "country": "GH",
    "sectors": [
     "建筑基础设施"
    ],
-   "sector_raw": "自动分类",
+   "sector_raw": "GHANEPS 列表（本机人工分类）",
    "entity": "TEMA WEST MUNICIPAL ASSEMBLY",
-   "scope": "CONSTRUCTION OF KG BLOCK AT KOTOBABI BASIC SCHOOL",
+   "scope": "特马西市议会为科托巴比基础学校新建 1 栋幼儿园（KG）教学楼（地方政府小型教育建筑）。",
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering",
    "published_at": "2026-12-10 18:37",
@@ -3911,34 +3910,32 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "2026-12-11 GHANEPS 官方列表读取",
+   "verified_note": "2026-12-11 复核 GHANEPS 官方列表原标题并整理中文信息",
    "status": "开放中"
   },
   {
-   "location": "",
+   "location": "加纳博诺东大区泰基曼市",
    "ref_no": "",
    "amount": "未披露",
    "dgmarket_url": "",
    "dgmarket": false,
    "funder": "",
    "conditions": "",
-   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "云端自动收录，中文标题与工程范围待人工复核；金额未披露。",
+   "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
+   "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
    "verified_at": "2026-12-11",
    "terminal_at": null,
    "added_at": "2026-12-11T00:31:28.885Z",
-   "auto_ingested": true,
    "id": "8bcdf468fb99",
-   "title": "24. Construction of 2 Storey 12-Unit Classroom Block with Library, Staff Common Room, Changing Room and Mechanized Borehole at Zongo M/A School, Techiman（中文标题待翻译）",
+   "title": "泰基曼宗戈 M/A 学校两层 12 间教室楼（含图书馆、教师办公室、更衣室及机械化钻井）建设",
    "title_original": "24. Construction of 2 Storey 12-Unit Classroom Block with Library, Staff Common Room, Changing Room and Mechanized Borehole at Zongo M/A School, Techiman",
    "country": "GH",
    "sectors": [
-    "水利灌溉",
     "建筑基础设施"
    ],
-   "sector_raw": "自动分类",
+   "sector_raw": "GHANEPS 列表（本机人工分类）",
    "entity": "Techiman Municipal Assembly",
-   "scope": "24. Construction of 2 Storey 12-Unit Classroom Block with Library, Staff Common Room, Changing Room and Mechanized Borehole at Zongo M/A School, Techiman",
+   "scope": "泰基曼市议会系列标包第 24 号：新建 1 栋两层 12 间教室楼，配套图书馆、教师公共办公室、更衣室，并打 1 眼机械化供水钻井。",
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering",
    "published_at": "2026-12-10 17:18",
@@ -3947,33 +3944,32 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "2026-12-11 GHANEPS 官方列表读取",
+   "verified_note": "2026-12-11 复核 GHANEPS 官方列表原标题并整理中文信息",
    "status": "开放中"
   },
   {
-   "location": "",
+   "location": "加纳大阿克拉大区特马西市（Adjei Kojo）",
    "ref_no": "",
    "amount": "未披露",
    "dgmarket_url": "",
    "dgmarket": false,
    "funder": "",
    "conditions": "",
-   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "云端自动收录，中文标题与工程范围待人工复核；金额未披露。",
+   "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
+   "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
    "verified_at": "2026-12-11",
    "terminal_at": null,
    "added_at": "2026-12-11T00:31:28.885Z",
-   "auto_ingested": true,
    "id": "3f45e6968e76",
-   "title": "CONSTRUCTION OF MATERNITY BLOCK AT ADJEI KOJO（中文标题待翻译）",
+   "title": "阿杰伊科乔（Adjei Kojo）产科楼建设",
    "title_original": "CONSTRUCTION OF MATERNITY BLOCK AT ADJEI KOJO",
    "country": "GH",
    "sectors": [
     "建筑基础设施"
    ],
-   "sector_raw": "自动分类",
+   "sector_raw": "GHANEPS 列表（本机人工分类）",
    "entity": "TEMA WEST MUNICIPAL ASSEMBLY",
-   "scope": "CONSTRUCTION OF MATERNITY BLOCK AT ADJEI KOJO",
+   "scope": "特马西市议会在阿杰伊科乔新建 1 栋产科（妇产）医疗楼（地方政府医疗建筑）。",
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering",
    "published_at": "2026-12-10 17:01",
@@ -3982,45 +3978,76 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "2026-12-11 GHANEPS 官方列表读取",
+   "verified_note": "2026-12-11 复核 GHANEPS 官方列表原标题并整理中文信息",
    "status": "开放中"
   },
   {
-   "location": "",
+   "location": "尼日利亚贡贝州巴兰加（Balanga）",
    "ref_no": "NG-GOMBE SPIN-583086-CS-QCBS",
    "amount": "未披露",
    "dgmarket_url": "",
    "dgmarket": false,
    "funder": "世界银行（项目 P179684）",
    "conditions": "",
-   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "云端自动收录，中文标题待复核；截止时刻以公告正文为准（on or before 4:00 pm (local time) on Wednesday, 23rd December, 2026 , in a sealed envelope marked EOI - Feasibility Study Review, DED and Construction Supervision - Balanga Irrigation Scheme ）",
+   "action": "准备意向书（公司资质、类似灌溉项目设计与监理业绩、关键人员），按公告要求以密封信封递交贡贝州水资源部 SPIN 项目执行单位；可与当地咨询公司组成联合体。",
+   "risk": "世界银行官方公告；仅为意向征集，入围短名单后才有建议书邀请。截止时刻：公告原文为 2026-12-23 下午 4:00（当地时间），云端自动收录时误记为 04:00，本次已更正为 16:00；以纸质密封信封递交。",
    "verified_at": "2026-12-11",
    "terminal_at": null,
    "added_at": "2026-12-11T00:31:28.885Z",
-   "auto_ingested": true,
    "id": "94436d5809aa",
-   "title": "CONSULTANCY SERVICES FOR THE REVIEW AND UPDATE OF THE FEASIBILITY STUDY, PHASE 1 (EXISTING) DETAILED ENGINEERING DESIGN AND CONSTRUCTION SUPERVISION, PREPARATION OF PHASE II EXPANSION)  AND UPDATE OF THE BALANGA IRRIGATION SCHEME.（中文标题待翻译）",
+   "title": "贡贝州巴兰加灌溉项目可研复核更新、一期详细设计与施工监理及二期扩建准备咨询意向征集",
    "title_original": "CONSULTANCY SERVICES FOR THE REVIEW AND UPDATE OF THE FEASIBILITY STUDY, PHASE 1 (EXISTING) DETAILED ENGINEERING DESIGN AND CONSTRUCTION SUPERVISION, PREPARATION OF PHASE II EXPANSION)  AND UPDATE OF THE BALANGA IRRIGATION SCHEME.",
    "country": "NG",
    "sectors": [
-    "电力电气",
     "水利灌溉",
-    "建筑基础设施",
     "工程咨询"
    ],
-   "sector_raw": "自动分类",
+   "sector_raw": "世界银行公告（本机人工分类）",
    "entity": "GOMBE SPIN",
-   "scope": "GOMBE STATE GOVERNMENT GOMBE STATE MINISTRY OF WATER OF WATER RESOURCES. SUSTAINABLE POWER AND IRRIGATION FOR NIGERIA (SPIN) PROJECT Gombe State Project Implementation Unit (SPIU) IDA Credit No: IDA76370 REQUEST FOR EXPRESSIONS OF INTEREST (REOI) (CONSULTING SERVICES - FIRMS SELECTION) CONSULTANCY SERVICES FOR THE REVIEW AND UPDATE OF THE FEASIBILITY STUDY, PHASE 1 (EXISTING) DETAILED ENGINEERING ",
+   "scope": "世界银行 SPIN（尼日利亚可持续电力与灌溉）项目贡贝州项目执行单位征集咨询公司：复核更新巴兰加灌溉项目可行性研究，完成一期（既有工程）详细工程设计与施工监理，并编制二期扩建方案（QCBS 选择）。",
    "stage": "意向征集",
    "stage_note": "Request for Expression of Interest；Quality And Cost-Based Selection",
    "published_at": "2026-12-09",
-   "deadline": "2026-12-23 04:00",
+   "deadline": "2026-12-23 16:00",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485313",
    "origin": "世界银行",
    "origin_type": "国际机构官方",
    "discovery": "世界银行采购公告 API（云端自动收录）",
-   "verified_note": "2026-12-11 世界银行 API 读取",
+   "verified_note": "2026-12-11 复核世界银行公告正文并整理中文信息",
+   "status": "开放中"
+  },
+  {
+   "location": "加纳博诺东大区泰基曼市",
+   "ref_no": "",
+   "amount": "未披露",
+   "dgmarket_url": "",
+   "dgmarket": false,
+   "funder": "",
+   "conditions": "",
+   "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
+   "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。 GHANEPS 列表显示截止时间为 2027-12-28 10:00，同一业主同系列标包（第 24 号）截止为 2026-12-28 10:00，年份可能为录入错误，请以招标文件为准。",
+   "verified_at": "2026-12-11",
+   "terminal_at": null,
+   "added_at": "2026-12-11T08:03:15.416Z",
+   "id": "398cf7b29519",
+   "title": "泰基曼宗戈复临会初中（Zongo Adventist JHS）6 间教室楼（含 6 位水冲厕所、图书馆、教师办公室、电脑室）建设",
+   "title_original": "20. Construction of 1 No. 6 Unit classroom block with 6-seater water closet, Library, staff common room, and computer room at Zongo Adventist JHS in Techiman.",
+   "country": "GH",
+   "sectors": [
+    "建筑基础设施"
+   ],
+   "sector_raw": "GHANEPS 列表（本机人工分类）",
+   "entity": "Techiman Municipal Assembly",
+   "scope": "泰基曼市议会系列标包第 20 号：新建 1 栋 6 间教室楼，配套 6 位水冲厕所、图书馆、教师公共办公室及电脑室。",
+   "stage": "正式招标",
+   "stage_note": "National Competitive Tendering",
+   "published_at": "2026-12-10 13:43",
+   "deadline": "2027-12-28 10:00",
+   "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4207881",
+   "origin": "GHANEPS",
+   "origin_type": "政府官方",
+   "discovery": "GHANEPS 当前招标列表（本机任务）",
+   "verified_note": "2026-12-11 GHANEPS 官方列表读取",
    "status": "开放中"
   }
  ]
