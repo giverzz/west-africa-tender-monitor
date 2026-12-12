@@ -1422,5 +1422,69 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-04T14:00:00.000Z",
   "purged_at": "2026-12-11T00:31:28.930Z"
+ },
+ {
+  "id": "3be2811bc9bd",
+  "title": "卡诺州 L-PRES 项目 60 处太阳能水井、水塔及畜牧饮水点建设与牧草地开发",
+  "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480549",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-08T11:00:00.000Z",
+  "purged_at": "2026-12-12T00:43:45.390Z"
+ },
+ {
+  "id": "17340f70b727",
+  "title": "卡诺州 L-PRES 项目基础设施建设与修复（新建屠宰场、3 座屠宰房、3 座活禽市场及 Bunkure、Dangora、Rano 畜牧育种中心）",
+  "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00480566",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-08T11:00:00.000Z",
+  "purged_at": "2026-12-12T00:43:45.390Z"
+ },
+ {
+  "id": "500ca3a334b7",
+  "title": "克罗沃市 Nungua Zongo 社区诊所建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4002891",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-08T08:17:00.000Z",
+  "purged_at": "2026-12-12T00:43:45.390Z"
+ },
+ {
+  "id": "651d9c5b2668",
+  "title": "安洛加区议会 Anloga Low-Cost 3 套半独立式护士宿舍建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4038627",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-08T11:00:00.000Z",
+  "purged_at": "2026-12-12T00:43:45.390Z"
+ },
+ {
+  "id": "b11e34015dc6",
+  "title": "安洛加区 Devegodo 跨 Deve 河木质人行桥建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4038242",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-08T11:00:00.000Z",
+  "purged_at": "2026-12-12T00:43:45.390Z"
+ },
+ {
+  "id": "4fe860c7b0c9",
+  "title": "尼日利亚 UNICEF 光伏系统评估与新建光伏系统安装",
+  "url": "https://www.ungm.org/Public/Notice/322681",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-08T11:30:00.000Z",
+  "purged_at": "2026-12-12T00:43:45.390Z"
+ },
+ {
+  "id": "5c3a82b65d5b",
+  "title": "Ekumfi 区 Otabanadze 社区卫生服务站（CHPS）院落及3套住房建设、围墙与院落硬化、带高位水箱机械化钻井",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4041186",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-08T10:00:00.000Z",
+  "purged_at": "2026-12-12T00:43:45.390Z"
+ },
+ {
+  "id": "3f3c043f901d",
+  "title": "Construction of Office Building（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4050112",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-04T10:00:00.000Z",
+  "purged_at": "2026-12-12T00:43:45.390Z"
  }
 ]
