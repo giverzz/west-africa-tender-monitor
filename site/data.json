@@ -3,16 +3,16 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-12T08:07:38.684Z",
+  "last_success_at": "2026-12-12T23:17:53.407Z",
   "last_run": {
-   "started_at": "2026-12-12T08:01:21Z",
-   "finished_at": "2026-12-12T08:07:38.684Z",
+   "started_at": "2026-12-12T23:17:34Z",
+   "finished_at": "2026-12-12T23:17:53.407Z",
    "result": "成功",
-   "runner": "本机任务",
-   "note": "GHANEPS、世界银行、DGMarket 已读取；新增 11 条（DGMarket 发现），补链 10 条，刷新核验 14 条；AfDB 403、OSMAPT 无响应；REA、InterCom 已核验无新增；其余来源可访问但未逐条筛查。"
+   "runner": "GitHub Actions 云端",
+   "note": "云端更新：GHANEPS 新增 2、世界银行新增 1；DGMarket 与其他来源由本机任务读取。"
   },
   "dgmarket_authorized": true,
-  "built_at": "2026-12-12T08:09:03.340Z",
+  "built_at": "2026-12-12T23:17:53.445Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
@@ -23,8 +23,8 @@
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
    "status": "已核验并更新",
-   "checked_at": "2026-12-12T08:07:38.662Z",
-   "note": "2026-12-12 本机读取 8 页 80 行；未在库的 33 条为车辆、家具、IT（ECG Cyber Arc 续费、电动车、服务器）、医疗设备、碳粉、体检服务、Bui 电力局工具采购等非工程采购，或已截止的小型工程，均未收录；无新增；刷新 8 条核验日期（含世界银行）"
+   "checked_at": "2026-12-12T23:17:53.407Z",
+   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 2 条工程类招标，刷新 0 条既有记录核验日期。"
   },
   {
    "id": "ppa",
@@ -233,8 +233,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
    "status": "已核验并更新",
-   "checked_at": "2026-12-12T08:07:38.662Z",
-   "note": "2026-12-12 本机读取加纳/多哥/尼日利亚开放工程类候选 13 条；11 条已在库并刷新核验日期；2 条（吉加瓦州、卡诺州 AGILE 数字设备供货）为 IT 采购，已排除；另经 DGMarket 发现并核对世界银行原文，新增多哥 PASLT 钢轨、混凝土轨枕两条国际招标（货物供货）；同项目个人咨询顾问意向征集（OP00486692）为个人咨询，未收录"
+   "checked_at": "2026-12-12T23:17:53.407Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 14 条，自动新增 1 条。"
   },
   {
    "id": "wb-proc",
@@ -243,8 +243,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
    "status": "已核验并更新",
-   "checked_at": "2026-12-12T08:07:38.662Z",
-   "note": "2026-12-12 本机读取加纳/多哥/尼日利亚开放工程类候选 13 条；11 条已在库并刷新核验日期；2 条（吉加瓦州、卡诺州 AGILE 数字设备供货）为 IT 采购，已排除；另经 DGMarket 发现并核对世界银行原文，新增多哥 PASLT 钢轨、混凝土轨枕两条国际招标（货物供货）；同项目个人咨询顾问意向征集（OP00486692）为个人咨询，未收录"
+   "checked_at": "2026-12-12T23:17:53.407Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 14 条，自动新增 1 条。"
   },
   {
    "id": "afdb",
@@ -847,9 +847,9 @@
    "risk": "该门户为新上线平台，列表中同期另有一条明显为测试的无意义标题记录，公告真实性与标段信息须以门户内正式招标文件及 NDDC 书面确认为准；标题宽泛、未披露金额与具体地点；published_at 无官方发布日期，门户仅显示相对时间。",
    "verified_at": "2026-11-16",
    "verified_note": "2026-11-12 NDDC 电子采购门户 Latest Tender Notices（仍显示 ACTIVE）核验，信息无变化",
-   "terminal_at": null,
+   "terminal_at": "2026-12-12T22:59:00.000Z",
    "added_at": "2026-11-11T07:54:01Z",
-   "status": "开放中",
+   "status": "已截止（待评审）",
    "completeness": 10,
    "deadline_ms": 1797116340000
   },
@@ -4410,6 +4410,45 @@
    "status": "开放中",
    "completeness": 10,
    "deadline_ms": 1797375540000
+  },
+  {
+   "location": "",
+   "ref_no": "FMWR&S/SPIN/QCBS/CS/2026/37",
+   "amount": "未披露",
+   "dgmarket_url": "",
+   "dgmarket": false,
+   "funder": "世界银行（项目 P179684）",
+   "conditions": "",
+   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
+   "risk": "云端自动收录，中文标题待复核；截止时刻以公告正文为准（on or before 2:00 p）",
+   "verified_at": "2026-12-12",
+   "terminal_at": null,
+   "added_at": "2026-12-12T23:17:53.407Z",
+   "auto_ingested": true,
+   "id": "225819054ded",
+   "title": "ENGAGEMENT OF A TECHNICAL ASSISTANT FOR CADASTRAL MAPPING, CAPACITY BUILDING, ESTABLISHMENT AND STRENGTHENING OF WATER USERS' ASSOCIATION (WUA)（中文标题待翻译）",
+   "title_original": "ENGAGEMENT OF A TECHNICAL ASSISTANT FOR CADASTRAL MAPPING, CAPACITY BUILDING, ESTABLISHMENT AND STRENGTHENING OF WATER USERS' ASSOCIATION (WUA)",
+   "country": "NG",
+   "sectors": [
+    "电力电气",
+    "水利灌溉",
+    "建筑基础设施"
+   ],
+   "sector_raw": "自动分类",
+   "entity": "Federal Ministry of Water Resources and Sanitation",
+   "scope": "FEDERAL GOVERNMENT OF NIGERIA FEDERAL MINISTRY OF WATER RESOURCES AND SANITATION SUSTAINABLE POWER AND IRRIGATION FOR NIGERIA (SPIN) PROJECT IDA Credit No: IDA 76370 REQUEST FOR EXPRESSIONS OF INTEREST FOR CONSULTANCY SERVICES Assignment Title: ENGAGEMENT OF A CONSULTING FIRM FOR THE CADASTRAL MAPPING, CAPACITY BUILDING, ESTABLISHMENT AND STRENGTHENING OF WATER USERS&#39; ASSOCIATION (WUA) UNDER T",
+   "stage": "意向征集",
+   "stage_note": "Request for Expression of Interest；Quality And Cost-Based Selection",
+   "published_at": "2026-12-11",
+   "deadline": "2027-01-07 14:00",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486380",
+   "origin": "世界银行",
+   "origin_type": "国际机构官方",
+   "discovery": "世界银行采购公告 API（云端自动收录）",
+   "verified_note": "2026-12-12 世界银行 API 读取",
+   "status": "开放中",
+   "completeness": 10,
+   "deadline_ms": 1799326800000
   }
  ]
 }
