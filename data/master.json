@@ -3,13 +3,13 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-13T19:44:33.791Z",
+  "last_success_at": "2026-12-13T22:59:59.313Z",
   "last_run": {
-   "started_at": "2026-12-13T19:40:54Z",
-   "finished_at": "2026-12-13T19:44:33.791Z",
+   "started_at": "2026-12-13T22:59:41Z",
+   "finished_at": "2026-12-13T22:59:59.313Z",
    "result": "成功",
-   "runner": "本机任务",
-   "note": "本机更新：GHANEPS、世界银行读取成功，无新增工程类公告；翻译云端收录 1 条；刷新核验 59 条；DGMarket 页面加载超时，记为未获授权；其余来源页面与昨日相同。"
+   "runner": "GitHub Actions 云端",
+   "note": "云端更新：GHANEPS 新增 4、世界银行新增 0；DGMarket 与其他来源由本机任务读取。"
   },
   "dgmarket_authorized": false
  },
@@ -20,9 +20,9 @@
    "country": "GH",
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
-   "status": "已核验无新增",
-   "checked_at": "2026-12-13T19:44:33.790Z",
-   "note": "2026-12-13 本机读取当前招标列表 8 页（80 条）：工程/能源相关均已在库；新出现的 ECG 电动汽车采购（车辆，排除）及 2 条已截止项目未收录；59 条记录刷新核验日期（含世界银行）。"
+   "status": "已核验并更新",
+   "checked_at": "2026-12-13T22:59:59.313Z",
+   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 4 条工程类招标，刷新 0 条既有记录核验日期。"
   },
   {
    "id": "ppa",
@@ -231,8 +231,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
    "status": "已核验无新增",
-   "checked_at": "2026-12-13T19:44:33.790Z",
-   "note": "2026-12-13 本机读取世界银行采购公告 API（加纳/多哥/尼日利亚），开放工程类候选 14 条：12 条已在库；新出现 2 条为吉加瓦州、卡诺州 AGILE 项目电脑/投影仪等 IT 设备采购（排除）；翻译云端自动收录的 SPIN 用水者协会咨询 1 条。"
+   "checked_at": "2026-12-13T22:59:59.313Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 14 条，自动新增 0 条。"
   },
   {
    "id": "wb-proc",
@@ -241,8 +241,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
    "status": "已核验无新增",
-   "checked_at": "2026-12-13T19:44:33.790Z",
-   "note": "2026-12-13 本机读取世界银行采购公告 API（加纳/多哥/尼日利亚），开放工程类候选 14 条：12 条已在库；新出现 2 条为吉加瓦州、卡诺州 AGILE 项目电脑/投影仪等 IT 设备采购（排除）；翻译云端自动收录的 SPIN 用水者协会咨询 1 条。"
+   "checked_at": "2026-12-13T22:59:59.313Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 14 条，自动新增 0 条。"
   },
   {
    "id": "afdb",

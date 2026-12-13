@@ -1526,5 +1526,37 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-10T18:00:00.000Z",
   "purged_at": "2026-12-13T19:44:33.937Z"
+ },
+ {
+  "id": "7c1229806391",
+  "title": "Construction of 1No 2Unit kindergarten block with office,severy,storage,gender segregated washrooms at Akenkausu Islamic（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4068836",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-10T18:00:00.000Z",
+  "purged_at": "2026-12-13T22:59:59.356Z"
+ },
+ {
+  "id": "b7ca80bf202a",
+  "title": "Construction of 1No CHPS compound with staff accommodation at Aperade Railway（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4070339",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-10T18:00:00.000Z",
+  "purged_at": "2026-12-13T22:59:59.356Z"
+ },
+ {
+  "id": "5c3a82b65d5b",
+  "title": "Construction of 1no.CHPs compound with 3-unit residence, fencing and concreting of yard, Drilling and mechanization of 1no. Borehole with overhead tank at Ekumfi Otabanadze（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4041186",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-08T10:00:00.000Z",
+  "purged_at": "2026-12-13T22:59:59.356Z"
+ },
+ {
+  "id": "3f3c043f901d",
+  "title": "Construction of Office Building（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4050112",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-04T10:00:00.000Z",
+  "purged_at": "2026-12-13T22:59:59.356Z"
  }
 ]
