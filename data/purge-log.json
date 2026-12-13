@@ -1502,5 +1502,29 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-04T10:00:00.000Z",
   "purged_at": "2026-12-12T23:17:53.445Z"
+ },
+ {
+  "id": "bc08439f25db",
+  "title": "UNICEF 塔马利 NORRIP 大楼金属屋面修缮（为加装光伏做准备）",
+  "url": "https://www.ungm.org/Public/Notice/323186",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-10T16:00:00.000Z",
+  "purged_at": "2026-12-13T19:44:33.937Z"
+ },
+ {
+  "id": "gh4068836",
+  "title": "Achiase 区 Akenkausu 伊斯兰学校 2 间幼儿园教室楼建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4068836",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-10T18:00:00.000Z",
+  "purged_at": "2026-12-13T19:44:33.937Z"
+ },
+ {
+  "id": "gh4070339",
+  "title": "Achiase 区 Aperade Railway CHPS 社区卫生站及员工宿舍建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4070339",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-10T18:00:00.000Z",
+  "purged_at": "2026-12-13T19:44:33.937Z"
  }
 ]
