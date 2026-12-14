@@ -12,7 +12,7 @@
    "note": "本机更新：GHANEPS、世界银行、DGMarket 读取成功，无新增工程类公告；刷新核验 70 条；AfDB 403、OSMAPT 无响应，其余来源页面与昨日相同。"
   },
   "dgmarket_authorized": true,
-  "built_at": "2026-12-14T08:07:54.388Z",
+  "built_at": "2026-12-14T08:09:07.084Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
