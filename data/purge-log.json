@@ -1566,5 +1566,69 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-10T23:59:00.000Z",
   "purged_at": "2026-12-14T08:07:54.388Z"
+ },
+ {
+  "id": "7b94d5243e9f",
+  "title": "尼日尔三角洲发展委员会（NDDC）行政办公楼建设及修复",
+  "url": "https://eprocurement.nddc.gov.ng/",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-11T22:59:00.000Z",
+  "purged_at": "2026-12-15T03:57:53.114Z"
+ },
+ {
+  "id": "9b98f7e6afaa",
+  "title": "加纳电网公司（GRIDCo）监管审计（技术与运营审计）咨询服务选聘",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=3993572",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-11T13:00:00.000Z",
+  "purged_at": "2026-12-15T03:57:53.114Z"
+ },
+ {
+  "id": "d79bdec12c80",
+  "title": "塔诺北市政议会：Subriso 标准社区卫生服务站（CHPS）及1套单间职工宿舍建设与配套",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4080716",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-11T16:00:00.000Z",
+  "purged_at": "2026-12-15T03:57:53.114Z"
+ },
+ {
+  "id": "4097650gh27",
+  "title": "Teshie 护理与助产培训学校两层 7 单元专业教学楼及附属设施建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4097650",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-11T10:00:00.000Z",
+  "purged_at": "2026-12-15T03:57:53.114Z"
+ },
+ {
+  "id": "7c1229806391",
+  "title": "Construction of 1No 2Unit kindergarten block with office,severy,storage,gender segregated washrooms at Akenkausu Islamic（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4068836",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-10T18:00:00.000Z",
+  "purged_at": "2026-12-15T03:57:53.114Z"
+ },
+ {
+  "id": "b7ca80bf202a",
+  "title": "Construction of 1No CHPS compound with staff accommodation at Aperade Railway（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4070339",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-10T18:00:00.000Z",
+  "purged_at": "2026-12-15T03:57:53.114Z"
+ },
+ {
+  "id": "5c3a82b65d5b",
+  "title": "Construction of 1no.CHPs compound with 3-unit residence, fencing and concreting of yard, Drilling and mechanization of 1no. Borehole with overhead tank at Ekumfi Otabanadze（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4041186",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-08T10:00:00.000Z",
+  "purged_at": "2026-12-15T03:57:53.114Z"
+ },
+ {
+  "id": "3f3c043f901d",
+  "title": "Construction of Office Building（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4050112",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-04T10:00:00.000Z",
+  "purged_at": "2026-12-15T03:57:53.114Z"
  }
 ]
