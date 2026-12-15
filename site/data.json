@@ -12,7 +12,7 @@
    "note": "GHANEPS、世界银行读取成功，无新增工程类公告；DGMarket 读取超时未取得数据；刷新核验0条；AfDB 403、OSMAPT 无响应、PPA 404，其余来源仅确认可访问。"
   },
   "dgmarket_authorized": false,
-  "built_at": "2026-12-15T08:14:49.862Z",
+  "built_at": "2026-12-15T08:15:33.508Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
