@@ -3,13 +3,13 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-16T03:04:35.980Z",
+  "last_success_at": "2026-12-16T08:03:14.320Z",
   "last_run": {
-   "started_at": "2026-12-16T03:04:15Z",
-   "finished_at": "2026-12-16T03:04:35.980Z",
+   "started_at": "2026-12-16T08:02:16Z",
+   "finished_at": "2026-12-16T08:03:14.320Z",
    "result": "成功",
-   "runner": "GitHub Actions 云端",
-   "note": "云端更新：GHANEPS 新增 8、世界银行新增 0；DGMarket 与其他来源由本机任务读取。"
+   "runner": "本机任务",
+   "note": "GHANEPS 与世界银行读取成功；翻译复核 3 条自动收录记录；DGMarket 遇安全验证未读取；其余来源本次未逐条筛查，记录保持原样。"
   },
   "dgmarket_authorized": false
  },
@@ -21,8 +21,8 @@
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
    "status": "已核验并更新",
-   "checked_at": "2026-12-16T03:04:35.980Z",
-   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 8 条工程类招标，刷新 41 条既有记录核验日期。"
+   "checked_at": "2026-12-16T08:03:14.320Z",
+   "note": "读取 8 页共 80 条；云端已自动收录 3 条加纳区县级土建招标，本机完成中文翻译复核。"
   },
   {
    "id": "ppa",
@@ -231,8 +231,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
    "status": "已核验无新增",
-   "checked_at": "2026-12-16T03:04:35.980Z",
-   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 12 条，自动新增 0 条。"
+   "checked_at": "2026-12-16T08:03:14.320Z",
+   "note": "wb-fetch 读取：GH/TG/NG 各 80 条，候选 12 条，其中 10 条已收录，2 条为 AGILE 项目 IT 设备采购，非工程范围，未收录。"
   },
   {
    "id": "wb-proc",
@@ -241,8 +241,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
    "status": "已核验无新增",
-   "checked_at": "2026-12-16T03:04:35.980Z",
-   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 12 条，自动新增 0 条。"
+   "checked_at": "2026-12-16T08:03:14.320Z",
+   "note": "同上，新增 0。"
   },
   {
    "id": "afdb",
@@ -301,8 +301,8 @@
    "kind": "会员",
    "url": "https://www.dgmarket.com/tenders/list.do?sub=tenders-in-Africa&locationISO=_s&updatedId=1w",
    "status": "未获授权",
-   "checked_at": "2026-12-15T08:14:49.726Z",
-   "note": "ego 浏览器读取 DGMarket 列表超时（page.goto 60s），未读取；保留既有记录及核验日期。"
+   "checked_at": "2026-12-16T08:03:14.320Z",
+   "note": "2026-12-16 ego 浏览器访问 DGMarket 出现安全验证页，按规则未绕过、未输入任何信息；既有 DGMarket 记录保持原核验日期。"
   }
  ],
  "items": [
@@ -3910,21 +3910,20 @@
    "status": "开放中"
   },
   {
-   "location": "",
+   "location": "加纳阿散蒂区曼蓬 Kofiase",
    "ref_no": "",
    "amount": "未披露",
    "dgmarket_url": "",
    "dgmarket": false,
    "funder": "",
    "conditions": "",
-   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "云端自动收录，中文标题与工程范围待人工复核；金额未披露。",
+   "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；截止 2026-12-30 14:00。",
+   "risk": "区县级小型土建工程，倾向本地承包商；金额未披露，以招标文件为准。",
    "verified_at": "2026-12-16",
    "terminal_at": null,
    "added_at": "2026-12-16T03:04:35.980Z",
-   "auto_ingested": true,
    "id": "e3ca4e192ec6",
-   "title": "Continuation and Completion of Ground Floor of the Kofiase Polyclinic, Mampong-Ashanti ,phase I-B（中文标题待翻译）",
+   "title": "曼蓬-阿散蒂 Kofiase 综合诊所一层续建与竣工（I-B 期）",
    "title_original": "Continuation and Completion of Ground Floor of the Kofiase Polyclinic, Mampong-Ashanti ,phase I-B",
    "country": "GH",
    "sectors": [
@@ -3932,7 +3931,7 @@
    ],
    "sector_raw": "自动分类",
    "entity": "Mampong Municipal Assembly",
-   "scope": "Continuation and Completion of Ground Floor of the Kofiase Polyclinic, Mampong-Ashanti ,phase I-B",
+   "scope": "Kofiase 综合诊所一层的续建与竣工工程（I-B 期），国内竞争性招标。",
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering",
    "published_at": "2026-12-15 18:20",
@@ -3941,34 +3940,33 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "2026-12-16 GHANEPS 官方列表读取",
+   "verified_note": "2026-12-16 依 GHANEPS 官方列表条目翻译复核（未下载招标文件）",
    "status": "开放中"
   },
   {
-   "location": "",
+   "location": "加纳阿散蒂区曼蓬市（Woraso-B）",
    "ref_no": "",
    "amount": "未披露",
    "dgmarket_url": "",
    "dgmarket": false,
    "funder": "",
    "conditions": "",
-   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "云端自动收录，中文标题与工程范围待人工复核；金额未披露。",
+   "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；截止 2026-12-30 14:00。",
+   "risk": "区县级小型土建工程，倾向本地承包商；金额未披露，以招标文件为准。",
    "verified_at": "2026-12-16",
    "terminal_at": null,
    "added_at": "2026-12-16T03:04:35.980Z",
-   "auto_ingested": true,
    "id": "6402b46eb3e0",
-   "title": "Construction of 2-Unit KG Classroom Block with Ancilliary Facilities and 1No. Mechanised Borehole at Woraso-B（中文标题待翻译）",
+   "title": "Woraso-B 2 间幼儿园教室楼及附属设施、1 口机井建设",
    "title_original": "Construction of 2-Unit KG Classroom Block with Ancilliary Facilities and 1No. Mechanised Borehole at Woraso-B",
    "country": "GH",
    "sectors": [
-    "水利灌溉",
-    "建筑基础设施"
+    "建筑基础设施",
+    "水利灌溉"
    ],
    "sector_raw": "自动分类",
    "entity": "Mampong Municipal Assembly",
-   "scope": "Construction of 2-Unit KG Classroom Block with Ancilliary Facilities and 1No. Mechanised Borehole at Woraso-B",
+   "scope": "建设 2 间幼儿园教室楼及附属设施，并配 1 口机械化水井，国内竞争性招标。",
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering",
    "published_at": "2026-12-15 18:05",
@@ -3977,34 +3975,33 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "2026-12-16 GHANEPS 官方列表读取",
+   "verified_note": "2026-12-16 依 GHANEPS 官方列表条目翻译复核（未下载招标文件）",
    "status": "开放中"
   },
   {
-   "location": "",
+   "location": "加纳阿散蒂区曼蓬市（Bunuso）",
    "ref_no": "",
    "amount": "未披露",
    "dgmarket_url": "",
    "dgmarket": false,
    "funder": "",
    "conditions": "",
-   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "云端自动收录，中文标题与工程范围待人工复核；金额未披露。",
+   "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；截止 2026-12-30 14:00。",
+   "risk": "区县级小型土建工程，倾向本地承包商；金额未披露，以招标文件为准。",
    "verified_at": "2026-12-16",
    "terminal_at": null,
    "added_at": "2026-12-16T03:04:35.980Z",
-   "auto_ingested": true,
    "id": "7e882d506804",
-   "title": "Construction of 1 NO. 6 Unit Classroom Block with Ancillary facilities and 1No. Mechanized Borehole at Bunuso Primary School-B（中文标题待翻译）",
+   "title": "Bunuso 小学 6 间教室楼及附属设施、1 口机井建设",
    "title_original": "Construction of 1 NO. 6 Unit Classroom Block with Ancillary facilities and 1No. Mechanized Borehole at Bunuso Primary School-B",
    "country": "GH",
    "sectors": [
-    "水利灌溉",
-    "建筑基础设施"
+    "建筑基础设施",
+    "水利灌溉"
    ],
    "sector_raw": "自动分类",
    "entity": "Mampong Municipal Assembly",
-   "scope": "Construction of 1 NO. 6 Unit Classroom Block with Ancillary facilities and 1No. Mechanized Borehole at Bunuso Primary School-B",
+   "scope": "建设 1 栋 6 间教室楼及附属设施，并配 1 口机械化水井，国内竞争性招标。",
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering",
    "published_at": "2026-12-15 17:29",
@@ -4013,7 +4010,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "2026-12-16 GHANEPS 官方列表读取",
+   "verified_note": "2026-12-16 依 GHANEPS 官方列表条目翻译复核（未下载招标文件）",
    "status": "开放中"
   }
  ]
