@@ -12,7 +12,7 @@
    "note": "GHANEPS 与世界银行读取成功；新增 5 条（GHANEPS），刷新 53 条既有记录核验日期；DGMarket 遇 Cloudflare 安全验证未读取；AfDB 403、OSMAPT 超时；其余来源可访问但多为动态加载，未逐条筛查。"
   },
   "dgmarket_authorized": false,
-  "built_at": "2026-12-17T08:06:11.410Z",
+  "built_at": "2026-12-17T08:06:59.286Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
