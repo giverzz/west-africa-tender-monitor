@@ -18,7 +18,8 @@ try {
     let got = 0, total = '';
     for (let p = 1; p <= MAX_PAGES; p++) {
       const url = `https://www.dgmarket.com/tenders/list.do?sub=tenders-in-Africa&locationISO=${loc}&updatedId=1w&d-446978-p=${p}`;
-      await page.goto(url, { timeout: 60000 });
+      try { await page.goto(url, { timeout: 60000 }); }
+      catch (e) { if (!/navigation committed/.test(String(e && e.message))) throw e; }
       const r = await page.evaluate(() => {
         const body = document.body.innerText;
         const blocked = /security verification|正在进行安全验证|Just a moment|请稍候/i.test(document.title + ' ' + body.slice(0, 400));
