@@ -1718,5 +1718,101 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-08T10:00:00.000Z",
   "purged_at": "2026-12-16T18:13:08.883Z"
+ },
+ {
+  "id": "68bfdde6ee76",
+  "title": "建设 1 栋两层 5 卧室市/区行政首长（MCE）官邸平房，位于 Afiaman",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4022991",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-14T11:00:00.000Z",
+  "purged_at": "2026-12-17T14:32:31.801Z"
+ },
+ {
+  "id": "f4b32ec2bcf8",
+  "title": "Pokuase 卫理公会学校单层6间教室建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4062359",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-14T12:00:00.000Z",
+  "purged_at": "2026-12-17T14:32:31.801Z"
+ },
+ {
+  "id": "d8f76a2657ba",
+  "title": "Mampong-Ashanti Kofiase 综合诊所一层续建与竣工（一期）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4090164",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-14T14:00:00.000Z",
+  "purged_at": "2026-12-17T14:32:31.801Z"
+ },
+ {
+  "id": "1f846bbd595c",
+  "title": "Woraso 2 间幼儿园教室楼及配套设施与机械钻井建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4089565",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-14T14:00:00.000Z",
+  "purged_at": "2026-12-17T14:32:31.801Z"
+ },
+ {
+  "id": "cb7d4060a846",
+  "title": "Bunuso 小学 6 间教室楼及配套设施与机械钻井建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4089360",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-14T14:00:00.000Z",
+  "purged_at": "2026-12-17T14:32:31.801Z"
+ },
+ {
+  "id": "d508c06a9d5e",
+  "title": "布雷曼-布拉瓦（Breman Brakwa）12 间可上锁商铺建设工程",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4129247",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-14T10:00:00.000Z",
+  "purged_at": "2026-12-17T14:32:31.801Z"
+ },
+ {
+  "id": "d2cef7a3b810",
+  "title": "普兰（Prang）货运车站 1 层 12 间可上锁商铺、候车棚及室外工程",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4107640",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-14T10:00:00.000Z",
+  "purged_at": "2026-12-17T14:32:31.801Z"
+ },
+ {
+  "id": "6a86a9c38bbd",
+  "title": "普兰（Prang）消防站、救护站、投标区及机井建设工程",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4107774",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-14T10:00:00.000Z",
+  "purged_at": "2026-12-17T14:32:31.801Z"
+ },
+ {
+  "id": "6e7a4bb70241",
+  "title": "CONSTRUCTION OF A 2-STOREY 7 UNIT SPECIALIST TEACHING BLOCK WITH ANCILLIARY FACILITIES AT TESHIE NURSING AND MIDWIFERY TRAINING SCHOOL（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4097650",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-11T10:00:00.000Z",
+  "purged_at": "2026-12-17T14:32:31.801Z"
+ },
+ {
+  "id": "7c1229806391",
+  "title": "Construction of 1No 2Unit kindergarten block with office,severy,storage,gender segregated washrooms at Akenkausu Islamic（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4068836",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-10T18:00:00.000Z",
+  "purged_at": "2026-12-17T14:32:31.801Z"
+ },
+ {
+  "id": "b7ca80bf202a",
+  "title": "Construction of 1No CHPS compound with staff accommodation at Aperade Railway（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4070339",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-10T18:00:00.000Z",
+  "purged_at": "2026-12-17T14:32:31.801Z"
+ },
+ {
+  "id": "d79bdec12c80",
+  "title": "Construction and Furnishing of 1No. Standard CHPs Compound and Construction of 1No. 1-Bedroom Staff Accommodation at Subriso（中文标题待翻译）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4080716",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-11T16:00:00.000Z",
+  "purged_at": "2026-12-17T14:32:31.801Z"
  }
 ]
