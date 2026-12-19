@@ -3,16 +3,15 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-18T14:14:12.347Z",
+  "last_success_at": "2026-12-19T08:02:00.199Z",
   "last_run": {
-   "started_at": "2026-12-18T14:13:52Z",
-   "finished_at": "2026-12-18T14:14:12.347Z",
+   "started_at": "2026-12-19T08:00:25Z",
+   "finished_at": "2026-12-19T08:02:00.199Z",
    "result": "成功",
-   "runner": "GitHub Actions 云端",
-   "note": "云端更新：GHANEPS 新增 11、世界银行新增 0；DGMarket 与其他来源由本机任务读取。"
+   "note": "GHANEPS 与世界银行读取成功，无新增；翻译复核 1 条；DGMarket 因安全验证未读取；其余来源仅确认可访问。"
   },
   "dgmarket_authorized": false,
-  "built_at": "2026-12-18T14:14:12.401Z",
+  "built_at": "2026-12-19T08:02:00.328Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
@@ -23,8 +22,8 @@
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
    "status": "已核验并更新",
-   "checked_at": "2026-12-18T14:14:12.347Z",
-   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 11 条工程类招标，刷新 0 条既有记录核验日期。"
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "本机读取 8 页 80 条；无新增（云端 12-18 已收录 11 条），1 条自动收录记录已译为中文并复核。"
   },
   {
    "id": "ppa",
@@ -33,8 +32,8 @@
    "kind": "官方",
    "url": "https://ppa.gov.gh/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-18T08:06:34.995Z",
-   "note": "2026-12-18 首页 HTTP 200；招标列表为动态加载，本次未逐条筛查。"
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "2026-12-19 HTTP 200；本次仅确认站点可打开，未逐条筛查。"
   },
   {
    "id": "mrh",
@@ -43,8 +42,8 @@
    "kind": "官方",
    "url": "https://bids.mrh.gov.gh/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-18T08:06:34.995Z",
-   "note": "2026-12-18 首页 HTTP 200；公告列表需动态加载，本次未逐条筛查。"
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "2026-12-19 HTTP 200；本次仅确认站点可打开，未逐条筛查。"
   },
   {
    "id": "gha",
@@ -73,8 +72,8 @@
    "kind": "官方",
    "url": "https://dnccp.gouv.tg/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-18T08:06:34.995Z",
-   "note": "2026-12-18 首页 HTTP 200，列表为动态加载，静态页面无公告条目。"
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "2026-12-19 HTTP 200；本次仅确认站点可打开，未逐条筛查。"
   },
   {
    "id": "osmapt",
@@ -83,8 +82,8 @@
    "kind": "官方",
    "url": "https://osmapt.arcop.tg/",
    "status": "访问失败",
-   "checked_at": "2026-12-18T08:06:34.995Z",
-   "note": "2026-12-18 连接超时/无响应（curl 40 秒内无返回）。"
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "本次连接失败（无响应）；既有记录保持原样。"
   },
   {
    "id": "arcop",
@@ -133,8 +132,8 @@
    "kind": "官方",
    "url": "https://www.ceet.tg/tg/?cat=15",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-18T08:06:34.995Z",
-   "note": "2026-12-18 HTTP 200，但返回页面仅约 4KB 框架内容，无公告条目。"
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "2026-12-19 HTTP 200；本次仅确认站点可打开，未逐条筛查。"
   },
   {
    "id": "at2er",
@@ -152,9 +151,9 @@
    "country": "TG",
    "kind": "辅助",
    "url": "https://intercom.tg/opportunites/appels-d-offres",
-   "status": "已核验无新增",
-   "checked_at": "2026-12-18T08:06:34.995Z",
-   "note": "2026-12-18 读取招标列表：可见条目日期为 2026 年 6—9 月，均已过时或已处理，无新增。"
+   "status": "可访问，未逐条筛查",
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "2026-12-19 HTTP 200；本次仅确认站点可打开，未逐条筛查。"
   },
   {
    "id": "nocopo",
@@ -163,8 +162,8 @@
    "kind": "官方",
    "url": "https://bppweb.webhostingng.org/nigeria-open-contracting-portal/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-18T08:06:34.995Z",
-   "note": "2026-12-18 HTTP 200；公告列表为动态加载，本次未逐条筛查。"
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "2026-12-19 HTTP 200；本次仅确认站点可打开，未逐条筛查。"
   },
   {
    "id": "bpp",
@@ -173,8 +172,8 @@
    "kind": "官方",
    "url": "https://www.bpp.gov.ng/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-18T08:06:34.995Z",
-   "note": "2026-12-18 首页 HTTP 200；本次未逐条筛查。"
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "2026-12-19 HTTP 200；本次仅确认站点可打开，未逐条筛查。"
   },
   {
    "id": "rea",
@@ -183,8 +182,8 @@
    "kind": "官方",
    "url": "https://www.rea.gov.ng/tenders",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-18T08:06:34.995Z",
-   "note": "2026-12-18 HTTP 200；静态页面仅有栏目导航，无具体招标条目。"
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "2026-12-19 HTTP 200；本次仅确认站点可打开，未逐条筛查。"
   },
   {
    "id": "nep",
@@ -193,8 +192,8 @@
    "kind": "官方",
    "url": "https://nep.rea.gov.ng/resource-hub.html",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-17T08:05:55.973Z",
-   "note": "HTTP 200；静态页面无具体条目。"
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "2026-12-19 HTTP 200；本次仅确认站点可打开，未逐条筛查。"
   },
   {
    "id": "nddc",
@@ -203,8 +202,8 @@
    "kind": "官方",
    "url": "https://eprocurement.nddc.gov.ng/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-18T08:06:34.995Z",
-   "note": "2026-12-18 HTTP 200，返回内容仅 781 字节（需登录/动态加载），未逐条筛查。"
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "2026-12-19 HTTP 200；本次仅确认站点可打开，未逐条筛查。"
   },
   {
    "id": "lsppa",
@@ -232,9 +231,9 @@
    "country": "MULTI",
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
-   "status": "已核验无新增",
-   "checked_at": "2026-12-18T14:14:12.347Z",
-   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 11 条，自动新增 0 条。"
+   "status": "已核验并更新",
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "wb-fetch 读取 GH/TG/NG 各 80 条，候选 11 条，10 条已在库，1 条为 IT 设备采购（非工程，未收录）。"
   },
   {
    "id": "wb-proc",
@@ -242,9 +241,9 @@
    "country": "MULTI",
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
-   "status": "已核验无新增",
-   "checked_at": "2026-12-18T14:14:12.347Z",
-   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 11 条，自动新增 0 条。"
+   "status": "已核验并更新",
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "wb-fetch 读取 GH/TG/NG 各 80 条，候选 11 条，10 条已在库，1 条为 IT 设备采购（非工程，未收录）。"
   },
   {
    "id": "afdb",
@@ -253,8 +252,8 @@
    "kind": "国际机构",
    "url": "https://www.afdb.org/en/documents/category/procurement-notices",
    "status": "访问失败",
-   "checked_at": "2026-12-17T08:05:55.973Z",
-   "note": "2026-12-17 返回 HTTP 403（站点拒绝自动访问）。"
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "HTTP 403，自动访问被拒；既有记录保持原样。"
   },
   {
    "id": "afdb-gpn",
@@ -292,9 +291,9 @@
    "country": "MULTI",
    "kind": "国际机构",
    "url": "https://www.ungm.org/Public/Notice",
-   "status": "已核验并更新",
-   "checked_at": "2026-12-18T08:06:34.995Z",
-   "note": "2026-12-18 用 ego 浏览器按加纳/多哥/尼日利亚筛选 2026-12-11 起发布的公告（GH 19、TG 17、NG 29 条，含多国通用公告）：新增 1 条 IOM 加纳 Jimbale 涵洞施工招标；未收录 UNDP 加纳办公室粉刷、UNDP 尼日利亚办公室改造设计监理（机构自身采购）、UNDP 全球办公室光伏长期协议（非三国项目）、FAO 尼日利亚苗圃围栏（零星小工程）及其余非工程采购。"
+   "status": "可访问，未逐条筛查",
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "2026-12-19 HTTP 200；本次仅确认站点可打开，未逐条筛查。"
   },
   {
    "id": "dgmarket",
@@ -303,8 +302,8 @@
    "kind": "会员",
    "url": "https://www.dgmarket.com/tenders/list.do?sub=tenders-in-Africa&locationISO=_s&updatedId=1w",
    "status": "未获授权",
-   "checked_at": "2026-12-18T08:06:34.995Z",
-   "note": "2026-12-18 ego 浏览器读取 DGMarket 列表时停在安全验证页面，按规则未绕过、未输入任何信息；既有 DGMarket 记录保持原核验日期。"
+   "checked_at": "2026-12-19T08:02:00.199Z",
+   "note": "DGMarket 显示安全验证页面，未读取（不绕过验证）；保留既有记录及核验日期。"
   }
  ],
  "items": [
@@ -1443,7 +1442,7 @@
    "action": "登录官方平台下载招标文件，核实资格、保证金、工程量与截止时间后决定是否投标。",
    "risk": "金额未披露；以采购方正式文件为准。属一般建筑工程，与公司清洁能源主业关联度较低。 截止时间由 2026-12-16 12:00 变更为 2026-12-10 12:00（2026-11-30 核验）。；GHANEPS 列表显示截止改为 2026-12-16 12:00（原 2026-12-10 12:00）；GHANEPS 列表显示截止改为 2026-12-18 12:00（原 2026-12-16 12:00）；GHANEPS 列表显示截止改为 2026-12-18 16:00（原 2026-12-18 12:00）",
    "verified_at": "2026-12-18",
-   "terminal_at": null,
+   "terminal_at": "2026-12-18T16:00:00.000Z",
    "added_at": "2026-11-25T18:06:43.252Z",
    "id": "89fb113ce482",
    "title": "Lartebiokoshie 综合诊所医疗楼建设",
@@ -1464,7 +1463,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
-   "status": "开放中",
+   "status": "已截止（待评审）",
    "completeness": 10,
    "deadline_ms": 1797609600000
   },
@@ -1515,7 +1514,7 @@
    "action": "登录官方平台下载招标文件，核实资格、保证金、工程量与截止时间后决定是否投标。",
    "risk": "金额未披露；以采购方正式文件为准。属一般建筑工程，与公司清洁能源主业关联度较低。 截止时间由 2026-12-16 12:00 变更为 2026-12-10 12:00（2026-11-30 核验）。；GHANEPS 列表显示截止改为 2026-12-16 12:00（原 2026-12-10 12:00）；GHANEPS 列表显示截止改为 2026-12-18 12:00（原 2026-12-16 12:00）；GHANEPS 列表显示截止改为 2026-12-18 16:00（原 2026-12-18 12:00）",
    "verified_at": "2026-12-18",
-   "terminal_at": null,
+   "terminal_at": "2026-12-18T16:00:00.000Z",
    "added_at": "2026-11-25T18:06:43.252Z",
    "id": "b7cc45df84d7",
    "title": "A O 基础学校 6 间教室楼建设",
@@ -1536,7 +1535,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
-   "status": "开放中",
+   "status": "已截止（待评审）",
    "completeness": 10,
    "deadline_ms": 1797609600000
   },
@@ -2209,7 +2208,7 @@
    "dgmarket": true,
    "funder": "",
    "conditions": "",
-   "terminal_at": null,
+   "terminal_at": "2026-12-18T14:30:00.000Z",
    "added_at": "2026-12-04T08:06:47.905Z",
    "verified_at": "2026-12-18",
    "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
@@ -2232,7 +2231,7 @@
    "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4173517",
    "action": "下载招标文件，核对工程量、资格要求与保证金。",
    "risk": "地方政府建筑工程，规模未披露；以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-18 14:30（原 2026-12-18 10:30）",
-   "status": "开放中",
+   "status": "已截止（待评审）",
    "completeness": 10,
    "deadline_ms": 1797604200000
   },
@@ -2779,43 +2778,6 @@
    "deadline_ms": 1798757940000
   },
   {
-   "id": "dg118782795",
-   "title": "联合国开发计划署（UNDP）迪克瓦 10kVA 太阳能逆变系统供货与安装询价",
-   "title_original": "Undp-Request For Quotation For The Supply And Installation Of One (1) Unit Of 10Kva Solar Inverter System At Dikwa",
-   "country": "NG",
-   "sectors": [
-    "清洁能源/光伏",
-    "电力电气"
-   ],
-   "sector_raw": "DGMarket 列表（本机人工分类）",
-   "entity": "UNDP",
-   "location": "尼日利亚博尔诺州迪克瓦（Dikwa）",
-   "scope": "供货并安装 1 套 10kVA 太阳能逆变系统（小额询价）。",
-   "ref_no": "",
-   "stage": "询价",
-   "stage_note": "DGMarket 类型：Invitation for Bids（原文为 Request for Quotation）；类别 Solar and Renewable；DGMarket 收录 2026-12-03",
-   "published_at": "",
-   "deadline": "2026-12-15",
-   "amount": "未披露",
-   "url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118782795",
-   "origin": "DGMarket",
-   "origin_type": "会员来源",
-   "discovery": "DGMarket 会员公告",
-   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118782795",
-   "dgmarket": true,
-   "funder": "UNDP",
-   "conditions": "",
-   "action": "查找采购方原始公告或联系采购方获取招标文件，核实资格、截止时间与提交方式后再决定是否参与。",
-   "risk": "仅见于 DGMarket，需以采购方文件为准；未找到采购方原始公告链接，发布日期未知。",
-   "verified_at": "2026-12-09",
-   "verified_note": "2026-12-09 ego 浏览器读取 DGMarket 会员公告页摘要",
-   "terminal_at": "2026-12-15T22:59:00.000Z",
-   "added_at": "2026-12-09T09:49:25.478Z",
-   "status": "已截止（待评审）",
-   "completeness": 9,
-   "deadline_ms": 1797375540000
-  },
-  {
    "id": "dg118782797",
    "title": "阿达马瓦州约拉市部分道路建设（第 1–2 标段）",
    "title_original": "Adamawa State Ministry Of Works, Yola-Invitation To Tender For The Construction Of Some Selected Roads Project In The State (Lot 1-2) In Yola",
@@ -3326,7 +3288,7 @@
   {
    "amount": "未披露",
    "conditions": "",
-   "terminal_at": null,
+   "terminal_at": "2026-12-18T22:59:00.000Z",
    "added_at": "2026-12-12T08:07:38.662Z",
    "verified_at": "2026-12-14",
    "id": "dg118973848",
@@ -3355,7 +3317,7 @@
    "action": "查找采购方原始公告或联系采购方获取招标文件，核实资格、截止时间与提交方式后再决定是否参与。",
    "risk": "仅见于 DGMarket，需以采购方文件为准；未找到采购方原始公告链接，发布日期未知。 采用承包商垫资模式，回款与担保风险较高。",
    "verified_note": "2026-12-12 ego 浏览器读取 DGMarket 会员公告页摘要",
-   "status": "开放中",
+   "status": "已截止（待评审）",
    "completeness": 9,
    "deadline_ms": 1797634740000
   },
@@ -3575,42 +3537,6 @@
    "status": "开放中",
    "completeness": 9,
    "deadline_ms": 1798153140000
-  },
-  {
-   "amount": "未披露",
-   "conditions": "",
-   "terminal_at": "2026-12-15T22:59:00.000Z",
-   "added_at": "2026-12-12T08:07:38.662Z",
-   "verified_at": "2026-12-14",
-   "id": "dg119092493",
-   "title": "联合国开发计划署：博尔诺州迪克瓦 1 套 10 kVA 太阳能逆变器系统供货安装",
-   "title_original": "Supply And Installation Of One (1) Unit Of 10Kva Solar Inverter System At Dikwa",
-   "country": "NG",
-   "sectors": [
-    "清洁能源/光伏"
-   ],
-   "sector_raw": "DGMarket 列表（本机人工分类）",
-   "entity": "United Nations Development Programme (UNDP) Nigeria",
-   "location": "尼日利亚博尔诺州迪克瓦",
-   "scope": "UNDP 尼日利亚办公室采购并安装 1 套 10 kVA 太阳能逆变器系统（小型光伏储能），参考编号 UNDP-NGA-01554。",
-   "ref_no": "UNDP-NGA-01554",
-   "stage": "正式招标",
-   "stage_note": "DGMarket 类型：Invitation for Bids；DGMarket 类型 Invitation for Bids，国际采购；DGMarket 收录 2026-12-11；DGMarket 收录 2026-12-11",
-   "published_at": "",
-   "deadline": "2026-12-15",
-   "url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119092493",
-   "origin": "DGMarket",
-   "origin_type": "会员来源",
-   "discovery": "DGMarket 会员公告",
-   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119092493",
-   "dgmarket": true,
-   "funder": "联合国开发计划署",
-   "action": "查找采购方原始公告或联系采购方获取招标文件，核实资格、截止时间与提交方式后再决定是否参与。",
-   "risk": "仅见于 DGMarket，需以采购方文件为准；未找到采购方原始公告链接，发布日期未知。 规模很小；UNDP 公告通常在 UNDP 采购网站/Quantum 平台提交，需核对原公告。",
-   "verified_note": "2026-12-12 ego 浏览器读取 DGMarket 会员公告页摘要",
-   "status": "已截止（待评审）",
-   "completeness": 10,
-   "deadline_ms": 1797375540000
   },
   {
    "location": "尼日利亚 SPIN 项目模式 1、模式 2 灌溉区",
@@ -3978,21 +3904,20 @@
    "deadline_ms": 1799625540000
   },
   {
-   "location": "",
+   "location": "加纳西部地区 Wassa Amenfi East（Bawdie-Dompim）",
    "ref_no": "",
    "amount": "未披露",
    "dgmarket_url": "",
    "dgmarket": false,
    "funder": "",
    "conditions": "",
-   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "云端自动收录，中文标题与工程范围待人工复核；金额未披露。",
+   "action": "登录 GHANEPS 下载招标文件，核实资格、投标保证金与工程量；属小型建筑+供水工程，评估是否值得跟进。",
+   "risk": "国内竞争性招标，可能限本地承包商资质；金额未披露；工程范围以招标文件为准。",
    "verified_at": "2026-12-18",
    "terminal_at": null,
    "added_at": "2026-12-18T14:14:12.347Z",
-   "auto_ingested": true,
    "id": "caf1d709a0c1",
-   "title": "Construction of 1No. 3 Units K.G Block with 1No. Store, 1No. Dinning Unit, 2No. 4 Units Changing Rooms for Boys and Girls,and 1No. Mechanized Borehole with Overhead Tankat Bawdie-Dompim（中文标题待翻译）",
+   "title": "Wassa Amenfi East 市政议会：Bawdie-Dompim 幼儿园教学楼（3 间）、储藏室、食堂、更衣室及机械化钻井（带高架水箱）建设",
    "title_original": "Construction of 1No. 3 Units K.G Block with 1No. Store, 1No. Dinning Unit, 2No. 4 Units Changing Rooms for Boys and Girls,and 1No. Mechanized Borehole with Overhead Tankat Bawdie-Dompim",
    "country": "GH",
    "sectors": [
@@ -4001,7 +3926,7 @@
    ],
    "sector_raw": "自动分类",
    "entity": "WASSA AMENFI EAST MUNICIPAL ASSEMBLY",
-   "scope": "Construction of 1No. 3 Units K.G Block with 1No. Store, 1No. Dinning Unit, 2No. 4 Units Changing Rooms for Boys and Girls,and 1No. Mechanized Borehole with Overhead Tankat Bawdie-Dompim",
+   "scope": "学校建筑工程：1 栋 3 间幼儿园教室及储藏室、食堂、2 栋 4 间更衣室，配 1 口机械化钻井及高架水箱。",
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering",
    "published_at": "2026-12-18 11:32",
@@ -4010,9 +3935,9 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "2026-12-18 GHANEPS 官方列表读取",
+   "verified_note": "2026-12-19 据 GHANEPS 官方列表原题翻译复核",
    "status": "开放中",
-   "completeness": 9,
+   "completeness": 10,
    "deadline_ms": 1799056800000
   }
  ]
