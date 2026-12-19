@@ -12,7 +12,7 @@
    "note": "GHANEPS 与世界银行读取成功（均无新增工程项目），刷新 51 条既有记录核验日期；DGMarket 读取成功，新增 8 条；AfDB 403、OSMAPT 无响应；其余来源可访问但多为动态加载，未逐条筛查。"
   },
   "dgmarket_authorized": true,
-  "built_at": "2026-12-19T10:06:26.696Z",
+  "built_at": "2026-12-19T10:07:30.639Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
