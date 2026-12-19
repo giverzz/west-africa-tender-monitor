@@ -11,7 +11,7 @@
    "note": "GHANEPS 与世界银行读取成功，无新增；翻译复核 1 条；DGMarket 因安全验证未读取；其余来源仅确认可访问。"
   },
   "dgmarket_authorized": false,
-  "built_at": "2026-12-19T08:02:00.328Z",
+  "built_at": "2026-12-19T08:02:31.385Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
