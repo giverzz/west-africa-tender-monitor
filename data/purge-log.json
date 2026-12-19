@@ -1950,5 +1950,13 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-15T22:59:00.000Z",
   "purged_at": "2026-12-19T08:02:00.328Z"
+ },
+ {
+  "id": "gh4105879",
+  "title": "Fanteakwa South 区 16 口（12 口）社区钻井维修与保养",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4105879",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-16T09:30:00.000Z",
+  "purged_at": "2026-12-19T10:06:26.696Z"
  }
 ]
