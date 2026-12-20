@@ -3,12 +3,13 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-20T13:02:30.503Z",
+  "last_success_at": "2026-12-20T13:39:03.122Z",
   "last_run": {
-   "started_at": "2026-12-20T13:01:45Z",
-   "finished_at": "2026-12-20T13:02:30.503Z",
+   "started_at": "2026-12-20T13:38:48Z",
+   "finished_at": "2026-12-20T13:39:03.122Z",
    "result": "成功",
-   "note": "GHANEPS 与世界银行读取成功，无新增；DGMarket 遇安全验证未读取；其余来源本次未逐条筛查，记录保持原样。"
+   "runner": "GitHub Actions 云端",
+   "note": "云端更新：GHANEPS 新增 12、世界银行新增 0；DGMarket 与其他来源由本机任务读取。"
   },
   "dgmarket_authorized": false
  },
@@ -20,8 +21,8 @@
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
    "status": "已核验并更新",
-   "checked_at": "2026-12-20T13:02:30.503Z",
-   "note": "读取 8 页 80 行，无新增工程类公告，既有记录仍在列表。"
+   "checked_at": "2026-12-20T13:39:03.122Z",
+   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 12 条工程类招标，刷新 39 条既有记录核验日期。"
   },
   {
    "id": "ppa",
@@ -230,8 +231,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
    "status": "已核验无新增",
-   "checked_at": "2026-12-20T13:02:30.503Z",
-   "note": "wb-fetch 候选 11 条（加纳5/多哥1/尼日利亚5），仅 1 条新（IT设备采购，非工程，排除）。"
+   "checked_at": "2026-12-20T13:39:03.122Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 11 条，自动新增 0 条。"
   },
   {
    "id": "wb-proc",
@@ -240,8 +241,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
    "status": "已核验无新增",
-   "checked_at": "2026-12-20T13:02:30.503Z",
-   "note": "wb-fetch 候选 11 条（加纳5/多哥1/尼日利亚5），仅 1 条新（IT设备采购，非工程，排除）。"
+   "checked_at": "2026-12-20T13:39:03.122Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 11 条，自动新增 0 条。"
   },
   {
    "id": "afdb",
@@ -1036,7 +1037,7 @@
    "conditions": "",
    "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
    "risk": "资质、保证金与工程量需下载招标文件核实；金额未披露。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-11-24T19:00:42.384Z",
    "id": "aaeef5c8dd88",
@@ -1057,7 +1058,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -1138,7 +1139,7 @@
    "conditions": "",
    "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
    "risk": "资质、保证金与工程量需下载招标文件核实；金额未披露。｜重新发布：原公告 4074687 已不在官方列表，截止顺延至 2026-12-24 11:00，以新公告为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-11-24T19:00:42.384Z",
    "id": "cd2a45e24d8a",
@@ -1159,7 +1160,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -1172,7 +1173,7 @@
    "conditions": "",
    "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
    "risk": "资质、保证金与工程量需下载招标文件核实；金额未披露。｜重新发布：原公告 4068994 已不在官方列表，截止顺延至 2026-12-24 11:00，以新公告为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-11-24T19:00:42.384Z",
    "id": "11fd9a1c4b0e",
@@ -1193,7 +1194,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -1206,7 +1207,7 @@
    "conditions": "",
    "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
    "risk": "资质、保证金与工程量需下载招标文件核实；金额未披露。｜重新发布：原公告 3993493 已不在官方列表，截止顺延至 2026-12-24 11:00，以新公告为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-11-24T19:00:42.384Z",
    "id": "2eb7845fe7bb",
@@ -1227,7 +1228,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -1240,7 +1241,7 @@
    "conditions": "",
    "action": "登录官方平台下载招标文件，核实资格、保证金、工程量与截止时间后决定是否投标。",
    "risk": "金额未披露；以采购方正式文件为准。属一般建筑工程，与公司清洁能源主业关联度较低。；GHANEPS 列表显示截止改为 2026-12-24 09:30（原 2026-12-16 09:30）",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-11-25T18:06:43.252Z",
    "id": "db77fe33bc27",
@@ -1261,7 +1262,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -1274,7 +1275,7 @@
    "conditions": "",
    "action": "登录官方平台下载招标文件，核实资格、保证金、工程量与截止时间后决定是否投标。",
    "risk": "金额未披露；以采购方正式文件为准。属一般建筑工程，与公司清洁能源主业关联度较低。 截止时间由 2026-12-16 12:00 变更为 2026-12-10 12:00（2026-11-30 核验）。；GHANEPS 列表显示截止改为 2026-12-16 12:00（原 2026-12-10 12:00）；GHANEPS 列表显示截止改为 2026-12-18 12:00（原 2026-12-16 12:00）；GHANEPS 列表显示截止改为 2026-12-18 16:00（原 2026-12-18 12:00）",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": "2026-12-18T16:00:00.000Z",
    "added_at": "2026-11-25T18:06:43.252Z",
    "id": "89fb113ce482",
@@ -1295,7 +1296,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "已截止（待评审）"
   },
   {
@@ -1308,7 +1309,7 @@
    "conditions": "",
    "action": "登录官方平台下载招标文件，核实资格、保证金、工程量与截止时间后决定是否投标。",
    "risk": "金额未披露；以采购方正式文件为准。属一般建筑工程，与公司清洁能源主业关联度较低。 截止时间由 2026-12-16 12:00 变更为 2026-12-10 12:00（2026-11-30 核验）。；GHANEPS 列表显示截止改为 2026-12-16 12:00（原 2026-12-10 12:00）；GHANEPS 列表显示截止改为 2026-12-18 12:00（原 2026-12-16 12:00）；GHANEPS 列表显示截止改为 2026-12-22 12:00（原 2026-12-18 12:00）",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-11-25T18:06:43.252Z",
    "id": "5eaf66435167",
@@ -1329,7 +1330,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -1342,7 +1343,7 @@
    "conditions": "",
    "action": "登录官方平台下载招标文件，核实资格、保证金、工程量与截止时间后决定是否投标。",
    "risk": "金额未披露；以采购方正式文件为准。属一般建筑工程，与公司清洁能源主业关联度较低。 截止时间由 2026-12-16 12:00 变更为 2026-12-10 12:00（2026-11-30 核验）。；GHANEPS 列表显示截止改为 2026-12-16 12:00（原 2026-12-10 12:00）；GHANEPS 列表显示截止改为 2026-12-18 12:00（原 2026-12-16 12:00）；GHANEPS 列表显示截止改为 2026-12-18 16:00（原 2026-12-18 12:00）",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": "2026-12-18T16:00:00.000Z",
    "added_at": "2026-11-25T18:06:43.252Z",
    "id": "b7cc45df84d7",
@@ -1363,7 +1364,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "已截止（待评审）"
   },
   {
@@ -1763,8 +1764,8 @@
    "conditions": "",
    "terminal_at": null,
    "added_at": "2026-11-28T08:03:48.922Z",
-   "verified_at": "2026-12-19",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_at": "2026-12-20",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "id": "4127789gh28",
    "title": "Bankuman 消防站器械库及办公用房建设",
    "title_original": "Construction of Appliance Bay and Offices for Fire Service at Bankuman",
@@ -1846,8 +1847,8 @@
    "conditions": "",
    "action": "下载招标文件，核对工程量、资格要求与保证金。",
    "risk": "小型地方政府工程；参考编号、金额未在列表披露，以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-17 14:00（原 2026-12-16 11:00）；GHANEPS 列表显示截止改为 2026-12-18 14:00（原 2026-12-17 14:00）；GHANEPS 列表显示截止改为 2026-12-18 11:00（原 2026-12-18 14:00）",
-   "verified_at": "2026-12-19",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_at": "2026-12-20",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "terminal_at": "2026-12-18T11:00:00.000Z",
    "added_at": "2026-12-03T08:46:14.536Z",
    "status": "已截止（待评审）"
@@ -1881,8 +1882,8 @@
    "conditions": "",
    "action": "下载招标文件，核对工程量、资格要求与保证金。",
    "risk": "小型地方政府工程；参考编号、金额未在列表披露，以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-17 14:00（原 2026-12-16 11:00）；GHANEPS 列表显示截止改为 2026-12-18 10:00（原 2026-12-17 14:00）",
-   "verified_at": "2026-12-19",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_at": "2026-12-20",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "terminal_at": "2026-12-18T10:00:00.000Z",
    "added_at": "2026-12-03T08:46:14.536Z",
    "status": "已截止（待评审）"
@@ -1916,8 +1917,8 @@
    "conditions": "",
    "action": "下载招标文件，核对工程量、资格要求与保证金。",
    "risk": "小型地方政府工程；参考编号、金额未在列表披露，以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-17 14:00（原 2026-12-16 11:00）；GHANEPS 列表显示截止改为 2026-12-18 10:00（原 2026-12-17 14:00）",
-   "verified_at": "2026-12-19",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_at": "2026-12-20",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "terminal_at": "2026-12-18T10:00:00.000Z",
    "added_at": "2026-12-03T08:46:14.536Z",
    "status": "已截止（待评审）"
@@ -1933,8 +1934,8 @@
    "conditions": "",
    "terminal_at": "2026-12-18T14:00:00.000Z",
    "added_at": "2026-12-04T08:06:47.905Z",
-   "verified_at": "2026-12-19",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_at": "2026-12-20",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "id": "gh4175578",
    "title": "库马西中央警察局现代化警察局建设工程",
    "title_original": "Construct a modern police station at central police station",
@@ -1967,8 +1968,8 @@
    "conditions": "",
    "terminal_at": "2026-12-18T14:30:00.000Z",
    "added_at": "2026-12-04T08:06:47.905Z",
-   "verified_at": "2026-12-19",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_at": "2026-12-20",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "id": "gh4173517",
    "title": "三层诊所（含手术室、2间诊室及配套设施）建设工程",
    "title_original": "CONSTRUCTION OF 3 STOREY CLINIC, WITH THEATRE, 2 NO. CONSULTING ROOMS AND ANCILLARY FACILITIES",
@@ -2001,8 +2002,8 @@
    "conditions": "",
    "terminal_at": null,
    "added_at": "2026-12-04T08:06:47.905Z",
-   "verified_at": "2026-12-19",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_at": "2026-12-20",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "id": "gh4130847",
    "title": "Basyounde 6间教室教学楼建设工程",
    "title_original": "Construction of 6-Unit Classroom Block at Basyounde",
@@ -2035,8 +2036,8 @@
    "conditions": "",
    "terminal_at": null,
    "added_at": "2026-12-04T08:06:47.905Z",
-   "verified_at": "2026-12-19",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_at": "2026-12-20",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "id": "gh4163771",
    "title": "加纳天然气输送公司（Ghana Gas）技术与运营审计咨询",
    "title_original": "Technical and Operational Audit of Ghana Gas (Natural Gas Transmission Utility)",
@@ -2136,7 +2137,7 @@
    "conditions": "",
    "action": "下载 GHANEPS 招标文件，核对工程量、资格要求与投标保证金；三个 Medie 项目同一采购方、同日截止，可统筹投标。",
    "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-22 10:00（原 2026-12-18 10:00）",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-04T16:17:07.124Z",
    "id": "b68e239cf23e",
@@ -2157,7 +2158,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -2170,7 +2171,7 @@
    "conditions": "",
    "action": "下载 GHANEPS 招标文件，核对工程量、资格要求与投标保证金；三个 Medie 项目同一采购方、同日截止，可统筹投标。",
    "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-22 10:00（原 2026-12-18 10:00）",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-04T16:17:07.124Z",
    "id": "e490a7cd2307",
@@ -2192,7 +2193,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -2205,7 +2206,7 @@
    "conditions": "",
    "action": "下载 GHANEPS 招标文件，核对工程量、资格要求与投标保证金；三个 Medie 项目同一采购方、同日截止，可统筹投标。",
    "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-22 10:00（原 2026-12-18 10:00）",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-04T16:17:07.124Z",
    "id": "8e38eb258513",
@@ -2227,7 +2228,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -2240,7 +2241,7 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
    "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-07T20:57:00.369Z",
    "id": "91c125cb3191",
@@ -2261,7 +2262,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -2308,7 +2309,7 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
    "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-08T19:41:38.932Z",
    "id": "e07818755343",
@@ -2329,7 +2330,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -2342,7 +2343,7 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
    "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-09T08:03:51.997Z",
    "id": "423dd51d112a",
@@ -2363,7 +2364,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（本机任务）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -2376,7 +2377,7 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
    "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-09T08:03:51.997Z",
    "id": "35aaf35c5a5f",
@@ -2397,7 +2398,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（本机任务）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -2410,7 +2411,7 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
    "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-09T08:03:51.997Z",
    "id": "fe2957598672",
@@ -2431,7 +2432,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（本机任务）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -2581,7 +2582,7 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格要求、保证金与工程量清单；截止日期 2026-12-24。",
    "risk": "金额未披露；标题已核对 GHANEPS 列表原文，细节以招标文件为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-09T22:41:13.733Z",
    "id": "20a1377e8a8d",
@@ -2603,7 +2604,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -2669,8 +2670,8 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与未完工程量。",
    "risk": "金额未披露；仅读取列表字段，具体范围以招标文件为准。",
-   "verified_at": "2026-12-19",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_at": "2026-12-20",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "terminal_at": null,
    "added_at": "2026-12-10T08:24:17.753Z",
    "status": "开放中"
@@ -2685,7 +2686,7 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
    "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-11T00:31:28.885Z",
    "id": "d5552aecfa24",
@@ -2706,7 +2707,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -2719,7 +2720,7 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
    "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-11T00:31:28.885Z",
    "id": "8bcdf468fb99",
@@ -2740,7 +2741,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -2753,7 +2754,7 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
    "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-11T00:31:28.885Z",
    "id": "3f45e6968e76",
@@ -2774,7 +2775,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -2822,7 +2823,7 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
    "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。 GHANEPS 列表显示截止时间为 2027-12-28 10:00，同一业主同系列标包（第 24 号）截止为 2026-12-28 10:00，年份可能为录入错误，请以招标文件为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-11T08:03:15.416Z",
    "id": "398cf7b29519",
@@ -2843,7 +2844,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（本机任务）",
-   "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -3232,7 +3233,7 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；截止 2026-12-30 14:00。",
    "risk": "区县级小型土建工程，倾向本地承包商；金额未披露，以招标文件为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-16T03:04:35.980Z",
    "id": "e3ca4e192ec6",
@@ -3253,7 +3254,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "2026-12-16 依 GHANEPS 官方列表条目翻译复核（未下载招标文件）",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -3266,7 +3267,7 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；截止 2026-12-30 14:00。",
    "risk": "区县级小型土建工程，倾向本地承包商；金额未披露，以招标文件为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-16T03:04:35.980Z",
    "id": "6402b46eb3e0",
@@ -3288,7 +3289,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "2026-12-16 依 GHANEPS 官方列表条目翻译复核（未下载招标文件）",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -3301,7 +3302,7 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；截止 2026-12-30 14:00。",
    "risk": "区县级小型土建工程，倾向本地承包商；金额未披露，以招标文件为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-16T03:04:35.980Z",
    "id": "7e882d506804",
@@ -3323,7 +3324,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "2026-12-16 依 GHANEPS 官方列表条目翻译复核（未下载招标文件）",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -3355,8 +3356,8 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；截止 2026-12-31 15:00。",
    "risk": "区县级小型土建工程，倾向本地承包商；金额未披露，以招标文件为准。",
-   "verified_at": "2026-12-19",
-   "verified_note": "2026-12-17 依 GHANEPS 官方列表条目新增（未下载招标文件）",
+   "verified_at": "2026-12-20",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "terminal_at": null,
    "added_at": "2026-12-17T08:05:55.973Z",
    "status": "开放中"
@@ -3389,8 +3390,8 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；截止 2026-12-31 15:00。",
    "risk": "区县级小型土建工程，倾向本地承包商；金额未披露，以招标文件为准。",
-   "verified_at": "2026-12-19",
-   "verified_note": "2026-12-17 依 GHANEPS 官方列表条目新增（未下载招标文件）",
+   "verified_at": "2026-12-20",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "terminal_at": null,
    "added_at": "2026-12-17T08:05:55.973Z",
    "status": "开放中"
@@ -3423,8 +3424,8 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；截止 2026-12-31 15:00。",
    "risk": "区县级小型土建工程，倾向本地承包商；金额未披露，以招标文件为准。",
-   "verified_at": "2026-12-19",
-   "verified_note": "2026-12-17 依 GHANEPS 官方列表条目新增（未下载招标文件）",
+   "verified_at": "2026-12-20",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "terminal_at": null,
    "added_at": "2026-12-17T08:05:55.973Z",
    "status": "开放中"
@@ -3457,8 +3458,8 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；截止 2026-12-31 15:00。",
    "risk": "区县级小型土建工程，倾向本地承包商；金额未披露，以招标文件为准。",
-   "verified_at": "2026-12-19",
-   "verified_note": "2026-12-17 依 GHANEPS 官方列表条目新增（未下载招标文件）",
+   "verified_at": "2026-12-20",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "terminal_at": null,
    "added_at": "2026-12-17T08:05:55.973Z",
    "status": "开放中"
@@ -3491,8 +3492,8 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；截止 2027-01-11 10:00。",
    "risk": "区县级小型土建工程，倾向本地承包商；金额未披露，以招标文件为准。",
-   "verified_at": "2026-12-19",
-   "verified_note": "2026-12-17 依 GHANEPS 官方列表条目新增（未下载招标文件）",
+   "verified_at": "2026-12-20",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "terminal_at": null,
    "added_at": "2026-12-17T08:05:55.973Z",
    "status": "开放中"
@@ -3542,7 +3543,7 @@
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、投标保证金与工程量；属小型建筑+供水工程，评估是否值得跟进。",
    "risk": "国内竞争性招标，可能限本地承包商资质；金额未披露；工程范围以招标文件为准。",
-   "verified_at": "2026-12-19",
+   "verified_at": "2026-12-20",
    "terminal_at": null,
    "added_at": "2026-12-18T14:14:12.347Z",
    "id": "caf1d709a0c1",
@@ -3564,7 +3565,7 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "2026-12-19 据 GHANEPS 官方列表原题翻译复核",
+   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "开放中"
   },
   {
@@ -3843,6 +3844,42 @@
    "url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119244456",
    "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119244456",
    "verified_note": "2026-12-19 ego 浏览器读取 DGMarket 会员公告页摘要",
+   "status": "开放中"
+  },
+  {
+   "location": "",
+   "ref_no": "",
+   "amount": "未披露",
+   "dgmarket_url": "",
+   "dgmarket": false,
+   "funder": "",
+   "conditions": "",
+   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
+   "risk": "云端自动收录，中文标题与工程范围待人工复核；金额未披露。",
+   "verified_at": "2026-12-20",
+   "terminal_at": null,
+   "added_at": "2026-12-20T13:39:03.122Z",
+   "auto_ingested": true,
+   "id": "c3c344de0f05",
+   "title": "REHABILITATION OF KENYASI NO.2 SMALL TOWN WATER SYSTEM（中文标题待翻译）",
+   "title_original": "REHABILITATION OF KENYASI NO.2 SMALL TOWN WATER SYSTEM",
+   "country": "GH",
+   "sectors": [
+    "水利灌溉",
+    "建筑基础设施"
+   ],
+   "sector_raw": "自动分类",
+   "entity": "ASUTIFI NORTH DISTRICT ASSEMBLY",
+   "scope": "REHABILITATION OF KENYASI NO.2 SMALL TOWN WATER SYSTEM",
+   "stage": "正式招标",
+   "stage_note": "National Competitive Tendering",
+   "published_at": "2026-12-19 17:52",
+   "deadline": "2027-01-25 13:00",
+   "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4274271",
+   "origin": "GHANEPS",
+   "origin_type": "政府官方",
+   "discovery": "GHANEPS 当前招标列表（云端自动收录）",
+   "verified_note": "2026-12-20 GHANEPS 官方列表读取",
    "status": "开放中"
   }
  ]
