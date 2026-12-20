@@ -3,16 +3,15 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-19T13:29:17.146Z",
+  "last_success_at": "2026-12-20T13:02:30.503Z",
   "last_run": {
-   "started_at": "2026-12-19T13:28:56Z",
-   "finished_at": "2026-12-19T13:29:17.146Z",
+   "started_at": "2026-12-20T13:01:45Z",
+   "finished_at": "2026-12-20T13:02:30.503Z",
    "result": "成功",
-   "runner": "GitHub Actions 云端",
-   "note": "云端更新：GHANEPS 新增 11、世界银行新增 0；DGMarket 与其他来源由本机任务读取。"
+   "note": "GHANEPS 与世界银行读取成功，无新增；DGMarket 遇安全验证未读取；其余来源本次未逐条筛查，记录保持原样。"
   },
-  "dgmarket_authorized": true,
-  "built_at": "2026-12-19T13:29:17.199Z",
+  "dgmarket_authorized": false,
+  "built_at": "2026-12-20T13:02:30.642Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
@@ -23,8 +22,8 @@
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
    "status": "已核验并更新",
-   "checked_at": "2026-12-19T13:29:17.146Z",
-   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 11 条工程类招标，刷新 0 条既有记录核验日期。"
+   "checked_at": "2026-12-20T13:02:30.503Z",
+   "note": "读取 8 页 80 行，无新增工程类公告，既有记录仍在列表。"
   },
   {
    "id": "ppa",
@@ -233,8 +232,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
    "status": "已核验无新增",
-   "checked_at": "2026-12-19T13:29:17.146Z",
-   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 11 条，自动新增 0 条。"
+   "checked_at": "2026-12-20T13:02:30.503Z",
+   "note": "wb-fetch 候选 11 条（加纳5/多哥1/尼日利亚5），仅 1 条新（IT设备采购，非工程，排除）。"
   },
   {
    "id": "wb-proc",
@@ -243,8 +242,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
    "status": "已核验无新增",
-   "checked_at": "2026-12-19T13:29:17.146Z",
-   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 11 条，自动新增 0 条。"
+   "checked_at": "2026-12-20T13:02:30.503Z",
+   "note": "wb-fetch 候选 11 条（加纳5/多哥1/尼日利亚5），仅 1 条新（IT设备采购，非工程，排除）。"
   },
   {
    "id": "afdb",
@@ -302,9 +301,9 @@
    "country": "MULTI",
    "kind": "会员",
    "url": "https://www.dgmarket.com/tenders/list.do?sub=tenders-in-Africa&locationISO=_s&updatedId=1w",
-   "status": "已核验并更新",
-   "checked_at": "2026-12-19T10:06:26.523Z",
-   "note": "2026-12-19 ego 浏览器已登录会话读取成功：GH 62 results、TG 8 results、NG 110 results；筛出工程类新增 8 条（VRA Kpong 大坝 2 条、多哥 IsDB 污泥处理站、奥约州 2 条道路、约贝州肾病科大楼、三角洲州街道、Maiduguri 牛市场）；其余为采购计划、授标公告、咨询/IT/供应类，未收录。"
+   "status": "未获授权",
+   "checked_at": "2026-12-20T13:02:30.503Z",
+   "note": "DGMarket 显示安全验证页面，未读取（不绕过验证）；保留既有 DGMarket 记录及其核验日期。"
   }
  ],
  "items": [
@@ -961,79 +960,6 @@
    "status": "开放中（截止待核实）",
    "completeness": 8,
    "deadline_ms": null
-  },
-  {
-   "amount": "未披露",
-   "verified_at": "2026-11-21",
-   "terminal_at": "2026-12-16T22:59:00.000Z",
-   "added_at": "2026-11-21T07:46:48.978Z",
-   "ref_no": "",
-   "published_at": "",
-   "url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118022690",
-   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118022690",
-   "dgmarket": true,
-   "origin": "DGMarket",
-   "origin_type": "会员来源",
-   "discovery": "DGMarket 会员公告",
-   "stage": "意向征集",
-   "funder": "欧洲投资银行（EIB）",
-   "conditions": "具体资格、保证金与递交方式以采购方招标文件为准。",
-   "verified_note": "2026-11-21 本机用 ego 浏览器（DGMarket 会员会话）打开公告页读取摘要；未找到采购方原始公告页。",
-   "title": "阿南布拉州 NEWMAP-EIB 侵蚀与流域治理项目工程咨询服务意向征集",
-   "title_original": "Anambra State Newmap-Eibib-Request For Expression Of Interest For Consultancy Services Under The Nigeria Climate Adaptation – Erosion And Watershed Project (Newmap-Eib) Anambra State Project Management / Implementation Unit",
-   "country": "NG",
-   "sectors": [
-    "工程咨询",
-    "水利灌溉"
-   ],
-   "sector_raw": "Consultancy, Engineering Services",
-   "entity": "Anambra State NEWMAP-EIB 项目管理/实施单元",
-   "location": "尼日利亚阿南布拉州",
-   "scope": "EIB 资助的 NEWMAP-EIB 项目阿南布拉州咨询服务（DGMarket 分类为工程服务）意向征集；摘要未列具体任务。",
-   "stage_note": "Request for Expression of Interest；DGMarket 收录日期 2026-11-18，原文日期 2026-11-17",
-   "deadline": "2026-12-16",
-   "action": "向阿南布拉州 NEWMAP-EIB 项目单元索取完整 EOI，2026-12-16 前递交意向书。",
-   "risk": "仅见于 DGMarket，需以采购方文件为准。摘要未写明具体咨询任务。",
-   "id": "709ae94e798a",
-   "status": "已截止（待评审）",
-   "completeness": 9,
-   "deadline_ms": 1797461940000
-  },
-  {
-   "amount": "未披露",
-   "verified_at": "2026-11-21",
-   "terminal_at": "2026-12-16T22:59:00.000Z",
-   "added_at": "2026-11-21T07:46:48.978Z",
-   "ref_no": "",
-   "published_at": "",
-   "url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118147323",
-   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118147323",
-   "dgmarket": true,
-   "origin": "DGMarket",
-   "origin_type": "会员来源",
-   "discovery": "DGMarket 会员公告",
-   "stage": "正式招标",
-   "funder": "高等教育信托基金（TETFund）",
-   "conditions": "具体资格、保证金与递交方式以采购方招标文件为准。",
-   "verified_note": "2026-11-21 本机用 ego 浏览器（DGMarket 会员会话）打开公告页读取摘要；未找到采购方原始公告页。",
-   "title": "贝努埃州农业科技大学（Ihugh）2026 年 TETFund 资助就业服务中心建设",
-   "title_original": "University Of Agriculture, Science And Technology, Ihugh, Benue State-Invitation To Tender For 2026 Tetfund Intervention For The Construction Of Career Service Centre",
-   "country": "NG",
-   "sectors": [
-    "建筑基础设施"
-   ],
-   "sector_raw": "Construction & Engineering",
-   "entity": "University of Agriculture, Science and Technology, Ihugh",
-   "location": "尼日利亚贝努埃州 Ihugh",
-   "scope": "在 2026 年 TETFund 资助下建设就业服务中心大楼。",
-   "stage_note": "Invitation To Tender；DGMarket 收录日期 2026-11-20，原文日期 2026-11-19",
-   "deadline": "2026-12-16",
-   "action": "向大学采购处索取招标文件，2026-12-16 前递交。",
-   "risk": "仅见于 DGMarket，需以采购方文件为准。TETFund 项目一般要求尼日利亚本地合规证书。",
-   "id": "66c442182f3f",
-   "status": "已截止（待评审）",
-   "completeness": 9,
-   "deadline_ms": 1797461940000
   },
   {
    "amount": "未披露",
@@ -2705,42 +2631,6 @@
    "status": "开放中",
    "completeness": 9,
    "deadline_ms": 1798757940000
-  },
-  {
-   "id": "dg118782797",
-   "title": "阿达马瓦州约拉市部分道路建设（第 1–2 标段）",
-   "title_original": "Adamawa State Ministry Of Works, Yola-Invitation To Tender For The Construction Of Some Selected Roads Project In The State (Lot 1-2) In Yola",
-   "country": "NG",
-   "sectors": [
-    "道路桥梁"
-   ],
-   "sector_raw": "DGMarket 列表（本机人工分类）",
-   "entity": "Adamawa State Ministry of Works, Yola",
-   "location": "尼日利亚阿达马瓦州约拉",
-   "scope": "阿达马瓦州工程部招标建设州内若干选定道路，分 1–2 两个标段，位于约拉。",
-   "ref_no": "",
-   "stage": "正式招标",
-   "stage_note": "DGMarket 类型：Invitation for Bids（Invitation to Tender）；类别 Construction & Engineering；DGMarket 收录 2026-12-03",
-   "published_at": "",
-   "deadline": "2026-12-16",
-   "amount": "未披露",
-   "url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118782797",
-   "origin": "DGMarket",
-   "origin_type": "会员来源",
-   "discovery": "DGMarket 会员公告",
-   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118782797",
-   "dgmarket": true,
-   "funder": "州政府",
-   "conditions": "",
-   "action": "查找采购方原始公告或联系采购方获取招标文件，核实资格、截止时间与提交方式后再决定是否参与。",
-   "risk": "仅见于 DGMarket，需以采购方文件为准；未找到采购方原始公告链接，发布日期未知。",
-   "verified_at": "2026-12-09",
-   "verified_note": "2026-12-09 ego 浏览器读取 DGMarket 会员公告页摘要",
-   "terminal_at": "2026-12-16T22:59:00.000Z",
-   "added_at": "2026-12-09T09:49:25.478Z",
-   "status": "已截止（待评审）",
-   "completeness": 9,
-   "deadline_ms": 1797461940000
   },
   {
    "id": "dg118927252",
