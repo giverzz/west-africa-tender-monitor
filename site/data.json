@@ -12,7 +12,7 @@
    "note": "GHANEPS 与世界银行读取成功；无新增工程类公告；复核翻译云端自动收录 1 条；DGMarket 遇安全验证未读取（未授权）。"
   },
   "dgmarket_authorized": false,
-  "built_at": "2026-12-21T08:02:12.301Z",
+  "built_at": "2026-12-21T08:03:10.168Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
