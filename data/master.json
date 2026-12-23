@@ -3,13 +3,13 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-23T08:08:21.682Z",
+  "last_success_at": "2026-12-23T15:03:48.074Z",
   "last_run": {
-   "started_at": "2026-12-23T08:02:34Z",
-   "finished_at": "2026-12-23T08:08:21.682Z",
+   "started_at": "2026-12-23T15:03:26Z",
+   "finished_at": "2026-12-23T15:03:48.074Z",
    "result": "成功",
-   "runner": "本机任务",
-   "note": "GHANEPS 与世界银行已读取；新增 5 条，刷新 42 条核验日期；DGMarket 停在安全验证页，未读取。"
+   "runner": "GitHub Actions 云端",
+   "note": "云端更新：GHANEPS 新增 17、世界银行新增 0；DGMarket 与其他来源由本机任务读取。"
   },
   "dgmarket_authorized": false
  },
@@ -21,8 +21,8 @@
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
    "status": "已核验并更新",
-   "checked_at": "2026-12-23T08:08:21.681Z",
-   "note": "读取当前招标列表 8 页（80 条）：无新的工程类公告；刷新 32 条既有记录核验日期。"
+   "checked_at": "2026-12-23T15:03:48.074Z",
+   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 17 条工程类招标，刷新 0 条既有记录核验日期。"
   },
   {
    "id": "ppa",
@@ -230,9 +230,9 @@
    "country": "MULTI",
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
-   "status": "已核验并更新",
-   "checked_at": "2026-12-23T08:08:21.681Z",
-   "note": "按国家读取世界银行公告 API，工程类候选 6 条，均已在库或不属工程范围；另以关键词查询发现国家字段缺失或标为区域的公告，新增 3 条（道岔供货 1 条、多哥电网环评与安置咨询 2 条）。"
+   "status": "已核验无新增",
+   "checked_at": "2026-12-23T15:03:48.074Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 6 条，自动新增 0 条。"
   },
   {
    "id": "wb-proc",
@@ -240,9 +240,9 @@
    "country": "MULTI",
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
-   "status": "已核验并更新",
-   "checked_at": "2026-12-23T08:08:21.681Z",
-   "note": "按国家读取世界银行公告 API，工程类候选 6 条，均已在库或不属工程范围；另以关键词查询发现国家字段缺失或标为区域的公告，新增 3 条（道岔供货 1 条、多哥电网环评与安置咨询 2 条）。"
+   "status": "已核验无新增",
+   "checked_at": "2026-12-23T15:03:48.074Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 6 条，自动新增 0 条。"
   },
   {
    "id": "afdb",
@@ -1241,7 +1241,7 @@
    "action": "登录官方平台下载招标文件，核实资格、保证金、工程量与截止时间后决定是否投标。",
    "risk": "金额未披露；以采购方正式文件为准。属一般建筑工程，与公司清洁能源主业关联度较低。 截止时间由 2026-12-16 12:00 变更为 2026-12-10 12:00（2026-11-30 核验）。；GHANEPS 列表显示截止改为 2026-12-16 12:00（原 2026-12-10 12:00）；GHANEPS 列表显示截止改为 2026-12-18 12:00（原 2026-12-16 12:00）；GHANEPS 列表显示截止改为 2026-12-22 12:00（原 2026-12-18 12:00）；GHANEPS 列表显示截止改为 2026-12-23 12:00（原 2026-12-22 12:00）",
    "verified_at": "2026-12-23",
-   "terminal_at": null,
+   "terminal_at": "2026-12-23T12:00:00.000Z",
    "added_at": "2026-11-25T18:06:43.252Z",
    "id": "5eaf66435167",
    "title": "Shukura 三层市场综合体建设（12 摊位、6 商铺、4 办公室、6 厕所）",
@@ -1262,7 +1262,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-23 仍显示为投标阶段",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "加纳",
@@ -1415,7 +1415,7 @@
    "action": "登录官方平台下载招标文件，核实资格、保证金、工程量与截止时间后决定是否投标。",
    "risk": "金额未披露；以采购方正式文件为准。",
    "verified_at": "2026-12-23",
-   "terminal_at": null,
+   "terminal_at": "2026-12-23T11:00:00.000Z",
    "added_at": "2026-11-25T18:06:43.252Z",
    "id": "e3dcbdcd0b78",
    "title": "阿达马瓦州 50 所中学 10kVA 太阳能供电系统供货与安装（二期）",
@@ -1437,7 +1437,7 @@
    "origin_type": "国际机构官方",
    "discovery": "世界银行采购公告 API（云端自动收录）",
    "verified_note": "2026-12-23 世界银行 API 核对，公告仍在列、截止日期未变",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "id": "dg118366480",
@@ -2034,7 +2034,7 @@
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
    "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
    "verified_at": "2026-12-23",
-   "terminal_at": null,
+   "terminal_at": "2026-12-23T10:00:00.000Z",
    "added_at": "2026-12-08T19:41:38.932Z",
    "id": "e07818755343",
    "title": "海岸角（Cape Coast）北区分区办公楼建设",
@@ -2055,7 +2055,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-23 仍显示为投标阶段",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "加纳北部大区纳农巴北市（Dangbe）",
@@ -2100,7 +2100,7 @@
    "funder": "",
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
-   "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
+   "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-23 16:00（原 2026-12-23 10:00）",
    "verified_at": "2026-12-23",
    "terminal_at": null,
    "added_at": "2026-12-09T08:03:51.997Z",
@@ -2117,7 +2117,7 @@
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering",
    "published_at": "2026-12-08 19:53",
-   "deadline": "2026-12-23 10:00",
+   "deadline": "2026-12-23 16:00",
    "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4193135",
    "origin": "GHANEPS",
    "origin_type": "政府官方",
@@ -2134,7 +2134,7 @@
    "funder": "",
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
-   "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
+   "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-30 16:00（原 2026-12-23 10:00）",
    "verified_at": "2026-12-23",
    "terminal_at": null,
    "added_at": "2026-12-09T08:03:51.997Z",
@@ -2151,7 +2151,7 @@
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering",
    "published_at": "2026-12-08 19:53",
-   "deadline": "2026-12-23 10:00",
+   "deadline": "2026-12-30 16:00",
    "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4193995",
    "origin": "GHANEPS",
    "origin_type": "政府官方",
@@ -2513,7 +2513,7 @@
    "action": "准备意向书（公司资质、类似灌溉项目设计与监理业绩、关键人员），按公告要求以密封信封递交贡贝州水资源部 SPIN 项目执行单位；可与当地咨询公司组成联合体。",
    "risk": "世界银行官方公告；仅为意向征集，入围短名单后才有建议书邀请。截止时刻：公告原文为 2026-12-23 下午 4:00（当地时间），云端自动收录时误记为 04:00，本次已更正为 16:00；以纸质密封信封递交。",
    "verified_at": "2026-12-23",
-   "terminal_at": null,
+   "terminal_at": "2026-12-23T15:00:00.000Z",
    "added_at": "2026-12-11T00:31:28.885Z",
    "id": "94436d5809aa",
    "title": "贡贝州巴兰加灌溉项目可研复核更新、一期详细设计与施工监理及二期扩建准备咨询意向征集",
@@ -2535,7 +2535,7 @@
    "origin_type": "国际机构官方",
    "discovery": "世界银行采购公告 API（云端自动收录）",
    "verified_note": "2026-12-23 世界银行 API 核对，公告仍在列、截止日期未变",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "加纳博诺东大区泰基曼市",
@@ -3714,7 +3714,7 @@
    "dgmarket_url": "",
    "dgmarket": false,
    "conditions": "投标保证金 150 万 FCFA；询价文件 25,000 FCFA；法文 1 正 2 副现场递交，不接受电子投标；报价有效期 90 天。",
-   "terminal_at": null,
+   "terminal_at": "2026-12-23T10:00:00.000Z",
    "added_at": "2026-12-23T08:08:21.681Z",
    "verified_at": "2026-12-23",
    "id": "dnccpADRP003",
@@ -3741,7 +3741,7 @@
    "action": "本次收录当天 10:00 即截止，仅供跟踪评审结果。",
    "risk": "收录时距截止仅约两小时，基本无法参与；市级小型工程，金额未披露。",
    "verified_note": "2026-12-23 读取 DNCCP 公告 PDF 原件",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   }
  ]
 }
