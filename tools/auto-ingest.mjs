@@ -36,7 +36,7 @@ const base = (o) => ({
   verified_at: TODAY, terminal_at: null, added_at: NOW, auto_ingested: true, ...o,
 });
 
-let ghAdded = 0, ghRefreshed = 0, wbAdded = 0;
+let ghAdded = 0, ghRefreshed = 0, ghExpired = 0, wbAdded = 0;
 // GHANEPS
 if (gh && gh.ok && gh.rows.length) {
   for (const r of gh.rows) {
@@ -47,6 +47,8 @@ if (gh && gh.ok && gh.rows.length) {
       if (!ex.published_at && r.published_at) ex.published_at = r.published_at;
       continue;
     }
+    // GHANEPS 列表会保留已过截止时间的公告（时间为 GMT）；不收录，否则清理后每天又会重新加入
+    if (r.deadline && Date.parse(r.deadline.replace(' ', 'T') + ':00Z') < Date.now()) { ghExpired++; continue; }
     if (!WORKS.test(r.title_original) || NOT_WORKS.test(r.title_original) || titles.has(norm(r.title_original))) continue;
     const stage = /EOI|Expression/i.test(r.procedure) ? '意向征集' : /Quotation/i.test(r.procedure) ? '询价' : /Pre.?qual/i.test(r.procedure) ? '资格预审' : '正式招标';
     master.items.push(base({
@@ -58,7 +60,7 @@ if (gh && gh.ok && gh.rows.length) {
     }));
     ghAdded++;
   }
-  Object.assign(src('ghaneps'), { status: ghAdded || ghRefreshed ? '已核验并更新' : '已核验无新增', checked_at: NOW, note: `云端读取当前招标列表 ${gh.pages_read} 页（${gh.rows.length} 条）：自动新增 ${ghAdded} 条工程类招标，刷新 ${ghRefreshed} 条既有记录核验日期。` });
+  Object.assign(src('ghaneps'), { status: ghAdded || ghRefreshed ? '已核验并更新' : '已核验无新增', checked_at: NOW, note: `云端读取当前招标列表 ${gh.pages_read} 页（${gh.rows.length} 条）：自动新增 ${ghAdded} 条工程类招标，刷新 ${ghRefreshed} 条既有记录核验日期，跳过 ${ghExpired} 条不在库且已截止的公告。` });
 } else if (gh) {
   Object.assign(src('ghaneps'), { status: '访问失败', checked_at: NOW, note: `云端读取失败：${gh.error || '无数据'}；保留既有记录。` });
 }
@@ -93,5 +95,5 @@ master.meta.last_run = { started_at: process.env.RUN_STARTED_AT || NOW, finished
   note: coreOk ? `云端更新：GHANEPS 新增 ${ghAdded}、世界银行新增 ${wbAdded}；DGMarket 与其他来源由本机任务读取。` : '核心来源（GHANEPS / 世界银行）读取失败，保留既有数据。' };
 if (coreOk) master.meta.last_success_at = NOW;
 fs.writeFileSync(MASTER, JSON.stringify(master, null, 1));
-console.log(JSON.stringify({ coreOk, ghAdded, ghRefreshed, wbAdded, total: master.items.length }));
+console.log(JSON.stringify({ coreOk, ghAdded, ghRefreshed, ghExpired, wbAdded, total: master.items.length }));
 if (!coreOk) process.exitCode = 0; // 失败状态写入数据并照常发布，让网站显示真实运行状态
