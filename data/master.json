@@ -5,11 +5,11 @@
   "timezone": "Africa/Accra",
   "last_success_at": "2026-12-24T10:51:31.778Z",
   "last_run": {
-   "started_at": "2026-12-24T10:45:35Z",
-   "finished_at": "2026-12-24T10:51:31.778Z",
-   "result": "成功",
-   "runner": "本机任务",
-   "note": "DGMarket 会员会话已读取；新增 15 条，补全 2 条，刷新 3 条 DGMarket 记录核验日期。"
+   "started_at": "2026-12-24T14:59:57Z",
+   "finished_at": "2026-12-24T15:00:14.617Z",
+   "result": "失败",
+   "runner": "GitHub Actions 云端",
+   "note": "核心来源（GHANEPS / 世界银行）读取失败，保留既有数据。"
   },
   "dgmarket_authorized": true
  },
@@ -20,9 +20,9 @@
    "country": "GH",
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
-   "status": "已核验无新增",
-   "checked_at": "2026-12-24T10:51:31.774Z",
-   "note": "再次读取 8 页（80 条）：无新的开放工程公告；31 条既有记录仍在列，截止时间与今早一致。"
+   "status": "访问失败",
+   "checked_at": "2026-12-24T15:00:14.617Z",
+   "note": "云端读取失败：HTTP 500 page 8；保留既有记录。"
   },
   {
    "id": "ppa",
@@ -241,8 +241,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
    "status": "已核验无新增",
-   "checked_at": "2026-12-24T10:51:31.774Z",
-   "note": "再次按国家读取世界银行公告 API，开放工程类候选 5 条，均已在库或不属工程范围。"
+   "checked_at": "2026-12-24T15:00:14.617Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 5 条，自动新增 0 条。"
   },
   {
    "id": "wb-proc",
@@ -251,8 +251,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
    "status": "已核验无新增",
-   "checked_at": "2026-12-24T10:51:31.774Z",
-   "note": "再次按国家读取世界银行公告 API，开放工程类候选 5 条，均已在库或不属工程范围。"
+   "checked_at": "2026-12-24T15:00:14.617Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 5 条，自动新增 0 条。"
   },
   {
    "id": "afdb",
@@ -1047,7 +1047,7 @@
    "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
    "risk": "资质、保证金与工程量需下载招标文件核实；金额未披露。；GHANEPS 列表显示截止改为 2026-12-24 11:00（原 2026-12-14 11:00）",
    "verified_at": "2026-12-19",
-   "terminal_at": null,
+   "terminal_at": "2026-12-24T11:00:00.000Z",
    "added_at": "2026-11-24T19:00:42.384Z",
    "id": "15e32a105b92",
    "title": "阿丹坦市政议会：Adjiringanor 3层诊所及配套设施（第三期末层完工）",
@@ -1068,7 +1068,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "Asare Bediako SHS",
@@ -1115,7 +1115,7 @@
    "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
    "risk": "资质、保证金与工程量需下载招标文件核实；金额未披露。｜重新发布：原公告 4074687 已不在官方列表，截止顺延至 2026-12-24 11:00，以新公告为准。",
    "verified_at": "2026-12-24",
-   "terminal_at": null,
+   "terminal_at": "2026-12-24T11:00:00.000Z",
    "added_at": "2026-11-24T19:00:42.384Z",
    "id": "cd2a45e24d8a",
    "title": "阿丹坦市政议会：Otanor 社区小学3层18间教室楼（第二期末层6间教室）分段完工",
@@ -1136,7 +1136,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-24 仍显示为投标阶段",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "New Legon",
@@ -1149,7 +1149,7 @@
    "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
    "risk": "资质、保证金与工程量需下载招标文件核实；金额未披露。｜重新发布：原公告 4068994 已不在官方列表，截止顺延至 2026-12-24 11:00，以新公告为准。",
    "verified_at": "2026-12-24",
-   "terminal_at": null,
+   "terminal_at": "2026-12-24T11:00:00.000Z",
    "added_at": "2026-11-24T19:00:42.384Z",
    "id": "11fd9a1c4b0e",
    "title": "阿丹坦市政议会：New Legon（动物研究区）3层18间教室楼及配套设施建设",
@@ -1170,7 +1170,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-24 仍显示为投标阶段",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "Sraha",
@@ -1183,7 +1183,7 @@
    "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
    "risk": "资质、保证金与工程量需下载招标文件核实；金额未披露。｜重新发布：原公告 3993493 已不在官方列表，截止顺延至 2026-12-24 11:00，以新公告为准。",
    "verified_at": "2026-12-24",
-   "terminal_at": null,
+   "terminal_at": "2026-12-24T11:00:00.000Z",
    "added_at": "2026-11-24T19:00:42.384Z",
    "id": "2eb7845fe7bb",
    "title": "阿丹坦市政议会：Sraha 2层警察局及围墙建设",
@@ -1204,7 +1204,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-24 仍显示为投标阶段",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "加纳",
@@ -1872,7 +1872,7 @@
    "action": "下载 GHANEPS 招标文件，核对工程量、资格要求与投标保证金；三个 Medie 项目同一采购方、同日截止，可统筹投标。",
    "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-22 10:00（原 2026-12-18 10:00）；GHANEPS 列表显示截止改为 2026-12-24 10:00（原 2026-12-22 10:00）；GHANEPS 列表显示截止改为 2026-12-24 15:00（原 2026-12-24 10:00）",
    "verified_at": "2026-12-24",
-   "terminal_at": null,
+   "terminal_at": "2026-12-24T15:00:00.000Z",
    "added_at": "2026-12-04T16:17:07.124Z",
    "id": "e490a7cd2307",
    "title": "Medie 镇卫生改善排水工程",
@@ -1894,7 +1894,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-24 仍显示为投标阶段",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "Medie（Ga West 市，大阿克拉地区）",
@@ -1907,7 +1907,7 @@
    "action": "下载 GHANEPS 招标文件，核对工程量、资格要求与投标保证金；三个 Medie 项目同一采购方、同日截止，可统筹投标。",
    "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-22 10:00（原 2026-12-18 10:00）；GHANEPS 列表显示截止改为 2026-12-24 10:00（原 2026-12-22 10:00）；GHANEPS 列表显示截止改为 2026-12-24 14:00（原 2026-12-24 10:00）",
    "verified_at": "2026-12-24",
-   "terminal_at": null,
+   "terminal_at": "2026-12-24T14:00:00.000Z",
    "added_at": "2026-12-04T16:17:07.124Z",
    "id": "8e38eb258513",
    "title": "Medie 镇防洪优先排水工程",
@@ -1929,7 +1929,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-24 仍显示为投标阶段",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "加纳沃尔特大区北通古区（Battor）",
