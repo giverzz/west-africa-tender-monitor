@@ -12,7 +12,7 @@
    "note": "DGMarket 会员会话已读取；新增 15 条，补全 2 条，刷新 3 条 DGMarket 记录核验日期。"
   },
   "dgmarket_authorized": true,
-  "built_at": "2026-12-24T10:51:31.969Z",
+  "built_at": "2026-12-24T10:52:01.827Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
