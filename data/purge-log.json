@@ -2606,5 +2606,13 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-14T14:00:00.000Z",
   "purged_at": "2026-12-23T15:03:48.127Z"
+ },
+ {
+  "id": "gh4130847",
+  "title": "Basyounde 6间教室教学楼建设工程",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4130847",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-21T10:00:00.000Z",
+  "purged_at": "2026-12-24T10:30:13.954Z"
  }
 ]

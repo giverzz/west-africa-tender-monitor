@@ -3,16 +3,16 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-24T08:06:39.509Z",
+  "last_success_at": "2026-12-24T10:30:13.646Z",
   "last_run": {
-   "started_at": "2026-12-24T08:01:03Z",
-   "finished_at": "2026-12-24T08:06:39.509Z",
+   "started_at": "2026-12-24T10:29:54Z",
+   "finished_at": "2026-12-24T10:30:13.646Z",
    "result": "成功",
-   "runner": "本机任务",
-   "note": "GHANEPS 与世界银行已读取；新增 2 条，刷新 44 条核验日期，3 条截止时间变更；DGMarket 停在安全验证页，未读取。"
+   "runner": "GitHub Actions 云端",
+   "note": "云端更新：GHANEPS 新增 0、世界银行新增 0；DGMarket 与其他来源由本机任务读取。"
   },
   "dgmarket_authorized": false,
-  "built_at": "2026-12-24T08:07:23.734Z",
+  "built_at": "2026-12-24T10:30:13.954Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
@@ -22,9 +22,9 @@
    "country": "GH",
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
-   "status": "已核验并更新",
-   "checked_at": "2026-12-24T08:06:36.120Z",
-   "note": "读取当前招标列表 8 页（80 条）：无新的开放工程公告；刷新 32 条既有记录，其中 3 条截止时间有变更。"
+   "status": "已核验无新增",
+   "checked_at": "2026-12-24T10:30:13.646Z",
+   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 0 条工程类招标，刷新 0 条既有记录核验日期，跳过 39 条不在库且已截止的公告。"
   },
   {
    "id": "ppa",
@@ -232,9 +232,9 @@
    "country": "MULTI",
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
-   "status": "已核验并更新",
-   "checked_at": "2026-12-24T08:06:36.120Z",
-   "note": "按国家读取世界银行公告 API，开放工程类候选 5 条，均已在库或不属工程范围；另以关键词查询补充 1 条总采购公告（加纳 GMACP 支线公路）。个人顾问、教材和 IT 采购未收录。"
+   "status": "已核验无新增",
+   "checked_at": "2026-12-24T10:30:13.646Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 5 条，自动新增 0 条。"
   },
   {
    "id": "wb-proc",
@@ -242,9 +242,9 @@
    "country": "MULTI",
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
-   "status": "已核验并更新",
-   "checked_at": "2026-12-24T08:06:36.120Z",
-   "note": "按国家读取世界银行公告 API，开放工程类候选 5 条，均已在库或不属工程范围；另以关键词查询补充 1 条总采购公告（加纳 GMACP 支线公路）。个人顾问、教材和 IT 采购未收录。"
+   "status": "已核验无新增",
+   "checked_at": "2026-12-24T10:30:13.646Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 5 条，自动新增 0 条。"
   },
   {
    "id": "afdb",
@@ -1006,7 +1006,7 @@
    "dgmarket": true,
    "funder": "",
    "conditions": "",
-   "terminal_at": null,
+   "terminal_at": "2026-12-24T10:00:00.000Z",
    "added_at": "2026-11-24T08:02:30.787Z",
    "country": "GH",
    "sector_raw": "GHANEPS 列表",
@@ -1030,7 +1030,7 @@
    "scope": "建设1栋单层男、女及儿童病房及相关配套设施（第一期）。",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量。",
    "risk": "金额未披露；国内竞争性招标，通常要求加纳本地承包商资质。；GHANEPS 列表显示截止改为 2026-12-24 10:00（原 2026-12-11 10:00）",
-   "status": "开放中",
+   "status": "已截止（待评审）",
    "completeness": 10,
    "deadline_ms": 1798106400000
   },
@@ -1117,7 +1117,7 @@
    "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
    "risk": "资质、保证金与工程量需下载招标文件核实；金额未披露。；GHANEPS 列表显示截止改为 2026-12-24 10:00（原 2026-12-11 10:00）",
    "verified_at": "2026-12-18",
-   "terminal_at": null,
+   "terminal_at": "2026-12-24T10:00:00.000Z",
    "added_at": "2026-11-24T19:00:42.384Z",
    "id": "9d8f36d61842",
    "title": "阿丹西北区议会：Asare Bediako 高中12间教室单层教学楼及配套建设",
@@ -1138,7 +1138,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-16 仍显示为投标阶段",
-   "status": "开放中",
+   "status": "已截止（待评审）",
    "completeness": 10,
    "deadline_ms": 1798106400000
   },
@@ -1261,7 +1261,7 @@
    "action": "登录官方平台下载招标文件，核实资格、保证金、工程量与截止时间后决定是否投标。",
    "risk": "金额未披露；以采购方正式文件为准。属一般建筑工程，与公司清洁能源主业关联度较低。；GHANEPS 列表显示截止改为 2026-12-24 09:30（原 2026-12-16 09:30）",
    "verified_at": "2026-12-24",
-   "terminal_at": null,
+   "terminal_at": "2026-12-24T09:30:00.000Z",
    "added_at": "2026-11-25T18:06:43.252Z",
    "id": "db77fe33bc27",
    "title": "法恩提亚夸南区教育办公综合楼建设",
@@ -1282,7 +1282,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-24 仍显示为投标阶段",
-   "status": "开放中",
+   "status": "已截止（待评审）",
    "completeness": 10,
    "deadline_ms": 1798104600000
   },
@@ -1804,42 +1804,6 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS（官方电子采购系统）",
-   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118794268",
-   "dgmarket": true,
-   "funder": "",
-   "conditions": "",
-   "terminal_at": "2026-12-21T10:00:00.000Z",
-   "added_at": "2026-12-04T08:06:47.905Z",
-   "verified_at": "2026-12-24",
-   "verified_note": "GHANEPS 官方列表 2026-12-24 仍显示为投标阶段",
-   "id": "gh4130847",
-   "title": "Basyounde 6间教室教学楼建设工程",
-   "title_original": "Construction of 6-Unit Classroom Block at Basyounde",
-   "country": "GH",
-   "sectors": [
-    "建筑基础设施"
-   ],
-   "sector_raw": "建筑工程",
-   "entity": "TEMPANE DISTRICT ASSEMBLY",
-   "location": "Basyounde（Tempane 区，上东部地区）",
-   "scope": "建设6间教室教学楼。",
-   "ref_no": "",
-   "stage": "正式招标",
-   "stage_note": "National Competitive Tendering；GHANEPS 状态：Bid Submission",
-   "published_at": "2026-12-03 15:02",
-   "deadline": "2026-12-21 10:00",
-   "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4130847",
-   "action": "下载招标文件，核对工程量、资格要求与保证金。",
-   "risk": "地方政府建筑工程，规模未披露；以招标文件为准。",
-   "status": "已截止（待评审）",
-   "completeness": 10,
-   "deadline_ms": 1797847200000
-  },
-  {
-   "amount": "未披露",
-   "origin": "GHANEPS",
-   "origin_type": "政府官方",
-   "discovery": "GHANEPS（官方电子采购系统）",
    "dgmarket_url": "",
    "dgmarket": false,
    "funder": "",
@@ -1952,7 +1916,7 @@
    "funder": "",
    "conditions": "",
    "action": "下载 GHANEPS 招标文件，核对工程量、资格要求与投标保证金；三个 Medie 项目同一采购方、同日截止，可统筹投标。",
-   "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-22 10:00（原 2026-12-18 10:00）；GHANEPS 列表显示截止改为 2026-12-24 10:00（原 2026-12-22 10:00）",
+   "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-22 10:00（原 2026-12-18 10:00）；GHANEPS 列表显示截止改为 2026-12-24 10:00（原 2026-12-22 10:00）；GHANEPS 列表显示截止改为 2026-12-25 10:00（原 2026-12-24 10:00）",
    "verified_at": "2026-12-24",
    "terminal_at": null,
    "added_at": "2026-12-04T16:17:07.124Z",
@@ -1969,7 +1933,7 @@
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering",
    "published_at": "2026-12-04 11:32",
-   "deadline": "2026-12-24 10:00",
+   "deadline": "2026-12-25 10:00",
    "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4176283",
    "origin": "GHANEPS",
    "origin_type": "政府官方",
@@ -1977,7 +1941,7 @@
    "verified_note": "GHANEPS 官方列表 2026-12-24 仍显示为投标阶段",
    "status": "开放中",
    "completeness": 10,
-   "deadline_ms": 1798106400000
+   "deadline_ms": 1798192800000
   },
   {
    "location": "Medie（Ga West 市，大阿克拉地区）",
@@ -1988,7 +1952,7 @@
    "funder": "",
    "conditions": "",
    "action": "下载 GHANEPS 招标文件，核对工程量、资格要求与投标保证金；三个 Medie 项目同一采购方、同日截止，可统筹投标。",
-   "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-22 10:00（原 2026-12-18 10:00）；GHANEPS 列表显示截止改为 2026-12-24 10:00（原 2026-12-22 10:00）",
+   "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-22 10:00（原 2026-12-18 10:00）；GHANEPS 列表显示截止改为 2026-12-24 10:00（原 2026-12-22 10:00）；GHANEPS 列表显示截止改为 2026-12-24 15:00（原 2026-12-24 10:00）",
    "verified_at": "2026-12-24",
    "terminal_at": null,
    "added_at": "2026-12-04T16:17:07.124Z",
@@ -2006,7 +1970,7 @@
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering",
    "published_at": "2026-12-04 11:27",
-   "deadline": "2026-12-24 10:00",
+   "deadline": "2026-12-24 15:00",
    "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4176434",
    "origin": "GHANEPS",
    "origin_type": "政府官方",
@@ -2014,7 +1978,7 @@
    "verified_note": "GHANEPS 官方列表 2026-12-24 仍显示为投标阶段",
    "status": "开放中",
    "completeness": 10,
-   "deadline_ms": 1798106400000
+   "deadline_ms": 1798124400000
   },
   {
    "location": "Medie（Ga West 市，大阿克拉地区）",
@@ -2025,7 +1989,7 @@
    "funder": "",
    "conditions": "",
    "action": "下载 GHANEPS 招标文件，核对工程量、资格要求与投标保证金；三个 Medie 项目同一采购方、同日截止，可统筹投标。",
-   "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-22 10:00（原 2026-12-18 10:00）；GHANEPS 列表显示截止改为 2026-12-24 10:00（原 2026-12-22 10:00）",
+   "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-22 10:00（原 2026-12-18 10:00）；GHANEPS 列表显示截止改为 2026-12-24 10:00（原 2026-12-22 10:00）；GHANEPS 列表显示截止改为 2026-12-24 14:00（原 2026-12-24 10:00）",
    "verified_at": "2026-12-24",
    "terminal_at": null,
    "added_at": "2026-12-04T16:17:07.124Z",
@@ -2043,7 +2007,7 @@
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering",
    "published_at": "2026-12-04 11:23",
-   "deadline": "2026-12-24 10:00",
+   "deadline": "2026-12-24 14:00",
    "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4176350",
    "origin": "GHANEPS",
    "origin_type": "政府官方",
@@ -2051,7 +2015,7 @@
    "verified_note": "GHANEPS 官方列表 2026-12-24 仍显示为投标阶段",
    "status": "开放中",
    "completeness": 10,
-   "deadline_ms": 1798106400000
+   "deadline_ms": 1798120800000
   },
   {
    "location": "加纳沃尔特大区北通古区（Battor）",
