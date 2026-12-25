@@ -3,13 +3,13 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-25T08:06:52.477Z",
+  "last_success_at": "2026-12-25T15:00:50.357Z",
   "last_run": {
-   "started_at": "2026-12-25T08:01:05Z",
-   "finished_at": "2026-12-25T08:06:52.477Z",
+   "started_at": "2026-12-25T15:00:31Z",
+   "finished_at": "2026-12-25T15:00:50.357Z",
    "result": "成功",
-   "runner": "本机任务",
-   "note": "GHANEPS 与世界银行已读取；新增 2 条，刷新 46 条核验日期，2 条截止时间变更；DGMarket 停在安全验证页，未读取。"
+   "runner": "GitHub Actions 云端",
+   "note": "云端更新：GHANEPS 新增 0、世界银行新增 0；DGMarket 与其他来源由本机任务读取。"
   },
   "dgmarket_authorized": false
  },
@@ -20,9 +20,9 @@
    "country": "GH",
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
-   "status": "已核验并更新",
-   "checked_at": "2026-12-25T08:06:51.031Z",
-   "note": "读取当前招标列表 8 页（80 条）：无新的开放工程公告；刷新 29 条既有记录，其中 2 条截止时间有变更。"
+   "status": "已核验无新增",
+   "checked_at": "2026-12-25T15:00:50.357Z",
+   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 0 条工程类招标，刷新 0 条既有记录核验日期，跳过 37 条不在库且已截止的公告。"
   },
   {
    "id": "ppa",
@@ -241,8 +241,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
    "status": "已核验无新增",
-   "checked_at": "2026-12-25T08:06:51.031Z",
-   "note": "按国家读取世界银行公告 API，开放工程类候选 5 条，工程类均已在库；吉加瓦州电脑设备采购属 IT 货物，未收录。逐条核对既有开放公告，截止日期均未变。"
+   "checked_at": "2026-12-25T15:00:50.357Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 5 条，自动新增 0 条。"
   },
   {
    "id": "wb-proc",
@@ -251,8 +251,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
    "status": "已核验无新增",
-   "checked_at": "2026-12-25T08:06:51.031Z",
-   "note": "按国家读取世界银行公告 API，开放工程类候选 5 条，工程类均已在库；吉加瓦州电脑设备采购属 IT 货物，未收录。逐条核对既有开放公告，截止日期均未变。"
+   "checked_at": "2026-12-25T15:00:50.357Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 5 条，自动新增 0 条。"
   },
   {
    "id": "afdb",
@@ -764,41 +764,6 @@
    "status": "评审中"
   },
   {
-   "id": "fb66380fcc10",
-   "amount": "未披露",
-   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118100755",
-   "dgmarket": true,
-   "funder": "世界银行 IDA 信贷 76370NG（SPIN 尼日利亚可持续电力与灌溉项目）",
-   "conditions": "初选申请人须具备近期类似设计建造合同经验（标段1 至少 1600 万美元、标段2 至少 2400 万美元、标段3 至少 1600 万美元），并具备不少于 1 800 公顷灌溉工程、渠系与水工构筑物施工经验。",
-   "location": "标段1 纳萨拉瓦州 Doma、包奇州 Galala；标段2 科吉州 Kampe-Omi、夸拉州 Duku-Lade；标段3 埃努古州 Adani、埃邦伊州 Ndi-Eze",
-   "ref_no": "FMWR&S/SPIN/D&B/RFP/2026/31",
-   "terminal_at": "2026-12-22T11:00:00.000Z",
-   "added_at": "2026-11-12T08:22:39.329Z",
-   "verified_at": "2026-11-28",
-   "title": "尼日利亚 SPIN 项目 6 个灌溉区修复与现代化（设计建造，3 个标段）初选",
-   "title_original": "REHABILITATION AND MODERNIZATION OF IRRIGATION SCHEMES – LOT 1: DOMA (NASARAWA STATE) AND GALALA (BAUCHI STATE); LOT 2: KAMPE OMI (KOGI STATE) AND DUKKU LADE (KWARA STATE); LOT 3: NDIEZE (EBONYI STATE) AND ADANI (ENUGU STATE)",
-   "country": "NG",
-   "sectors": [
-    "水利灌溉",
-    "道路桥梁"
-   ],
-   "sector_raw": "Works（Design and Build）—灌溉工程",
-   "entity": "尼日利亚联邦水资源与卫生部 SPIN 项目联邦项目管理单元（FPMU）",
-   "scope": "设计复核与升级（测量、勘察及含农户主导灌溉发展内容的现代化终版设计），以及取水口、衬砌渠道、水工与排水构筑物、进场道路等的修复与新建，直至竣工移交；现代化内容包括替换未衬砌渠道。分 3 个标段，采用设计建造（Design and Build）方式。",
-   "stage": "资格预审",
-   "stage_note": "Invitation for Initial Selection（Works, Design and Build）；公告签发 2026-11-10",
-   "published_at": "2026-11-10",
-   "deadline": "2026-12-22 12:00",
-   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479463",
-   "origin": "世界银行",
-   "origin_type": "国际机构官方",
-   "discovery": "世界银行采购公告（wb-fetch 脚本）",
-   "action": "向 FPMU（Plot 1402 Abba Kyari Street, Apo, Abuja）索取初选文件（ISD），核对标段划分与经验门槛；2026-12-22 12:00 前提交初选申请，必要时与尼日利亚本地土建企业组成联合体。",
-   "risk": "当前为初选（资格预审）阶段，通过后才获邀投标；公告未披露合同估价，所列金额为申请人经验门槛而非合同额；须以采购方发售的 ISD 文件为准。",
-   "verified_note": "2026-11-12 世界银行采购公告页读取",
-   "status": "已截止（待评审）"
-  },
-  {
    "amount": "未披露",
    "verified_at": "2026-11-21",
    "terminal_at": null,
@@ -901,40 +866,6 @@
    "status": "开放中（截止待核实）"
   },
   {
-   "location": "尼日利亚阿达马瓦州18个LGA的32个社区",
-   "ref_no": "NG-ADAMAWA ADF-581223-CW-RFB",
-   "amount": "未披露",
-   "dgmarket_url": "",
-   "dgmarket": false,
-   "funder": "世界银行（项目 P170664）",
-   "conditions": "",
-   "action": "登录世界银行公告页下载招标文件，核实资格、保证金与工程量；本地承包商优先，外资宜联合体。",
-   "risk": "截止时刻以公告正文为准；主要为土建工程，与能源主业关联较弱。",
-   "verified_at": "2026-12-05",
-   "terminal_at": "2026-12-22T11:00:00.000Z",
-   "added_at": "2026-11-21T15:30:50.062Z",
-   "id": "17e27dcb0fb6",
-   "title": "阿达马瓦州32所示范学校（16所高中、16所初中）及多功能厅/WASH设施建设（第二期）",
-   "title_original": "Construction of 32 Model Schools of 16 Senior Secondary Schools (SSS) and 16 Junior Secondary Schools (JSS) with Multipurpose Hall/WASH Facilities of Phase II in 32 Communities of 18 LGAs within Adamawa State",
-   "country": "NG",
-   "sectors": [
-    "建筑基础设施"
-   ],
-   "sector_raw": "学校建筑工程",
-   "entity": "ADAMAWA AGILE ADF",
-   "scope": "AGILE项目第二期：新建32所示范学校（16所高中SSS+16所初中JSS），含多功能厅及WASH设施；世界银行融资工程招标。",
-   "stage": "正式招标",
-   "stage_note": "Invitation for Bids；Request for Bids",
-   "published_at": "2026-11-20",
-   "deadline": "2026-12-22 12:00",
-   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482908",
-   "origin": "世界银行",
-   "origin_type": "国际机构官方",
-   "discovery": "世界银行采购公告 API（云端自动收录）",
-   "verified_note": "2026-12-01 官方列表复核仍在列",
-   "status": "已截止（待评审）"
-  },
-  {
    "location": "阿散蒂大区 Adansi North 区 Dadwen",
    "ref_no": "",
    "amount": "未披露",
@@ -966,40 +897,6 @@
    "scope": "建设1栋单层男、女及儿童病房及相关配套设施（第一期）。",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量。",
    "risk": "金额未披露；国内竞争性招标，通常要求加纳本地承包商资质。；GHANEPS 列表显示截止改为 2026-12-24 10:00（原 2026-12-11 10:00）",
-   "status": "已截止（待评审）"
-  },
-  {
-   "location": "Ada East 区 Kasseh",
-   "ref_no": "",
-   "amount": "未披露",
-   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118362648",
-   "dgmarket": true,
-   "funder": "",
-   "conditions": "",
-   "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "资质、保证金与工程量需下载招标文件核实；金额未披露。",
-   "verified_at": "2026-12-21",
-   "terminal_at": "2026-12-22T10:00:00.000Z",
-   "added_at": "2026-11-24T19:00:42.384Z",
-   "id": "aaeef5c8dd88",
-   "title": "阿达东区议会：Kasseh 1座诊所建设",
-   "title_original": "Construction of 1 No Clinic Facility at Kasseh of the Ada East District",
-   "country": "GH",
-   "sectors": [
-    "建筑基础设施"
-   ],
-   "sector_raw": "自动分类",
-   "entity": "ADA EAST DISTRICT ASSEMBLY",
-   "scope": "建设1座诊所设施（据 GHANEPS 官方列表标题译）",
-   "stage": "正式招标",
-   "stage_note": "National Competitive Tendering",
-   "published_at": "2026-11-24 14:03",
-   "deadline": "2026-12-22 10:00",
-   "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4078794",
-   "origin": "GHANEPS",
-   "origin_type": "政府官方",
-   "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-20 仍显示为投标阶段",
    "status": "已截止（待评审）"
   },
   {
@@ -1804,7 +1701,7 @@
    "action": "下载 GHANEPS 招标文件，核对工程量、资格要求与投标保证金；三个 Medie 项目同一采购方、同日截止，可统筹投标。",
    "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-22 10:00（原 2026-12-18 10:00）；GHANEPS 列表显示截止改为 2026-12-24 10:00（原 2026-12-22 10:00）；GHANEPS 列表显示截止改为 2026-12-25 10:00（原 2026-12-24 10:00）",
    "verified_at": "2026-12-25",
-   "terminal_at": null,
+   "terminal_at": "2026-12-25T10:00:00.000Z",
    "added_at": "2026-12-04T16:17:07.124Z",
    "id": "b68e239cf23e",
    "title": "Medie—Kotoku 公路 4.0×2.5 米箱涵建设工程",
@@ -1825,7 +1722,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-25 仍在列，平台状态为“Bid Submission”",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "Medie（Ga West 市，大阿克拉地区）",
@@ -1838,7 +1735,7 @@
    "action": "下载 GHANEPS 招标文件，核对工程量、资格要求与投标保证金；三个 Medie 项目同一采购方、同日截止，可统筹投标。",
    "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。 GHANEPS 已多次顺延截止时间，最近一次由 2026-12-24 15:00 改为 2026-12-25 15:00，投标前请再核对。",
    "verified_at": "2026-12-25",
-   "terminal_at": null,
+   "terminal_at": "2026-12-25T15:00:00.000Z",
    "added_at": "2026-12-04T16:17:07.124Z",
    "id": "e490a7cd2307",
    "title": "Medie 镇卫生改善排水工程",
@@ -1860,7 +1757,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-25 仍在列，平台状态为“Bid Submission”；截止时间由 2026-12-24 15:00 改为 2026-12-25 15:00",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "Medie（Ga West 市，大阿克拉地区）",
@@ -1873,7 +1770,7 @@
    "action": "下载 GHANEPS 招标文件，核对工程量、资格要求与投标保证金；三个 Medie 项目同一采购方、同日截止，可统筹投标。",
    "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。 GHANEPS 已多次顺延截止时间，最近一次由 2026-12-24 14:00 改为 2026-12-25 14:00，投标前请再核对。",
    "verified_at": "2026-12-25",
-   "terminal_at": null,
+   "terminal_at": "2026-12-25T14:00:00.000Z",
    "added_at": "2026-12-04T16:17:07.124Z",
    "id": "8e38eb258513",
    "title": "Medie 镇防洪优先排水工程",
@@ -1895,7 +1792,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-25 仍在列，平台状态为“Bid Submission”；截止时间由 2026-12-24 14:00 改为 2026-12-25 14:00",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "加纳沃尔特大区",
@@ -2237,41 +2134,6 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-25 仍在列，平台状态为“Awaiting Bid Opening”",
-   "status": "已截止（待评审）"
-  },
-  {
-   "location": "尼日利亚奥约州 Fashola",
-   "ref_no": "NG-OYO L-PRES-575679-CS-CQS",
-   "amount": "未披露",
-   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118986838",
-   "dgmarket": true,
-   "funder": "世界银行（项目 P160865）",
-   "conditions": "",
-   "action": "按公告要求在 2026-12-22 12:00（当地时间）前提交意向书，准备同类施工监理业绩。",
-   "risk": "截止时刻以公告正文为准（2026-12-22 正午，当地 WAT）；该项目与已收录的 DGMarket 条目 dg118973851 同一项目，注意不要重复跟进。",
-   "verified_at": "2026-12-19",
-   "terminal_at": "2026-12-22T11:00:00.000Z",
-   "added_at": "2026-12-09T22:41:13.733Z",
-   "id": "b9efd17917bb",
-   "title": "奥约州 L-PRES 项目：法肖拉（Fashola）畜牧服务中心（LSC）施工监理咨询公司遴选意向征集",
-   "title_original": "ENGAGEMENT OF A CONSULTANCY FIRM FOR SUPERVISION OF CONSTRUCTION WORKS AT THE LIVESTOCK SERVICE CENTRE (LSC), FASHOLA, OYO STATE.",
-   "country": "NG",
-   "sectors": [
-    "建筑基础设施",
-    "工程咨询"
-   ],
-   "sector_raw": "自动分类",
-   "entity": "Oyo L-PRES",
-   "scope": "世界银行资助的畜牧生产力与韧性支持项目（L-PRES）奥约州协调办公室，为畜牧服务中心建设工程遴选施工监理咨询公司（基于咨询资质选择 CQS）。",
-   "stage": "意向征集",
-   "stage_note": "Request for Expression of Interest；Consultant Qualification  Selection",
-   "published_at": "2026-12-08",
-   "deadline": "2026-12-22 12:00",
-   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486282",
-   "origin": "世界银行",
-   "origin_type": "国际机构官方",
-   "discovery": "世界银行采购公告 API（云端自动收录）",
-   "verified_note": "2026-12-12 仍见于 DGMarket 会员列表（收录 2026-12-09，截止 2026-12-22）",
    "status": "已截止（待评审）"
   },
   {

@@ -2638,5 +2638,37 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-21T22:59:00.000Z",
   "purged_at": "2026-12-25T08:06:53.303Z"
+ },
+ {
+  "id": "fb66380fcc10",
+  "title": "尼日利亚 SPIN 项目 6 个灌溉区修复与现代化（设计建造，3 个标段）初选",
+  "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479463",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-22T11:00:00.000Z",
+  "purged_at": "2026-12-25T15:00:50.398Z"
+ },
+ {
+  "id": "17e27dcb0fb6",
+  "title": "阿达马瓦州32所示范学校（16所高中、16所初中）及多功能厅/WASH设施建设（第二期）",
+  "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482908",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-22T11:00:00.000Z",
+  "purged_at": "2026-12-25T15:00:50.398Z"
+ },
+ {
+  "id": "aaeef5c8dd88",
+  "title": "阿达东区议会：Kasseh 1座诊所建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4078794",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-22T10:00:00.000Z",
+  "purged_at": "2026-12-25T15:00:50.398Z"
+ },
+ {
+  "id": "b9efd17917bb",
+  "title": "奥约州 L-PRES 项目：法肖拉（Fashola）畜牧服务中心（LSC）施工监理咨询公司遴选意向征集",
+  "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486282",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-22T11:00:00.000Z",
+  "purged_at": "2026-12-25T15:00:50.398Z"
  }
 ]
