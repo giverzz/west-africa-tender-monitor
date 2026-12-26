@@ -2782,5 +2782,13 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-23T10:00:00.000Z",
   "purged_at": "2026-12-26T11:29:06.373Z"
+ },
+ {
+  "id": "5eaf66435167",
+  "title": "Shukura 三层市场综合体建设（12 摊位、6 商铺、4 办公室、6 厕所）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4073317",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-23T12:00:00.000Z",
+  "purged_at": "2026-12-26T14:23:26.646Z"
  }
 ]
