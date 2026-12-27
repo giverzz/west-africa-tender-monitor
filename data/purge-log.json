@@ -2822,5 +2822,53 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-23T15:00:00.000Z",
   "purged_at": "2026-12-27T09:53:06.217Z"
+ },
+ {
+  "id": "4073209",
+  "title": "Adansi North 区 Dadwen 卫生中心一层男女及儿童病房等配套设施建设（第一期）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4073209",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-24T10:00:00.000Z",
+  "purged_at": "2026-12-27T14:44:25.165Z"
+ },
+ {
+  "id": "15e32a105b92",
+  "title": "阿丹坦市政议会：Adjiringanor 3层诊所及配套设施（第三期末层完工）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=3993858",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-24T11:00:00.000Z",
+  "purged_at": "2026-12-27T14:44:25.165Z"
+ },
+ {
+  "id": "9d8f36d61842",
+  "title": "阿丹西北区议会：Asare Bediako 高中12间教室单层教学楼及配套建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4074004",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-24T10:00:00.000Z",
+  "purged_at": "2026-12-27T14:44:25.165Z"
+ },
+ {
+  "id": "cd2a45e24d8a",
+  "title": "阿丹坦市政议会：Otanor 社区小学3层18间教室楼（第二期末层6间教室）分段完工",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4197880",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-24T11:00:00.000Z",
+  "purged_at": "2026-12-27T14:44:25.165Z"
+ },
+ {
+  "id": "11fd9a1c4b0e",
+  "title": "阿丹坦市政议会：New Legon（动物研究区）3层18间教室楼及配套设施建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4202697",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-24T11:00:00.000Z",
+  "purged_at": "2026-12-27T14:44:25.165Z"
+ },
+ {
+  "id": "2eb7845fe7bb",
+  "title": "阿丹坦市政议会：Sraha 2层警察局及围墙建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4203418",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-24T11:00:00.000Z",
+  "purged_at": "2026-12-27T14:44:25.165Z"
  }
 ]
