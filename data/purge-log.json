@@ -2790,5 +2790,37 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-23T12:00:00.000Z",
   "purged_at": "2026-12-26T14:23:26.646Z"
+ },
+ {
+  "id": "db77fe33bc27",
+  "title": "法恩提亚夸南区教育办公综合楼建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4086240",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-24T09:30:00.000Z",
+  "purged_at": "2026-12-27T09:53:06.217Z"
+ },
+ {
+  "id": "dg118397047",
+  "title": "阿达马瓦州 50 所中学 10kVA 太阳能供电设备供应与安装（二期）",
+  "url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118397047",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-23T22:59:00.000Z",
+  "purged_at": "2026-12-27T09:53:06.217Z"
+ },
+ {
+  "id": "20a1377e8a8d",
+  "title": "瓦萨阿门菲东市政议会：Gyedua 1 栋 6 间教室教学楼（含办公室、仓库、2 间无障碍卫生间、2 间男女更衣室）及 1 口机械化钻井建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4175969",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-24T00:00:00.000Z",
+  "purged_at": "2026-12-27T09:53:06.217Z"
+ },
+ {
+  "id": "94436d5809aa",
+  "title": "贡贝州巴兰加灌溉项目可研复核更新、一期详细设计与施工监理及二期扩建准备咨询意向征集",
+  "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485313",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-23T15:00:00.000Z",
+  "purged_at": "2026-12-27T09:53:06.217Z"
  }
 ]
