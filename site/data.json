@@ -12,7 +12,7 @@
    "note": "GHANEPS 与世界银行已读取；新增 0 条，刷新 43 条核验日期；DGMarket 会员列表已读取，无新工程招标。"
   },
   "dgmarket_authorized": true,
-  "built_at": "2026-12-27T17:30:41.239Z",
+  "built_at": "2026-12-27T17:31:22.458Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
