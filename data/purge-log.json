@@ -2878,5 +2878,29 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-24T22:59:00.000Z",
   "purged_at": "2026-12-28T08:00:14.531Z"
+ },
+ {
+  "id": "b68e239cf23e",
+  "title": "Medie—Kotoku 公路 4.0×2.5 米箱涵建设工程",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4176283",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-25T10:00:00.000Z",
+  "purged_at": "2026-12-28T18:02:27.503Z"
+ },
+ {
+  "id": "e490a7cd2307",
+  "title": "Medie 镇卫生改善排水工程",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4176434",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-25T15:00:00.000Z",
+  "purged_at": "2026-12-28T18:02:27.503Z"
+ },
+ {
+  "id": "8e38eb258513",
+  "title": "Medie 镇防洪优先排水工程",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4176350",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-25T14:00:00.000Z",
+  "purged_at": "2026-12-28T18:02:27.503Z"
  }
 ]

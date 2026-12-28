@@ -3,13 +3,13 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-28T08:00:14.400Z",
+  "last_success_at": "2026-12-28T18:02:27.455Z",
   "last_run": {
-   "started_at": "2026-12-28T07:57:29Z",
-   "finished_at": "2026-12-28T08:00:14.400Z",
+   "started_at": "2026-12-28T18:02:07Z",
+   "finished_at": "2026-12-28T18:02:27.455Z",
    "result": "成功",
-   "runner": "本机任务",
-   "note": "GHANEPS 与世界银行已读取；新增 0 条，刷新 42 条核验日期；DGMarket 停在安全验证页，本次未读取。"
+   "runner": "GitHub Actions 云端",
+   "note": "云端更新：GHANEPS 新增 0、世界银行新增 0；DGMarket 与其他来源由本机任务读取。"
   },
   "dgmarket_authorized": false
  },
@@ -21,8 +21,8 @@
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
    "status": "已核验无新增",
-   "checked_at": "2026-12-28T08:00:13.761Z",
-   "note": "读取当前招标列表 8 页（80 条）：尚未截止且不在库的 14 条均为家具、车辆、电脑、缝纫机等设备、医疗设备、工具或软件续费，无新的工程公告；刷新 23 条既有记录，截止时间均未变。"
+   "checked_at": "2026-12-28T18:02:27.455Z",
+   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 0 条工程类招标，刷新 0 条既有记录核验日期，跳过 43 条不在库且已截止的公告。"
   },
   {
    "id": "ppa",
@@ -241,8 +241,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
    "status": "已核验无新增",
-   "checked_at": "2026-12-28T08:00:13.761Z",
-   "note": "按国家读取世界银行公告 API，开放候选 5 条，工程类均已在库；吉加瓦州 OP00486186 属 IT 货物，未收录。逐条核对既有开放公告 10 条，截止日期未变。"
+   "checked_at": "2026-12-28T18:02:27.455Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 5 条，自动新增 0 条。"
   },
   {
    "id": "wb-proc",
@@ -251,8 +251,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
    "status": "已核验无新增",
-   "checked_at": "2026-12-28T08:00:13.761Z",
-   "note": "按国家读取世界银行公告 API，开放候选 5 条，工程类均已在库；吉加瓦州 OP00486186 属 IT 货物，未收录。逐条核对既有开放公告 10 条，截止日期未变。"
+   "checked_at": "2026-12-28T18:02:27.455Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 5 条，自动新增 0 条。"
   },
   {
    "id": "afdb",
@@ -1036,110 +1036,6 @@
    "status": "开放中"
   },
   {
-   "location": "Medie（Ga West 市，大阿克拉地区）",
-   "ref_no": "",
-   "amount": "未披露",
-   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118832671",
-   "dgmarket": true,
-   "funder": "",
-   "conditions": "",
-   "action": "下载 GHANEPS 招标文件，核对工程量、资格要求与投标保证金；三个 Medie 项目同一采购方、同日截止，可统筹投标。",
-   "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。；GHANEPS 列表显示截止改为 2026-12-22 10:00（原 2026-12-18 10:00）；GHANEPS 列表显示截止改为 2026-12-24 10:00（原 2026-12-22 10:00）；GHANEPS 列表显示截止改为 2026-12-25 10:00（原 2026-12-24 10:00）",
-   "verified_at": "2026-12-28",
-   "terminal_at": "2026-12-25T10:00:00.000Z",
-   "added_at": "2026-12-04T16:17:07.124Z",
-   "id": "b68e239cf23e",
-   "title": "Medie—Kotoku 公路 4.0×2.5 米箱涵建设工程",
-   "title_original": "Construction of 4.0 x 2.5M Box Culvert on Medie- Kotoku Road",
-   "country": "GH",
-   "sectors": [
-    "道路桥梁"
-   ],
-   "sector_raw": "道路排水结构（箱涵）",
-   "entity": "Ga West Municipal Assembly",
-   "scope": "在 Medie—Kotoku 公路上建设 4.0 m × 2.5 m 箱涵。",
-   "stage": "正式招标",
-   "stage_note": "National Competitive Tendering",
-   "published_at": "2026-12-04 11:32",
-   "deadline": "2026-12-25 10:00",
-   "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4176283",
-   "origin": "GHANEPS",
-   "origin_type": "政府官方",
-   "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-28 仍在列，平台状态为“Awaiting Bid Opening”",
-   "status": "已截止（待评审）"
-  },
-  {
-   "location": "Medie（Ga West 市，大阿克拉地区）",
-   "ref_no": "",
-   "amount": "未披露",
-   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118832670",
-   "dgmarket": true,
-   "funder": "",
-   "conditions": "",
-   "action": "下载 GHANEPS 招标文件，核对工程量、资格要求与投标保证金；三个 Medie 项目同一采购方、同日截止，可统筹投标。",
-   "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。 GHANEPS 已多次顺延截止时间，最近一次由 2026-12-24 15:00 改为 2026-12-25 15:00，投标前请再核对。",
-   "verified_at": "2026-12-28",
-   "terminal_at": "2026-12-25T15:00:00.000Z",
-   "added_at": "2026-12-04T16:17:07.124Z",
-   "id": "e490a7cd2307",
-   "title": "Medie 镇卫生改善排水工程",
-   "title_original": "Drainage Works for Sanitation improvement in Medie township",
-   "country": "GH",
-   "sectors": [
-    "水利灌溉",
-    "建筑基础设施"
-   ],
-   "sector_raw": "市政排水工程",
-   "entity": "Ga West Municipal Assembly",
-   "scope": "为改善 Medie 镇卫生状况实施排水沟渠工程。",
-   "stage": "正式招标",
-   "stage_note": "National Competitive Tendering",
-   "published_at": "2026-12-04 11:27",
-   "deadline": "2026-12-25 15:00",
-   "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4176434",
-   "origin": "GHANEPS",
-   "origin_type": "政府官方",
-   "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-28 仍在列，平台状态为“Awaiting Bid Opening”",
-   "status": "已截止（待评审）"
-  },
-  {
-   "location": "Medie（Ga West 市，大阿克拉地区）",
-   "ref_no": "",
-   "amount": "未披露",
-   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118832669",
-   "dgmarket": true,
-   "funder": "",
-   "conditions": "",
-   "action": "下载 GHANEPS 招标文件，核对工程量、资格要求与投标保证金；三个 Medie 项目同一采购方、同日截止，可统筹投标。",
-   "risk": "市级小型土建工程，金额未披露，倾向本地承包商；以招标文件为准。 GHANEPS 已多次顺延截止时间，最近一次由 2026-12-24 14:00 改为 2026-12-25 14:00，投标前请再核对。",
-   "verified_at": "2026-12-28",
-   "terminal_at": "2026-12-25T14:00:00.000Z",
-   "added_at": "2026-12-04T16:17:07.124Z",
-   "id": "8e38eb258513",
-   "title": "Medie 镇防洪优先排水工程",
-   "title_original": "Priority Drainage Works to AlleviateFlood risk at Medie township",
-   "country": "GH",
-   "sectors": [
-    "水利灌溉",
-    "建筑基础设施"
-   ],
-   "sector_raw": "市政防洪排水工程",
-   "entity": "Ga West Municipal Assembly",
-   "scope": "在 Medie 镇实施优先排水工程以缓解洪涝风险。",
-   "stage": "正式招标",
-   "stage_note": "National Competitive Tendering",
-   "published_at": "2026-12-04 11:23",
-   "deadline": "2026-12-25 14:00",
-   "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4176350",
-   "origin": "GHANEPS",
-   "origin_type": "政府官方",
-   "discovery": "GHANEPS 当前招标列表（云端自动收录）",
-   "verified_note": "GHANEPS 官方列表 2026-12-28 仍在列，平台状态为“Awaiting Bid Opening”",
-   "status": "已截止（待评审）"
-  },
-  {
    "location": "加纳沃尔特大区",
    "ref_no": "MOE/STARR-J/WKS/NCB/4/UPG-L9/2026",
    "amount": "未披露",
@@ -1420,7 +1316,7 @@
    "funder": "",
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
-   "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
+   "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。；GHANEPS 列表显示截止改为 2027-01-05 11:00（原 2026-12-28 10:00）",
    "verified_at": "2026-12-28",
    "terminal_at": null,
    "added_at": "2026-12-11T00:31:28.885Z",
@@ -1437,7 +1333,7 @@
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering",
    "published_at": "2026-12-10 18:37",
-   "deadline": "2026-12-28 10:00",
+   "deadline": "2027-01-05 11:00",
    "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4210086",
    "origin": "GHANEPS",
    "origin_type": "政府官方",
@@ -1488,7 +1384,7 @@
    "funder": "",
    "conditions": "",
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
-   "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
+   "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。；GHANEPS 列表显示截止改为 2027-01-05 11:00（原 2026-12-28 10:30）",
    "verified_at": "2026-12-28",
    "terminal_at": null,
    "added_at": "2026-12-11T00:31:28.885Z",
@@ -1505,7 +1401,7 @@
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering",
    "published_at": "2026-12-10 17:01",
-   "deadline": "2026-12-28 10:30",
+   "deadline": "2027-01-05 11:00",
    "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4177231",
    "origin": "GHANEPS",
    "origin_type": "政府官方",
@@ -3017,7 +2913,7 @@
    "dgmarket_url": "",
    "funder": "尼日利亚 2026 年联邦预算",
    "conditions": "CAC 注册、近三年完税、养老金、ITF、NSITF 合规证明，BPP 承包商数据库登记（IRR），审计报表、银行资信及同类业绩。",
-   "terminal_at": null,
+   "terminal_at": "2026-12-28T11:00:00.000Z",
    "added_at": "2026-12-24T10:51:31.774Z",
    "verified_at": "2026-12-24",
    "verified_note": "2026-12-24 读取转载公告全文",
@@ -3035,7 +2931,7 @@
    "url": "https://publicprocurement.org/federal-college-of-agriculture-ibadan-invitation-for-the-pre-qualification-under-the-2026-capital-appropriation-constituency-projects/",
    "action": "临近截止，仅适合已备齐当地合规文件的企业。",
    "risk": "水井数量与金额未披露，临近截止。原文来自转载站 Public Procurement NG，不是采购方官网，投标前须向采购方核实。",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "title_original": "Sule Lamido University Kafin Hausa, Jigawa State-Invitation to Tender for Works/Procurement Under 2025 TETFund Career Service Centre & 2026 Projects’ Maintenance Interventions",
@@ -3086,7 +2982,7 @@
    "dgmarket_url": "",
    "funder": "TETFund、联邦财政部专项及学校自筹",
    "conditions": "CAC 注册、近三年完税、养老金、ITF、NSITF 合规证明，BPP 承包商数据库登记（IRR），审计报表、银行资信及同类业绩。",
-   "terminal_at": null,
+   "terminal_at": "2026-12-28T11:00:00.000Z",
    "added_at": "2026-12-24T10:51:31.774Z",
    "verified_at": "2026-12-24",
    "verified_note": "2026-12-24 读取转载公告全文",
@@ -3104,7 +3000,7 @@
    "url": "https://publicprocurement.org/federal-university-oye-ekiti-ekiti-state-invitation-to-tender-for-years-2025-2026-merged-tetfund-career-service-centre-intervention-year-2025-ministry-of-finance-intervention-projects-and-year-2026/",
    "action": "临近截止，仅适合已备齐当地合规文件的企业。",
    "risk": "金额未披露，临近截止。原文来自转载站 Public Procurement NG，不是采购方官网，投标前须向采购方核实。",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "title_original": "Katsina State Universal Basic Education Board-Invitation to Tender for Universal Basic Education (U.B.E) 2026 Projects, Katsina State",
@@ -3121,7 +3017,7 @@
    "dgmarket_url": "",
    "funder": "UBEC / 州政府",
    "conditions": "标书费 2 万奈拉；近三年同类业绩、公司简介与人员资质。",
-   "terminal_at": null,
+   "terminal_at": "2026-12-28T10:00:00.000Z",
    "added_at": "2026-12-24T10:51:31.774Z",
    "verified_at": "2026-12-24",
    "verified_note": "2026-12-24 读取转载公告全文",
@@ -3138,7 +3034,7 @@
    "url": "https://publicprocurement.org/katsina-state-universal-basic-education-board-invitation-to-tender-for-universal-basic-education-u-b-e-2026-projects-katsina-state/",
    "action": "临近截止，仅适合当地已登记的承包商。",
    "risk": "单个标段规模小、地点分散，部分地区安全风险较高；金额未披露。原文来自转载站 Public Procurement NG，不是采购方官网，投标前须向采购方核实。",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "title_original": "Federal University Teaching Hospital, Lafia, Nasarawa State-Invitation for Pre-Qualification and Tender for the Execution of Projects",
