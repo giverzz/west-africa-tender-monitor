@@ -3,13 +3,13 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-29T08:06:25.213Z",
+  "last_success_at": "2026-12-29T15:55:27.432Z",
   "last_run": {
-   "started_at": "2026-12-29T08:01:17Z",
-   "finished_at": "2026-12-29T08:06:25.213Z",
+   "started_at": "2026-12-29T15:55:05Z",
+   "finished_at": "2026-12-29T15:55:27.432Z",
    "result": "成功",
-   "runner": "本机任务",
-   "note": "GHANEPS 与世界银行已读取；新增 2 条，截止时间变更 2 条，刷新 39 条核验日期；DGMarket 停在安全验证页，REA 连接失败，均未读取。"
+   "runner": "GitHub Actions 云端",
+   "note": "云端更新：GHANEPS 新增 0、世界银行新增 0；DGMarket 与其他来源由本机任务读取。"
   },
   "dgmarket_authorized": false
  },
@@ -20,9 +20,9 @@
    "country": "GH",
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
-   "status": "已核验并更新",
-   "checked_at": "2026-12-29T08:06:24.234Z",
-   "note": "读取当前招标列表 8 页（80 条）：新增 2 条 Atiwa East 区建筑工程；泰基曼两所学校工程截止时间延至 2027-01-04 10:00；共刷新 20 条既有记录。其余尚未截止且不在库的 14 条为家具、车辆、电脑、缝纫机等设备、医疗设备、工具或软件续费，未收录。"
+   "status": "已核验无新增",
+   "checked_at": "2026-12-29T15:55:27.432Z",
+   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 0 条工程类招标，刷新 0 条既有记录核验日期，跳过 47 条不在库且已截止的公告。"
   },
   {
    "id": "ppa",
@@ -241,8 +241,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
    "status": "已核验无新增",
-   "checked_at": "2026-12-29T08:06:24.234Z",
-   "note": "按国家读取世界银行公告 API，开放候选 5 条，工程类均已在库；吉加瓦州 OP00486186 属 IT 货物，未收录。逐条核对既有开放公告 10 条，截止日期未变。"
+   "checked_at": "2026-12-29T15:55:27.432Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 5 条，自动新增 0 条。"
   },
   {
    "id": "wb-proc",
@@ -251,8 +251,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
    "status": "已核验无新增",
-   "checked_at": "2026-12-29T08:06:24.234Z",
-   "note": "按国家读取世界银行公告 API，开放候选 5 条，工程类均已在库；吉加瓦州 OP00486186 属 IT 货物，未收录。逐条核对既有开放公告 10 条，截止日期未变。"
+   "checked_at": "2026-12-29T15:55:27.432Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 5 条，自动新增 0 条。"
   },
   {
    "id": "afdb",
@@ -1010,7 +1010,7 @@
    "dgmarket": true,
    "funder": "世界银行（AGILE 项目 P170664）",
    "conditions": "",
-   "terminal_at": null,
+   "terminal_at": "2026-12-29T11:00:00.000Z",
    "added_at": "2026-12-04T08:06:47.905Z",
    "verified_at": "2026-12-29",
    "verified_note": "2026-12-29 世界银行 API 核对，公告仍在列、截止日期未变",
@@ -1033,7 +1033,7 @@
    "risk": "本地州级学校工程，倾向本地承包商；截止时间为尼日利亚当地时间（WAT）。",
    "title_original": "Construction of 30 Senior and Junior Secondary Schools in Nasarawa State.",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484938",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "加纳沃尔特大区",
@@ -1080,7 +1080,7 @@
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
    "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。",
    "verified_at": "2026-12-29",
-   "terminal_at": null,
+   "terminal_at": "2026-12-29T10:00:00.000Z",
    "added_at": "2026-12-09T08:03:51.997Z",
    "id": "423dd51d112a",
    "title": "达格贝（Dangbe）社区卫生服务站（CHPS）及两居室职工宿舍建设与家具配置",
@@ -1101,7 +1101,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（本机任务）",
    "verified_note": "GHANEPS 官方列表 2026-12-29 仍在列，平台状态为“Bid Submission”",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "加纳博诺大区贝雷库姆东市（Saabong Zngo）",
@@ -2878,7 +2878,7 @@
    "dgmarket_url": "",
    "funder": "尼日利亚 2026 年联邦预算",
    "conditions": "CAC 注册、近三年完税、养老金、ITF、NSITF 合规证明，BPP 承包商数据库登记（IRR），审计报表、银行资信及同类业绩。施工标须附设备自有或租赁证明。",
-   "terminal_at": null,
+   "terminal_at": "2026-12-29T11:00:00.000Z",
    "added_at": "2026-12-24T10:51:31.774Z",
    "verified_at": "2026-12-24",
    "verified_note": "2026-12-24 读取转载公告全文",
@@ -2896,7 +2896,7 @@
    "url": "https://publicprocurement.org/national-blood-service-agency-abuja-invitation-to-tender-for-the-execution-of-projects-for-2026-budget-of-national-blood-service-agency-nbsa/",
    "action": "到 Gwarimpa 总部采购处购买标准招标文件；监理标段的递交要求须单独核实。",
    "risk": "临近截止；建筑规模与金额未披露。原文来自转载站 Public Procurement NG，不是采购方官网，投标前须向采购方核实。",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "title_original": "Federal College of Agriculture, Ibadan-Invitation for the Pre-Qualification Under the 2026 Capital Appropriation Constituency Projects",
