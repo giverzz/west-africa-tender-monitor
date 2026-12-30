@@ -3,13 +3,13 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-30T10:37:30.268Z",
+  "last_success_at": "2026-12-30T15:26:50.709Z",
   "last_run": {
-   "started_at": "2026-12-30T10:30:44Z",
-   "finished_at": "2026-12-30T10:37:30.268Z",
+   "started_at": "2026-12-30T15:26:34Z",
+   "finished_at": "2026-12-30T15:26:50.709Z",
    "result": "成功",
-   "runner": "本机任务",
-   "note": "当日第二次运行：GHANEPS、世界银行与 DGMarket 会员列表均已读取；新增 2 条，刷新 44 条核验日期。"
+   "runner": "GitHub Actions 云端",
+   "note": "云端更新：GHANEPS 新增 0、世界银行新增 0；DGMarket 与其他来源由本机任务读取。"
   },
   "dgmarket_authorized": true
  },
@@ -20,9 +20,9 @@
    "country": "GH",
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
-   "status": "已核验并更新",
-   "checked_at": "2026-12-30T10:37:29.701Z",
-   "note": "当日第二次读取当前招标列表 8 页（80 条）：今日早晨已新增 3 条、更新 1 条截止时间，本次无新增，23 条既有记录截止时间均未变。其余尚未截止且不在库的 15 条为家具、车辆、电脑、缝纫机等设备、药品试剂或工具，未收录。"
+   "status": "已核验无新增",
+   "checked_at": "2026-12-30T15:26:50.709Z",
+   "note": "云端读取当前招标列表 8 页（80 条）：自动新增 0 条工程类招标，刷新 0 条既有记录核验日期，跳过 36 条不在库且已截止的公告。"
   },
   {
    "id": "ppa",
@@ -241,8 +241,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
    "status": "已核验无新增",
-   "checked_at": "2026-12-30T10:37:29.701Z",
-   "note": "按国家读取世界银行公告 API，开放候选 3 条，均已在库。逐条核对既有开放公告 9 条，截止日期未变。"
+   "checked_at": "2026-12-30T15:26:50.709Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 3 条，自动新增 0 条。"
   },
   {
    "id": "wb-proc",
@@ -251,8 +251,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
    "status": "已核验无新增",
-   "checked_at": "2026-12-30T10:37:29.701Z",
-   "note": "按国家读取世界银行公告 API，开放候选 3 条，均已在库。逐条核对既有开放公告 9 条，截止日期未变。"
+   "checked_at": "2026-12-30T15:26:50.709Z",
+   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 3 条，自动新增 0 条。"
   },
   {
    "id": "afdb",
@@ -893,10 +893,10 @@
    "stage": "正式招标",
    "stage_note": "National Competitive Tendering；状态 Bid Submission",
    "published_at": "2026-11-27 17:46",
-   "deadline": "2026-12-30 16:00",
+   "deadline": "2027-01-14 16:00",
    "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4127789",
    "action": "登录 GHANEPS 下载招标文件，核对图纸、工程量、资质与保证金要求。",
-   "risk": "国内竞争性招标；金额未披露；招标文件细节未逐项核实。；GHANEPS 列表显示截止改为 2026-12-18 16:00（原 2026-12-14 16:00）；GHANEPS 列表显示截止改为 2026-12-30 16:00（原 2026-12-18 16:00）",
+   "risk": "国内竞争性招标；金额未披露；招标文件细节未逐项核实。；GHANEPS 列表显示截止改为 2026-12-18 16:00（原 2026-12-14 16:00）；GHANEPS 列表显示截止改为 2026-12-30 16:00（原 2026-12-18 16:00）；GHANEPS 列表显示截止改为 2027-01-14 16:00（原 2026-12-30 16:00）",
    "status": "开放中"
   },
   {
@@ -910,7 +910,7 @@
    "action": "下载招标文件，核对各标段资格要求（业绩、财务、保函）与工程量，评估是否联合体投标。",
    "risk": "截止时间 2026-12-30 12:00（当地时间，WAT）；以公告正文为准。",
    "verified_at": "2026-12-30",
-   "terminal_at": null,
+   "terminal_at": "2026-12-30T11:00:00.000Z",
    "added_at": "2026-12-02T04:51:34.862Z",
    "id": "638d5ed34e4b",
    "title": "凯比州23所中学建设（含4所初中、19所高中，分1-4标段）",
@@ -931,7 +931,7 @@
    "origin_type": "国际机构官方",
    "discovery": "世界银行采购公告 API（云端自动收录）",
    "verified_note": "2026-12-30 世界银行 API 核对，公告仍在列、截止日期未变",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "amount": "未披露",
@@ -942,7 +942,7 @@
    "dgmarket": false,
    "funder": "",
    "conditions": "",
-   "terminal_at": null,
+   "terminal_at": "2026-12-30T13:00:00.000Z",
    "added_at": "2026-12-04T08:06:47.905Z",
    "verified_at": "2026-12-30",
    "verified_note": "GHANEPS 官方列表 2026-12-30 仍在列，平台状态为“Bid Submission”",
@@ -965,7 +965,7 @@
    "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4163771",
    "action": "提交意向书（EOI），关注短名单与建议书邀请。",
    "risk": "咨询服务，非施工；需能源/油气审计相关资质与业绩。",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "amount": "未披露",
@@ -1728,7 +1728,7 @@
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；截止 2026-12-30 14:00。",
    "risk": "区县级小型土建工程，倾向本地承包商；金额未披露，以招标文件为准。",
    "verified_at": "2026-12-30",
-   "terminal_at": null,
+   "terminal_at": "2026-12-30T14:00:00.000Z",
    "added_at": "2026-12-16T03:04:35.980Z",
    "id": "e3ca4e192ec6",
    "title": "曼蓬-阿散蒂 Kofiase 综合诊所一层续建与竣工（I-B 期）",
@@ -1749,7 +1749,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-30 仍在列，平台状态为“Bid Submission”",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "加纳阿散蒂区曼蓬市（Woraso-B）",
@@ -1762,7 +1762,7 @@
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；截止 2026-12-30 14:00。",
    "risk": "区县级小型土建工程，倾向本地承包商；金额未披露，以招标文件为准。",
    "verified_at": "2026-12-30",
-   "terminal_at": null,
+   "terminal_at": "2026-12-30T14:00:00.000Z",
    "added_at": "2026-12-16T03:04:35.980Z",
    "id": "6402b46eb3e0",
    "title": "Woraso-B 2 间幼儿园教室楼及附属设施、1 口机井建设",
@@ -1784,7 +1784,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-30 仍在列，平台状态为“Bid Submission”",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "加纳阿散蒂区曼蓬市（Bunuso）",
@@ -1797,7 +1797,7 @@
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；截止 2026-12-30 14:00。",
    "risk": "区县级小型土建工程，倾向本地承包商；金额未披露，以招标文件为准。",
    "verified_at": "2026-12-30",
-   "terminal_at": null,
+   "terminal_at": "2026-12-30T14:00:00.000Z",
    "added_at": "2026-12-16T03:04:35.980Z",
    "id": "7e882d506804",
    "title": "Bunuso 小学 6 间教室楼及附属设施、1 口机井建设",
@@ -1819,7 +1819,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（云端自动收录）",
    "verified_note": "GHANEPS 官方列表 2026-12-30 仍在列，平台状态为“Bid Submission”",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "id": "gh4255886",
@@ -2215,7 +2215,7 @@
    "published_at": "",
    "conditions": "CAC 注册、完税证明、同类道路业绩、三年审计报表、银行资信证明、设备与人员清单；按规定提交不超过报价 2% 的投标担保。",
    "verified_at": "2026-12-24",
-   "terminal_at": null,
+   "terminal_at": "2026-12-30T13:00:00.000Z",
    "added_at": "2026-12-19T10:06:26.523Z",
    "sector_raw": "DGMarket 列表（本机人工分类）",
    "country": "NG",
@@ -2235,7 +2235,7 @@
    "url": "https://publicprocurement.org/ibarapa-east-local-government-area-oyo-state-invitation-to-tender-for-the-reconstruction-rehabilitation-of-two-2-road-projects-in-ibarapa-east-local-government-area-oyo-state/",
    "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119369132",
    "verified_note": "2026-12-24 读取转载全文，补充标段长度与截止时刻",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "id": "dg119173275",
