@@ -12,7 +12,7 @@
    "note": "当日第二次运行：GHANEPS、世界银行与 DGMarket 会员列表均已读取；新增 2 条，刷新 44 条核验日期。"
   },
   "dgmarket_authorized": true,
-  "built_at": "2026-12-30T10:37:30.448Z",
+  "built_at": "2026-12-30T10:38:41.730Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
