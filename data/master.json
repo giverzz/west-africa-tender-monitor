@@ -3,15 +3,15 @@
   "title": "西非工程机会",
   "schedule": "每日 07:30 Africa/Accra（UTC+0）",
   "timezone": "Africa/Accra",
-  "last_success_at": "2026-12-30T08:11:02.743Z",
+  "last_success_at": "2026-12-30T10:37:30.268Z",
   "last_run": {
-   "started_at": "2026-12-30T08:06:30Z",
-   "finished_at": "2026-12-30T08:11:02.743Z",
+   "started_at": "2026-12-30T10:30:44Z",
+   "finished_at": "2026-12-30T10:37:30.268Z",
    "result": "成功",
    "runner": "本机任务",
-   "note": "GHANEPS 与世界银行已读取；新增 3 条，截止时间变更 1 条，刷新 36 条核验日期；DGMarket 停在安全验证页，未读取。"
+   "note": "当日第二次运行：GHANEPS、世界银行与 DGMarket 会员列表均已读取；新增 2 条，刷新 44 条核验日期。"
   },
-  "dgmarket_authorized": false
+  "dgmarket_authorized": true
  },
  "sources": [
   {
@@ -21,8 +21,8 @@
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
    "status": "已核验并更新",
-   "checked_at": "2026-12-30T08:11:02.108Z",
-   "note": "读取当前招标列表 8 页（80 条）：新增 3 条（Krowor 市排水道路、卫生中心，海岸角大学开关柜）；Yunyoo 办公楼截止时间延至 2027-01-06 11:00；共刷新 20 条既有记录。Saabong 卫生站与 Berekum 办公楼两条在公开列表前 14 页未见，公开详情页转到登录页，未见取消公告，保留原记录并加注。其余尚未截止且不在库的 16 条为家具、车辆、电脑、缝纫机等设备、药品试剂、工具或软件续费，未收录。"
+   "checked_at": "2026-12-30T10:37:29.701Z",
+   "note": "当日第二次读取当前招标列表 8 页（80 条）：今日早晨已新增 3 条、更新 1 条截止时间，本次无新增，23 条既有记录截止时间均未变。其余尚未截止且不在库的 15 条为家具、车辆、电脑、缝纫机等设备、药品试剂或工具，未收录。"
   },
   {
    "id": "ppa",
@@ -31,8 +31,8 @@
    "kind": "官方",
    "url": "https://ppa.gov.gh/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-30T08:11:02.108Z",
-   "note": "主站可打开，首页与12 月 29 日快照相同；招标列表所在的 tenders.ppa.gov.gh 连接失败，未能筛查。"
+   "checked_at": "2026-12-30T10:37:29.701Z",
+   "note": "主站可打开，首页与今日早晨相同；招标列表所在的 tenders.ppa.gov.gh 连接失败，未能筛查。"
   },
   {
    "id": "mrh",
@@ -41,8 +41,8 @@
    "kind": "官方",
    "url": "https://bids.mrh.gov.gh/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-30T08:11:02.108Z",
-   "note": "门户可打开，首页内容与12 月 29 日快照相同，未返回任何招标条目，无法筛查。"
+   "checked_at": "2026-12-30T10:37:29.701Z",
+   "note": "门户可打开，首页与今日早晨相同，未返回任何招标条目，无法筛查。"
   },
   {
    "id": "gha",
@@ -51,8 +51,8 @@
    "kind": "官方",
    "url": "https://www.highways.gov.gh/tenders",
    "status": "已核验无新增",
-   "checked_at": "2026-12-30T08:11:02.108Z",
-   "note": "招标页与前一日相同，仍仅 1 条：JICA 资助沃尔特河新斜拉桥（GHA/HO/TRC/02/2026），2026-10-22 已截止，无新公告。"
+   "checked_at": "2026-12-30T10:37:29.701Z",
+   "note": "招标页仍仅 1 条：JICA 资助沃尔特河新斜拉桥（GHA/HO/TRC/02/2026），2026-10-22 已截止，无新公告。"
   },
   {
    "id": "vra",
@@ -61,8 +61,8 @@
    "kind": "官方",
    "url": "https://www.vra.com/media/tenders.php",
    "status": "已核验无新增",
-   "checked_at": "2026-12-30T08:11:02.108Z",
-   "note": "招标列表第一页（共 12 页）与12 月 29 日快照相同，无新公告；在库的两条 Kpong 大坝项目不在第一页，未翻后续页。"
+   "checked_at": "2026-12-30T10:37:29.701Z",
+   "note": "招标列表第一页（共 12 页）与今日早晨相同，无新公告；未翻后续页。"
   },
   {
    "id": "dnccp",
@@ -71,8 +71,8 @@
    "kind": "官方",
    "url": "https://dnccp.gouv.tg/",
    "status": "已核验无新增",
-   "checked_at": "2026-12-30T08:11:02.108Z",
-   "note": "首页正文与12 月 29 日快照相同，未见新招标公告。"
+   "checked_at": "2026-12-30T10:37:29.701Z",
+   "note": "首页正文与今日早晨相同，未见新招标公告。"
   },
   {
    "id": "osmapt",
@@ -81,8 +81,8 @@
    "kind": "官方",
    "url": "https://osmapt.arcop.tg/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-30T08:11:02.108Z",
-   "note": "osmapt.arcop.tg 首页可打开，内容与12 月 29 日快照相同，未逐条筛查（此前核实公开页只有登录入口）。"
+   "checked_at": "2026-12-30T10:37:29.701Z",
+   "note": "osmapt.arcop.tg 首页可打开，内容与今日早晨相同，未逐条筛查（此前核实公开页只有登录入口）。"
   },
   {
    "id": "arcop",
@@ -131,7 +131,7 @@
    "kind": "官方",
    "url": "https://www.ceet.tg/tg/?cat=15",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-30T08:11:02.108Z",
+   "checked_at": "2026-12-30T10:37:29.701Z",
    "note": "页面可打开，但内容由脚本加载，未读到招标条目。"
   },
   {
@@ -141,7 +141,7 @@
    "kind": "官方",
    "url": "https://at2er.tg/",
    "status": "已核验无新增",
-   "checked_at": "2026-12-30T08:11:02.108Z",
+   "checked_at": "2026-12-30T10:37:29.701Z",
    "note": "读取官网文章接口最新 15 篇标题，最近一条为 2026-09-24 的项目监测评价咨询征集，无新公告。"
   },
   {
@@ -151,8 +151,8 @@
    "kind": "辅助",
    "url": "https://intercom.tg/opportunites/appels-d-offres",
    "status": "已核验无新增",
-   "checked_at": "2026-12-30T08:11:02.108Z",
-   "note": "第一页公告与12 月 29 日快照相比没有新增招标条目；未翻后续页。"
+   "checked_at": "2026-12-30T10:37:29.701Z",
+   "note": "第一页公告与今日早晨相同，无新增；未翻后续页。"
   },
   {
    "id": "nocopo",
@@ -161,7 +161,7 @@
    "kind": "官方",
    "url": "https://bppweb.webhostingng.org/nigeria-open-contracting-portal/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-30T08:11:02.108Z",
+   "checked_at": "2026-12-30T10:37:29.701Z",
    "note": "门户可打开，列表动态加载，未读到条目。"
   },
   {
@@ -171,8 +171,8 @@
    "kind": "官方",
    "url": "https://www.bpp.gov.ng/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-30T08:11:02.108Z",
-   "note": "官网可打开，首页正文与12 月 29 日快照相同，未逐页筛查。"
+   "checked_at": "2026-12-30T10:37:29.701Z",
+   "note": "官网可打开，首页正文与今日早晨相同，未逐页筛查。"
   },
   {
    "id": "rea",
@@ -181,8 +181,8 @@
    "kind": "官方",
    "url": "https://www.rea.gov.ng/tenders",
    "status": "已核验无新增",
-   "checked_at": "2026-12-30T08:11:02.108Z",
-   "note": "本次恢复访问，招标页显示“No opportunities found”，当前没有招标。"
+   "checked_at": "2026-12-30T10:37:29.701Z",
+   "note": "招标页正文与今日早晨相同，显示“No opportunities found”，当前没有招标。"
   },
   {
    "id": "nep",
@@ -191,8 +191,8 @@
    "kind": "官方",
    "url": "https://nep.rea.gov.ng/resource-hub.html",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-30T08:11:02.108Z",
-   "note": "页面与12 月 29 日快照相同；采购公告栏文件未逐个打开。"
+   "checked_at": "2026-12-30T10:37:29.701Z",
+   "note": "页面与今日早晨相同；采购公告栏文件未逐个打开。"
   },
   {
    "id": "nddc",
@@ -201,7 +201,7 @@
    "kind": "官方",
    "url": "https://eprocurement.nddc.gov.ng/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-30T08:11:02.108Z",
+   "checked_at": "2026-12-30T10:37:29.701Z",
    "note": "门户可打开，内容由脚本加载，未读到招标条目。"
   },
   {
@@ -211,7 +211,7 @@
    "kind": "官方",
    "url": "https://lagosppa.gov.ng/tenders/",
    "status": "已核验无新增",
-   "checked_at": "2026-12-30T08:11:02.108Z",
+   "checked_at": "2026-12-30T10:37:29.701Z",
    "note": "读取官网最新文章标题，最近一条采购公告为 2026-12-16（LAMATA 紫线，已在库），无新增。"
   },
   {
@@ -231,8 +231,8 @@
    "kind": "辅助",
    "url": "https://publicprocurement.org/",
    "status": "已核验无新增",
-   "note": "读取 2026-12-24 以来的 9 条，新出现 2 条（2026-12-29：私营禽舍建材询价、FAO 旱季农资分发服务），均不属于工程采购，未收录。非官方转载站。",
-   "checked_at": "2026-12-30T08:11:02.108Z"
+   "note": "读取 2026-12-24 以来的 9 条，与今日早晨相同，无新增工程公告。非官方转载站。",
+   "checked_at": "2026-12-30T10:37:29.701Z"
   },
   {
    "id": "wb-opps",
@@ -241,7 +241,7 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
    "status": "已核验无新增",
-   "checked_at": "2026-12-30T08:11:02.108Z",
+   "checked_at": "2026-12-30T10:37:29.701Z",
    "note": "按国家读取世界银行公告 API，开放候选 3 条，均已在库。逐条核对既有开放公告 9 条，截止日期未变。"
   },
   {
@@ -251,7 +251,7 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
    "status": "已核验无新增",
-   "checked_at": "2026-12-30T08:11:02.108Z",
+   "checked_at": "2026-12-30T10:37:29.701Z",
    "note": "按国家读取世界银行公告 API，开放候选 3 条，均已在库。逐条核对既有开放公告 9 条，截止日期未变。"
   },
   {
@@ -261,7 +261,7 @@
    "kind": "国际机构",
    "url": "https://www.afdb.org/en/documents/category/procurement-notices",
    "status": "已核验无新增",
-   "checked_at": "2026-12-30T08:11:02.108Z",
+   "checked_at": "2026-12-30T10:37:29.701Z",
    "note": "用 ego 浏览器读取采购公告列表第一页，没有加纳、多哥、尼日利亚项目；页面首条日期为 2025-01-23，列表可能未及时更新，更早页面未翻阅。"
   },
   {
@@ -271,7 +271,7 @@
    "kind": "国际机构",
    "url": "https://www.afdb.org/en/documents/category/general-procurement-notices",
    "status": "已核验无新增",
-   "checked_at": "2026-12-30T08:11:02.108Z",
+   "checked_at": "2026-12-30T10:37:29.701Z",
    "note": "用 ego 浏览器读取总采购公告列表第一页（最新 2026-12-17），没有加纳、多哥、尼日利亚项目；更早页面未翻阅。"
   },
   {
@@ -301,8 +301,8 @@
    "kind": "国际机构",
    "url": "https://www.ungm.org/Public/Notice",
    "status": "已核验无新增",
-   "checked_at": "2026-12-30T08:11:02.108Z",
-   "note": "用 ego 浏览器按加纳、多哥、尼日利亚筛选近 8 天公告并滚动读取结果（去重后 11 条）：无三国境内的工程招标；IOM 两条施工招标分别位于刚果（金）和中非，未收录。"
+   "checked_at": "2026-12-30T10:37:29.701Z",
+   "note": "用 ego 浏览器按加纳、多哥、尼日利亚筛选近 8 天公告：较今日早晨只多 1 条疫苗采购，无三国境内的工程招标。"
   },
   {
    "id": "dgmarket",
@@ -310,9 +310,9 @@
    "country": "MULTI",
    "kind": "会员",
    "url": "https://www.dgmarket.com/tenders/list.do?sub=tenders-in-Africa&locationISO=_s&updatedId=1w",
-   "status": "未获授权",
-   "checked_at": "2026-12-30T08:11:02.108Z",
-   "note": "2026-12-30 用 ego 浏览器打开会员列表时页面停在安全验证，按规则未尝试通过，本次未读取。既有 DGMarket 记录未从 DGMarket 复核；上次成功读取为 2026-12-27。"
+   "status": "已核验并更新",
+   "checked_at": "2026-12-30T10:37:29.701Z",
+   "note": "今日早晨停在安全验证，本次会员会话正常，读取近一周列表 152 条（多哥近一周为空）：新增 2 条（Coginta 警务所与和平中心、NAMA 机场工程），均已核到采购方官网；Coginta 六处哨所记录改用官网链接；给 4 条 GHANEPS 记录补了交叉链接；既有记录 10 条仍在列。其中 101 条为采购计划，未作为招标收录。"
   }
  ],
  "items": [
@@ -1114,7 +1114,7 @@
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与工程量；属国内竞争性招标，外资承包商需确认是否可参与。",
    "risk": "来自 GHANEPS 官方列表，工程范围依据标题整理，金额未披露，需以招标文件为准。 GHANEPS 已把截止时间由 2026-12-23 16:00 改为 2026-12-30 10:00，投标前请再核对。 2026-12-30 在 GHANEPS 公开列表前 14 页未见本公告，公开详情页转到登录页；未见取消公告，原因不明，投标前须登录平台确认。",
    "verified_at": "2026-12-29",
-   "terminal_at": null,
+   "terminal_at": "2026-12-30T10:00:00.000Z",
    "added_at": "2026-12-09T08:03:51.997Z",
    "id": "35aaf35c5a5f",
    "title": "萨邦·宗戈（Saabong Zngo）社区卫生服务站（CHPS）及职工宿舍建设",
@@ -1135,7 +1135,7 @@
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（本机任务）",
    "verified_note": "GHANEPS 官方列表 2026-12-29 仍在列，平台状态为“Bid Submission”",
-   "status": "开放中"
+   "status": "已截止（待评审）"
   },
   {
    "location": "加纳博诺大区贝雷库姆",
@@ -1181,7 +1181,7 @@
    ],
    "sector_raw": "DGMarket 列表（本机人工分类）",
    "entity": "Coginta Ghana LBG",
-   "location": "加纳（ASM 矿区及边境走廊，具体地点见招标文件）",
+   "location": "加纳萨凡纳大区（Savannah Region），具体地点见招标文件",
    "scope": "新建 6 处联合安全、边境管控与小规模采矿执法哨所，用于加强安全与环境执法机构在 ASM 矿区及边境走廊的作业能力。",
    "ref_no": "",
    "stage": "正式招标",
@@ -1189,18 +1189,18 @@
    "published_at": "",
    "deadline": "2026-12-31",
    "amount": "未披露",
-   "url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118807450",
-   "origin": "DGMarket",
-   "origin_type": "会员来源",
+   "url": "https://coginta.org/en/calls-for-tenders/",
+   "origin": "Coginta",
+   "origin_type": "国际机构官方",
    "discovery": "DGMarket 会员公告",
    "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=118807450",
    "dgmarket": true,
    "funder": "国际发展项目（资助方未在摘要中披露）",
    "conditions": "",
-   "action": "查找采购方原始公告或联系采购方获取招标文件，核实资格、截止时间与提交方式后再决定是否参与。",
-   "risk": "仅见于 DGMarket，需以采购方文件为准；未找到采购方原始公告链接，发布日期未知。",
-   "verified_at": "2026-12-09",
-   "verified_note": "2026-12-09 ego 浏览器读取 DGMarket 会员公告页摘要",
+   "action": "在 Coginta 官网招标页下载招标文件，立即核实递交时刻、资格与提交方式；距截止仅剩一天。",
+   "risk": "官网只写截止日期 2026-12-31，未写具体时刻；招标文件压缩包本次未下载，资格与保证金要求未核。",
+   "verified_at": "2026-12-30",
+   "verified_note": "2026-12-30 在采购方 Coginta 官网招标页核到本项目，截止日期 2026-12-31 一致",
    "terminal_at": null,
    "added_at": "2026-12-09T09:49:25.478Z",
    "status": "开放中"
@@ -1302,7 +1302,7 @@
    "action": "登录 GHANEPS 下载招标文件，核实资格、保证金与未完工程量。",
    "risk": "金额未披露；仅读取列表字段，具体范围以招标文件为准。 GHANEPS 已把截止时间由 2026-12-30 11:00 改为 2027-01-06 11:00，投标前请再核对。",
    "verified_at": "2026-12-30",
-   "verified_note": "2026-12-30 核对 GHANEPS 公告详情页：截止时间由 2026-12-30 11:00 延至 2027-01-06 11:00，状态为“Bid Submission”",
+   "verified_note": "GHANEPS 官方列表 2026-12-30 仍在列，平台状态为“Bid Submission”",
    "terminal_at": null,
    "added_at": "2026-12-10T08:24:17.753Z",
    "status": "开放中"
@@ -2670,8 +2670,8 @@
    "conditions": "",
    "terminal_at": null,
    "added_at": "2026-12-24T10:51:31.774Z",
-   "verified_at": "2026-12-29",
-   "verified_note": "2026-12-29 转载站公告仍在列",
+   "verified_at": "2026-12-30",
+   "verified_note": "2026-12-30 DGMarket 会员列表仍在列，截止日期未变",
    "id": "dg119628095",
    "title": "卡诺州 Nassarawa 地方政府：箱涵、12 口手压井、校舍修缮等工程资格预审",
    "sectors": [
@@ -2706,8 +2706,8 @@
    "conditions": "CAC 注册、近三年完税、养老金、ITF、NSITF 合规证明，BPP 承包商数据库登记（IRR），审计报表、银行资信及同类业绩。标书费 1 万奈拉；每家只能投一份标书。",
    "terminal_at": null,
    "added_at": "2026-12-24T10:51:31.774Z",
-   "verified_at": "2026-12-29",
-   "verified_note": "2026-12-29 转载站公告仍在列",
+   "verified_at": "2026-12-30",
+   "verified_note": "2026-12-30 DGMarket 会员列表仍在列，截止日期未变",
    "id": "dg119628099",
    "title": "克罗斯河州 Obudu 联邦教育学院：职业中心修缮及太阳能供电安装（标段 1）",
    "sectors": [
@@ -3187,8 +3187,8 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（本机任务）",
-   "dgmarket_url": "",
-   "dgmarket": false,
+   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119748793",
+   "dgmarket": true,
    "funder": "",
    "conditions": "国内竞争性招标；投标参与费 1,000 加纳塞地；需提交投标保证金；2027-01-22 10:30 开标。",
    "action": "澄清期 2026-12-30 10:30 即截止，有意投标应立即登录 GHANEPS 下载招标文件，核实资格、保证金与工程量。",
@@ -3216,11 +3216,11 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（本机任务）",
-   "dgmarket_url": "",
-   "dgmarket": false,
+   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119801785",
+   "dgmarket": true,
    "funder": "",
    "verified_at": "2026-12-30",
-   "verified_note": "2026-12-30 读取 GHANEPS 公告详情页，状态为“Bid Submission”",
+   "verified_note": "GHANEPS 官方列表 2026-12-30 仍在列，平台状态为“Bid Submission”",
    "terminal_at": null,
    "added_at": "2026-12-30T08:11:02.108Z",
    "entity": "Krowor Municipal Assembly",
@@ -3251,11 +3251,11 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（本机任务）",
-   "dgmarket_url": "",
-   "dgmarket": false,
+   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119801781",
+   "dgmarket": true,
    "funder": "",
    "verified_at": "2026-12-30",
-   "verified_note": "2026-12-30 读取 GHANEPS 公告详情页，状态为“Bid Submission”",
+   "verified_note": "GHANEPS 官方列表 2026-12-30 仍在列，平台状态为“Bid Submission”",
    "terminal_at": null,
    "added_at": "2026-12-30T08:11:02.108Z",
    "entity": "Krowor Municipal Assembly",
@@ -3285,11 +3285,11 @@
    "origin": "GHANEPS",
    "origin_type": "政府官方",
    "discovery": "GHANEPS 当前招标列表（本机任务）",
-   "dgmarket_url": "",
-   "dgmarket": false,
+   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119801789",
+   "dgmarket": true,
    "funder": "",
    "verified_at": "2026-12-30",
-   "verified_note": "2026-12-30 读取 GHANEPS 公告详情页，状态为“Bid Submission”",
+   "verified_note": "GHANEPS 官方列表 2026-12-30 仍在列，平台状态为“Bid Submission”",
    "terminal_at": null,
    "added_at": "2026-12-30T08:11:02.108Z",
    "id": "gh4309071",
@@ -3308,6 +3308,75 @@
    "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4309071",
    "title_original": "Procurement of 12KVA Metal Clad Switch Gear",
    "published_at": "2026-12-29 10:33",
+   "status": "开放中"
+  },
+  {
+   "ref_no": "",
+   "stage": "正式招标",
+   "published_at": "",
+   "amount": "未披露",
+   "discovery": "DGMarket 会员公告",
+   "dgmarket": true,
+   "verified_at": "2026-12-30",
+   "terminal_at": null,
+   "added_at": "2026-12-30T10:37:29.701Z",
+   "sector_raw": "DGMarket 列表（本机人工分类）",
+   "id": "dg119737377",
+   "country": "GH",
+   "sectors": [
+    "建筑基础设施"
+   ],
+   "title": "加纳北部 7 处社区警务所、4 处社区和平中心建设及博诺大区和平委员会办公室翻修",
+   "title_original": "Construction of 7 community police posts and 4 community peace centers in the Northern, North-East, Upper East and Upper West regions, and renovation of the Bono Regional Peace Council office, Ghana",
+   "entity": "Coginta Ghana LBG",
+   "location": "加纳北部、东北、上东、上西大区及博诺大区",
+   "scope": "新建 7 处社区警务所和 4 处社区和平中心（北部、东北、上东、上西大区），并翻修博诺大区和平委员会办公室。",
+   "stage_note": "Coginta 官网 Calls for tenders；DGMarket 类型：Invitation for Bids；DGMarket 收录 2026-12-28",
+   "deadline": "2027-02-05",
+   "url": "https://coginta.org/en/calls-for-tenders/",
+   "origin": "Coginta",
+   "origin_type": "国际机构官方",
+   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119737377",
+   "funder": "",
+   "conditions": "",
+   "action": "在 Coginta 官网招标页下载招标文件（Tender.zip），核实分标、资格、保证金、递交时刻与方式。",
+   "risk": "官网只写截止日期，未写具体时刻；招标文件压缩包本次未下载，分标、资格与保证金要求未核；工地分散在多个大区，需考虑运输与安保成本。",
+   "verified_note": "2026-12-30 核对 Coginta 官网招标页，标题与截止日期 2027-02-05 一致",
+   "status": "开放中"
+  },
+  {
+   "ref_no": "",
+   "stage": "正式招标",
+   "published_at": "",
+   "amount": "未披露",
+   "discovery": "DGMarket 会员公告",
+   "dgmarket": true,
+   "verified_at": "2026-12-30",
+   "terminal_at": null,
+   "added_at": "2026-12-30T10:37:29.701Z",
+   "sector_raw": "DGMarket 列表（本机人工分类）",
+   "id": "dg119737770",
+   "country": "NG",
+   "sectors": [
+    "建筑基础设施",
+    "电力电气"
+   ],
+   "title": "尼日利亚空域管理局（NAMA）2026 年自筹资金项目：机场技术楼、住宅及发电机、UPS、稳压器安装（标段 3–8）",
+   "title_original": "NAMA - Invitation to Tender for 2026 Internally Generated Revenue (IGR) Capital Appropriated Projects",
+   "entity": "Nigerian Airspace Management Agency (NAMA)",
+   "location": "尼日利亚迈杜古里、阿布贾、奥韦里国际机场（设备标段地点公告未载明）",
+   "scope": "工程类标段：标段 3 静态自动稳压器（AVR）供货安装；标段 4 发电机采购安装；标段 5 UPS 采购安装；标段 6 迈杜古里国际机场技术楼；标段 7 阿布贾国际机场两居室半独立平房；标段 8 奥韦里国际机场三居室平房。标段 1 深循环蓄电池和标段 2 计算机设备属货物采购。",
+   "stage_note": "Invitation to Tender；DGMarket 标为 National procurement，按标段分列 8 条（119737639–642、119737768–771），收录 2026-12-28；公告未载明发布日期",
+   "deadline": "2027-01-11 10:00",
+   "url": "https://nama.gov.ng/wp-content/uploads/2026/12/2026-IGR-ADVERT.pdf",
+   "origin": "NAMA",
+   "origin_type": "政府官方",
+   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119737770",
+   "funder": "NAMA 2026 年自筹收入（IGR）资本预算",
+   "conditions": "公告 C 节要求提交（缺任一项可能被取消资格）：CAC 注册及章程、2023–2025 年完税证明、增值税登记、PENCOM、ITF、NSITF 证明、BPP 承包商数据库登记（IRR 或证书）、2023–2025 年审计报表、近 3 年同类业绩、银行资信函、设备证明、宣誓书；设备供货另需原厂授权；联营体需 MOU。C 节第 18 条要求随财务标提交报价的 2%（原文未写明形式）。F 节：每家公司最多投 2 个标段。",
+   "action": "招标文件免费，可到 NAMA 采购部或官网领取；技术标与财务标分开密封，一正两副，财务标另附 U 盘电子版；2027-01-11 10:00 前送 NAMA 总部附楼（ICMC Mediation House, KM 9 Umaru Musa Yar’adua Expressway）。先向 NAMA 确认 2% 的形式和 2027 年证照要求。",
+   "risk": "公告要求多项证照有效至 2026-12-31，而截止日在 2027 年 1 月，需确认是否要换新证；资格要求以尼日利亚本地注册公司为前提；金额未披露；迈杜古里工地需评估安保风险。",
+   "verified_note": "2026-12-30 读取 NAMA 官网招标公告 PDF 全文，标段与截止时间已核",
    "status": "开放中"
   }
  ]
