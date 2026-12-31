@@ -12,7 +12,7 @@
    "note": "GHANEPS 与世界银行均已读取；新增 3 条，核对既有记录 44 条，截止时间变更 1 条。DGMarket 停在安全验证，AfDB 与 UNGM 列表未读取。"
   },
   "dgmarket_authorized": false,
-  "built_at": "2026-12-31T08:05:49.152Z",
+  "built_at": "2026-12-31T08:06:47.353Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
