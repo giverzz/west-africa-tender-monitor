@@ -2926,5 +2926,37 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-28T10:00:00.000Z",
   "purged_at": "2026-12-31T15:36:55.803Z"
+ },
+ {
+  "id": "wbOP00484938",
+  "title": "纳萨拉瓦州 30 所初高中学校建设（5个标段）",
+  "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484938",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-29T11:00:00.000Z",
+  "purged_at": "2027-01-01T15:57:52.488Z"
+ },
+ {
+  "id": "423dd51d112a",
+  "title": "达格贝（Dangbe）社区卫生服务站（CHPS）及两居室职工宿舍建设与家具配置",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4194116",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-29T10:00:00.000Z",
+  "purged_at": "2027-01-01T15:57:52.488Z"
+ },
+ {
+  "id": "dg119173275",
+  "title": "尼日利亚约贝州卫生厅：Damaturu 护理助产学院肾病科（肾脏护理）大楼施工",
+  "url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119173275",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-28T22:59:00.000Z",
+  "purged_at": "2027-01-01T15:57:52.488Z"
+ },
+ {
+  "id": "ppNBSA",
+  "title": "尼日利亚国家血液服务局：阿布贾血液中心与国家战略血液储备总部建设及监理",
+  "url": "https://publicprocurement.org/national-blood-service-agency-abuja-invitation-to-tender-for-the-execution-of-projects-for-2026-budget-of-national-blood-service-agency-nbsa/",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-29T11:00:00.000Z",
+  "purged_at": "2027-01-01T15:57:52.488Z"
  }
 ]
