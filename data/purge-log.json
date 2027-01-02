@@ -2974,5 +2974,61 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-29T22:59:00.000Z",
   "purged_at": "2027-01-02T08:03:36.947Z"
+ },
+ {
+  "id": "638d5ed34e4b",
+  "title": "凯比州23所中学建设（含4所初中、19所高中，分1-4标段）",
+  "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484408",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-30T11:00:00.000Z",
+  "purged_at": "2027-01-02T14:44:47.240Z"
+ },
+ {
+  "id": "gh4163771",
+  "title": "加纳天然气输送公司（Ghana Gas）技术与运营审计咨询",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4163771",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-30T13:00:00.000Z",
+  "purged_at": "2027-01-02T14:44:47.240Z"
+ },
+ {
+  "id": "35aaf35c5a5f",
+  "title": "萨邦·宗戈（Saabong Zngo）社区卫生服务站（CHPS）及职工宿舍建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4193135",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-30T10:00:00.000Z",
+  "purged_at": "2027-01-02T14:44:47.240Z"
+ },
+ {
+  "id": "e3ca4e192ec6",
+  "title": "曼蓬-阿散蒂 Kofiase 综合诊所一层续建与竣工（I-B 期）",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4245762",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-30T14:00:00.000Z",
+  "purged_at": "2027-01-02T14:44:47.240Z"
+ },
+ {
+  "id": "6402b46eb3e0",
+  "title": "Woraso-B 2 间幼儿园教室楼及附属设施、1 口机井建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4245634",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-30T14:00:00.000Z",
+  "purged_at": "2027-01-02T14:44:47.240Z"
+ },
+ {
+  "id": "7e882d506804",
+  "title": "Bunuso 小学 6 间教室楼及附属设施、1 口机井建设",
+  "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4243762",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-30T14:00:00.000Z",
+  "purged_at": "2027-01-02T14:44:47.240Z"
+ },
+ {
+  "id": "dg119369132",
+  "title": "尼日利亚奥约州 Ibarapa East 地方政府：两条道路重建/修复",
+  "url": "https://publicprocurement.org/ibarapa-east-local-government-area-oyo-state-invitation-to-tender-for-the-reconstruction-rehabilitation-of-two-2-road-projects-in-ibarapa-east-local-government-area-oyo-state/",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-30T13:00:00.000Z",
+  "purged_at": "2027-01-02T14:44:47.240Z"
  }
 ]
