@@ -2958,5 +2958,21 @@
   "status": "已截止（待评审）",
   "terminal_at": "2026-12-29T11:00:00.000Z",
   "purged_at": "2027-01-01T15:57:52.488Z"
+ },
+ {
+  "id": "dg119068621",
+  "title": "三角洲州住房部：工程项目实施招标（新建与修缮）",
+  "url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119068621",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-29T22:59:00.000Z",
+  "purged_at": "2027-01-02T08:03:36.947Z"
+ },
+ {
+  "id": "dg119068622",
+  "title": "三角洲州高等教育部：三角洲州立理工学院（Otefe-Oghara）女生宿舍建设",
+  "url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119068622",
+  "status": "已截止（待评审）",
+  "terminal_at": "2026-12-29T22:59:00.000Z",
+  "purged_at": "2027-01-02T08:03:36.947Z"
  }
 ]

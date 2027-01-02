@@ -5,14 +5,14 @@
   "timezone": "Africa/Accra",
   "last_success_at": "2027-01-01T15:57:52.438Z",
   "last_run": {
-   "started_at": "2027-01-01T15:57:47Z",
-   "finished_at": "2027-01-01T15:57:52.438Z",
-   "result": "成功",
-   "runner": "GitHub Actions 云端",
-   "note": "云端更新：GHANEPS 新增 0、世界银行新增 0；DGMarket 与其他来源由本机任务读取。"
+   "started_at": "2027-01-02T08:00:29Z",
+   "finished_at": "2027-01-02T08:03:36.785Z",
+   "result": "失败",
+   "runner": "本机任务",
+   "note": "核心来源 GHANEPS 拒绝自动化访问，未读到数据；世界银行已读取。新增 0 条，核对既有记录 23 条。DGMarket 与 AfDB 停在安全验证。GHANEPS 最近一次实际读到数据是 2026-12-31。"
   },
   "dgmarket_authorized": false,
-  "built_at": "2027-01-01T15:57:52.488Z",
+  "built_at": "2027-01-02T08:03:36.947Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
@@ -23,8 +23,8 @@
    "kind": "官方",
    "url": "https://www.ghaneps.gov.gh/epps/home.do",
    "status": "访问失败",
-   "checked_at": "2027-01-01T15:57:52.438Z",
-   "note": "云端读取失败：无数据；保留既有记录。"
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "网站拒绝自动化访问（返回“Request Rejected”页面），读到 0 条，未绕过。既有 GHANEPS 记录及其核验日期保留，截止时间如有变更本站可能尚未反映，投标前请在官网核对。"
   },
   {
    "id": "ppa",
@@ -33,8 +33,8 @@
    "kind": "官方",
    "url": "https://ppa.gov.gh/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-31T08:05:48.265Z",
-   "note": "主站可打开，首页与昨日相同；招标列表所在的 tenders.ppa.gov.gh 连接失败，未能筛查。"
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "主站可打开，首页与 2026-12-31 相同；招标列表所在的 tenders.ppa.gov.gh 连接失败，未能筛查。"
   },
   {
    "id": "mrh",
@@ -43,8 +43,8 @@
    "kind": "官方",
    "url": "https://bids.mrh.gov.gh/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-31T08:05:48.265Z",
-   "note": "门户可打开，首页与昨日相同，未返回任何招标条目，无法筛查。"
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "门户可打开，首页与 2026-12-31 相同，未返回任何招标条目，无法筛查。"
   },
   {
    "id": "gha",
@@ -52,9 +52,9 @@
    "country": "GH",
    "kind": "官方",
    "url": "https://www.highways.gov.gh/tenders",
-   "status": "已核验无新增",
-   "checked_at": "2026-12-31T08:05:48.265Z",
-   "note": "招标页与昨日相同，仍仅 1 条已截止公告（沃尔特河新斜拉桥，2026-10-22 截止）。"
+   "status": "访问失败",
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "网站安全证书已过期，未读取（不关闭证书校验）。"
   },
   {
    "id": "vra",
@@ -62,9 +62,9 @@
    "country": "GH",
    "kind": "官方",
    "url": "https://www.vra.com/media/tenders.php",
-   "status": "已核验无新增",
-   "checked_at": "2026-12-31T08:05:48.265Z",
-   "note": "招标列表第一页与昨日相同，无新公告；未翻后续页。"
+   "status": "访问失败",
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "网站安全证书与域名不符，未读取（不关闭证书校验）。"
   },
   {
    "id": "dnccp",
@@ -73,8 +73,8 @@
    "kind": "官方",
    "url": "https://dnccp.gouv.tg/",
    "status": "已核验无新增",
-   "checked_at": "2026-12-31T08:05:48.265Z",
-   "note": "首页正文与昨日相同，未见新招标公告。"
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "首页正文与 2026-12-31 相同，未见新招标公告。"
   },
   {
    "id": "osmapt",
@@ -83,8 +83,8 @@
    "kind": "官方",
    "url": "https://osmapt.arcop.tg/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-31T08:05:48.265Z",
-   "note": "osmapt.arcop.tg 首页可打开，内容与昨日相同，未逐条筛查（此前核实公开页只有登录入口）。"
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "首页可打开，内容与 2026-12-31 相同，未逐条筛查（此前核实公开页只有登录入口）。"
   },
   {
    "id": "arcop",
@@ -133,7 +133,7 @@
    "kind": "官方",
    "url": "https://www.ceet.tg/tg/?cat=15",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-31T08:05:48.265Z",
+   "checked_at": "2027-01-02T08:03:35.993Z",
    "note": "页面可打开，但内容由脚本加载，未读到招标条目。"
   },
   {
@@ -143,7 +143,7 @@
    "kind": "官方",
    "url": "https://at2er.tg/",
    "status": "已核验无新增",
-   "checked_at": "2026-12-31T08:05:48.265Z",
+   "checked_at": "2027-01-02T08:03:35.993Z",
    "note": "读取官网文章接口最新 15 篇标题，最近一条为 2026-09-24，无新公告。"
   },
   {
@@ -153,8 +153,8 @@
    "kind": "辅助",
    "url": "https://intercom.tg/opportunites/appels-d-offres",
    "status": "已核验无新增",
-   "checked_at": "2026-12-31T08:05:48.265Z",
-   "note": "第一页公告与昨日相同，无新增；未翻后续页。"
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "第一页公告与 2026-12-31 相同，无新增；未翻后续页。"
   },
   {
    "id": "nocopo",
@@ -163,7 +163,7 @@
    "kind": "官方",
    "url": "https://bppweb.webhostingng.org/nigeria-open-contracting-portal/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-31T08:05:48.265Z",
+   "checked_at": "2027-01-02T08:03:35.993Z",
    "note": "门户可打开，列表动态加载，未读到条目。"
   },
   {
@@ -173,8 +173,8 @@
    "kind": "官方",
    "url": "https://www.bpp.gov.ng/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-31T08:05:48.265Z",
-   "note": "官网可打开，首页正文较昨日无新增内容，未逐页筛查。"
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "官网可打开，首页未见招标类新增内容，未逐页筛查。"
   },
   {
    "id": "rea",
@@ -183,8 +183,8 @@
    "kind": "官方",
    "url": "https://www.rea.gov.ng/tenders",
    "status": "已核验无新增",
-   "checked_at": "2026-12-31T08:05:48.265Z",
-   "note": "招标页正文与昨日相同，当前没有招标。"
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "招标页正文与 2026-12-31 相同，当前没有招标。"
   },
   {
    "id": "nep",
@@ -193,8 +193,8 @@
    "kind": "官方",
    "url": "https://nep.rea.gov.ng/resource-hub.html",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-31T08:05:48.265Z",
-   "note": "页面与昨日相同；采购公告栏文件未逐个打开。"
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "页面与 2026-12-31 相同；采购公告栏文件未逐个打开。"
   },
   {
    "id": "nddc",
@@ -203,7 +203,7 @@
    "kind": "官方",
    "url": "https://eprocurement.nddc.gov.ng/",
    "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-31T08:05:48.265Z",
+   "checked_at": "2027-01-02T08:03:35.993Z",
    "note": "门户可打开，内容由脚本加载，未读到招标条目。"
   },
   {
@@ -213,8 +213,8 @@
    "kind": "官方",
    "url": "https://lagosppa.gov.ng/tenders/",
    "status": "已核验无新增",
-   "checked_at": "2026-12-31T08:05:48.265Z",
-   "note": "读取官网最新 15 篇文章标题，最近一条为 2026-12-16（LAMATA 紫线，已在库），无新增。"
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "读取官网最新 15 篇文章标题，与 2026-12-31 相同，无新增。"
   },
   {
    "id": "ferma",
@@ -232,9 +232,9 @@
    "country": "NG",
    "kind": "辅助",
    "url": "https://publicprocurement.org/",
-   "status": "已核验并更新",
-   "note": "读取最新 30 条：新增 2 条（约贝州达马图鲁道路排水；SAPZ 六州设计咨询，后者已核到项目官网）。非官方转载站。",
-   "checked_at": "2026-12-31T08:05:48.265Z"
+   "status": "已核验无新增",
+   "note": "读取最新 40 条：2026-12-31 之后新出现的 2 条为美国使领馆垃圾清运和活动服务，不属工程范围；核对 12 条既有记录仍在列。非官方转载站。",
+   "checked_at": "2027-01-02T08:03:35.993Z"
   },
   {
    "id": "wb-opps",
@@ -243,8 +243,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/opportunities",
    "status": "已核验无新增",
-   "checked_at": "2027-01-01T15:57:52.438Z",
-   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 3 条，自动新增 0 条。"
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "按国家读取世界银行公告 API，开放候选 3 条，均已在库。核对既有开放公告 8 条，截止日期未变。"
   },
   {
    "id": "wb-proc",
@@ -253,8 +253,8 @@
    "kind": "国际机构",
    "url": "https://projects.worldbank.org/en/projects-operations/procurement",
    "status": "已核验无新增",
-   "checked_at": "2027-01-01T15:57:52.438Z",
-   "note": "云端按加纳/多哥/尼日利亚读取世界银行采购公告 API，开放工程类候选 3 条，自动新增 0 条。"
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "按国家读取世界银行公告 API，开放候选 3 条，均已在库。核对既有开放公告 8 条，截止日期未变。"
   },
   {
    "id": "afdb",
@@ -263,8 +263,8 @@
    "kind": "国际机构",
    "url": "https://www.afdb.org/en/documents/category/procurement-notices",
    "status": "访问失败",
-   "checked_at": "2026-12-31T08:05:48.265Z",
-   "note": "直接访问返回 403；ego 浏览器任务空间在本次运行中已结束，未再使用。既有记录保留。"
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "返回 403 人机验证页，未读取（不绕过验证）。既有记录保留。"
   },
   {
    "id": "afdb-gpn",
@@ -273,8 +273,8 @@
    "kind": "国际机构",
    "url": "https://www.afdb.org/en/documents/category/general-procurement-notices",
    "status": "访问失败",
-   "checked_at": "2026-12-31T08:05:48.265Z",
-   "note": "直接访问返回 403；ego 浏览器任务空间在本次运行中已结束，未再使用。既有记录保留。"
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "返回 403 人机验证页，未读取（不绕过验证）。既有记录保留。"
   },
   {
    "id": "wapp",
@@ -302,9 +302,9 @@
    "country": "MULTI",
    "kind": "国际机构",
    "url": "https://www.ungm.org/Public/Notice",
-   "status": "可访问，未逐条筛查",
-   "checked_at": "2026-12-31T08:05:48.265Z",
-   "note": "ego 浏览器任务空间在本次运行中已结束，未再使用，未能按国家筛查公告列表；只复核了库中 2 条公告的详情页，截止日期未变。"
+   "status": "已核验无新增",
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "按加纳、多哥、尼日利亚筛选 2026-12-25 以来发布的公告：无三国工程或能源类公告（尼日利亚 2 条为送水和垃圾清运）。另复核库中 2 条公告，截止日期未变。"
   },
   {
    "id": "dgmarket",
@@ -313,8 +313,8 @@
    "kind": "会员",
    "url": "https://www.dgmarket.com/tenders/list.do?sub=tenders-in-Africa&locationISO=_s&updatedId=1w",
    "status": "未获授权",
-   "checked_at": "2026-12-31T08:05:48.265Z",
-   "note": "停在安全验证页面，未读取（不绕过验证）；随后ego 浏览器任务空间在本次运行中已结束，未再使用。既有 DGMarket 记录及其核验日期保留。"
+   "checked_at": "2027-01-02T08:03:35.993Z",
+   "note": "停在安全验证页面，未读取（不绕过验证）。既有 DGMarket 记录及其核验日期保留。"
   }
  ],
  "items": [
@@ -1018,8 +1018,8 @@
    "conditions": "",
    "terminal_at": null,
    "added_at": "2026-12-04T08:06:47.905Z",
-   "verified_at": "2026-12-31",
-   "verified_note": "2026-12-31 世界银行 API 核对，公告仍在列、截止日期未变",
+   "verified_at": "2027-01-02",
+   "verified_note": "2027-01-02 世界银行 API 核对，公告仍在列、截止日期未变",
    "id": "wbOP00480632",
    "title": "多哥 161 kV Légbassito—Notsè—Kpalimé 输电线路及变电站工程（设计、供货与安装，2个标段）",
    "country": "TG",
@@ -1053,7 +1053,7 @@
    "conditions": "",
    "action": "下载招标文件，核实本标包（UPG-L9）工程量、资格要求和投标保证金；截止时间按公告为 GMT 2027-01-14 10:00。",
    "risk": "世行资助国内竞争性招标，需满足资格与本地经验要求；金额未披露。",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "terminal_at": null,
    "added_at": "2026-12-07T20:57:00.369Z",
    "id": "18f0c806f584",
@@ -1074,7 +1074,7 @@
    "origin": "世界银行",
    "origin_type": "国际机构官方",
    "discovery": "世界银行采购公告 API（云端自动收录）",
-   "verified_note": "2026-12-31 世界银行 API 核对，公告仍在列、截止日期未变",
+   "verified_note": "2027-01-02 世界银行 API 核对，公告仍在列、截止日期未变",
    "status": "开放中",
    "completeness": 11,
    "deadline_ms": 1799920800000
@@ -1444,7 +1444,7 @@
    "conditions": "",
    "terminal_at": null,
    "added_at": "2026-12-12T08:07:38.662Z",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "id": "wbOP00485667",
    "title": "多哥 PASLT 项目：11 万延米 54 kg 钢轨供货（国际竞争性招标）",
    "title_original": "FOURNITURES DE 110.000 METRES LINEAIRES DE RAIL DE 54 KG",
@@ -1470,7 +1470,7 @@
    "funder": "世界银行 IDA（信贷 8056-TG / 8057-TG）",
    "action": "向多哥交通部 PRMP（sprmpmtraf@gmail.com）书面索取法文招标文件；需制造商授权，CIP 洛美港交货；纸质密封递交，不接受电子投标。",
    "risk": "世界银行官方公告；为货物供货（铁路钢轨/轨枕），需具备制造商授权，适合有铁路材料供货渠道的企业；截止时间为洛美当地时间（GMT）。",
-   "verified_note": "2026-12-31 世界银行 API 核对，公告仍在列、截止日期未变",
+   "verified_note": "2027-01-02 世界银行 API 核对，公告仍在列、截止日期未变",
    "status": "开放中",
    "completeness": 11,
    "deadline_ms": 1800266400000
@@ -1480,7 +1480,7 @@
    "conditions": "",
    "terminal_at": null,
    "added_at": "2026-12-12T08:07:38.662Z",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "id": "wbOP00484857",
    "title": "多哥 PASLT 项目：11 万根整体式混凝土轨枕（含扣件系统）供货（国际竞争性招标）",
    "title_original": "FOURNITURE DE 110.000 TRAVERSES EN BETON MONOBLOC",
@@ -1506,7 +1506,7 @@
    "funder": "世界银行 IDA（信贷 8056-TG / 8057-TG）",
    "action": "向多哥交通部 PRMP（sprmpmtraf@gmail.com）书面索取法文招标文件；需制造商授权，CIP 洛美港交货；纸质密封递交，不接受电子投标。",
    "risk": "世界银行官方公告；为货物供货（铁路钢轨/轨枕），需具备制造商授权，适合有铁路材料供货渠道的企业；截止时间为洛美当地时间（GMT）。",
-   "verified_note": "2026-12-31 世界银行 API 核对，公告仍在列、截止日期未变",
+   "verified_note": "2027-01-02 世界银行 API 核对，公告仍在列、截止日期未变",
    "status": "开放中",
    "completeness": 11,
    "deadline_ms": 1800871200000
@@ -1516,7 +1516,7 @@
    "conditions": "州政府承包商登记、CAC 注册、有效完税证明、DSIR 卡、同类业绩与财务能力证明；标书费 15 万奈拉；标书一式两份密封递交。",
    "terminal_at": null,
    "added_at": "2026-12-12T08:07:38.662Z",
-   "verified_at": "2026-12-24",
+   "verified_at": "2027-01-02",
    "id": "dg118914128",
    "title": "三角洲州中小学教育部：10 个地点中学教室、实验室与配套设施新建和修缮（新一批）",
    "title_original": "Delta State Ministry Of Primary And Secondary Education-Invitation To Tender For The Execution Of Projects",
@@ -1542,7 +1542,7 @@
    "funder": "州政府",
    "action": "到阿萨巴（Asaba）教育部招标委员会秘书处购买标书，并先踏勘现场。2027-01-06 10:00 开标。",
    "risk": "州级小型分散工程，金额未披露。原文来自转载站 Public Procurement NG，不是采购方官网，投标前须向采购方核实。",
-   "verified_note": "2026-12-24 读取 DGMarket 会员公告及转载全文；截止时间由 2026-12-21 更新为新一批的 2027-01-05 12:00",
+   "verified_note": "2027-01-02 转载站公告仍在列",
    "status": "开放中",
    "completeness": 9,
    "deadline_ms": 1799146800000
@@ -1621,78 +1621,6 @@
    "deadline_ms": 1799449140000
   },
   {
-   "amount": "未披露",
-   "conditions": "",
-   "terminal_at": "2026-12-29T22:59:00.000Z",
-   "added_at": "2026-12-12T08:07:38.662Z",
-   "verified_at": "2026-12-14",
-   "id": "dg119068621",
-   "title": "三角洲州住房部：工程项目实施招标（新建与修缮）",
-   "title_original": "Delta State Ministry Of Housing-Invitation To Tender For The Execution Of Projects",
-   "country": "NG",
-   "sectors": [
-    "建筑基础设施"
-   ],
-   "sector_raw": "DGMarket 列表（本机人工分类）",
-   "entity": "Delta State Ministry of Housing",
-   "location": "尼日利亚三角洲州",
-   "scope": "三角洲州住房部部级招标委员会邀请承包商投标执行一批工程项目，类别为“施工与工程 / 修复与翻新”，具体标包需见原公告。",
-   "ref_no": "",
-   "stage": "正式招标",
-   "stage_note": "DGMarket 类型：Invitation for Bids；类别 Construction & Engineering, Rehabilitation/Renovation；摘要所示原广告日期 2026-12-10；DGMarket 收录 2026-12-11",
-   "published_at": "",
-   "deadline": "2026-12-29",
-   "url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119068621",
-   "origin": "DGMarket",
-   "origin_type": "会员来源",
-   "discovery": "DGMarket 会员公告",
-   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119068621",
-   "dgmarket": true,
-   "funder": "州政府",
-   "action": "查找采购方原始公告或联系采购方获取招标文件，核实资格、截止时间与提交方式后再决定是否参与。",
-   "risk": "仅见于 DGMarket，需以采购方文件为准；未找到采购方原始公告链接，发布日期未知。",
-   "verified_note": "2026-12-12 ego 浏览器读取 DGMarket 会员公告页摘要",
-   "status": "已截止（待评审）",
-   "completeness": 9,
-   "deadline_ms": 1798585140000
-  },
-  {
-   "amount": "未披露",
-   "conditions": "",
-   "terminal_at": "2026-12-29T22:59:00.000Z",
-   "added_at": "2026-12-12T08:07:38.662Z",
-   "verified_at": "2026-12-14",
-   "id": "dg119068622",
-   "title": "三角洲州高等教育部：三角洲州立理工学院（Otefe-Oghara）女生宿舍建设",
-   "title_original": "Delta State Ministry Of Higher Education-Invitation To Tender For The Construction Of Female Student Hostel At Delta State Polytechnic, Otefe-Oghara",
-   "country": "NG",
-   "sectors": [
-    "建筑基础设施"
-   ],
-   "sector_raw": "DGMarket 列表（本机人工分类）",
-   "entity": "Delta State Ministry of Higher Education",
-   "location": "尼日利亚三角洲州 Otefe-Oghara",
-   "scope": "在三角洲州立理工学院（Otefe-Oghara 校区）新建女生宿舍楼。",
-   "ref_no": "",
-   "stage": "正式招标",
-   "stage_note": "DGMarket 类型：Invitation for Bids；类别 Construction & Engineering；摘要所示原广告日期 2026-12-10；DGMarket 收录 2026-12-11",
-   "published_at": "",
-   "deadline": "2026-12-29",
-   "url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119068622",
-   "origin": "DGMarket",
-   "origin_type": "会员来源",
-   "discovery": "DGMarket 会员公告",
-   "dgmarket_url": "https://www.dgmarket.com/tenders/np-notice.do?keywords=&noticeId=119068622",
-   "dgmarket": true,
-   "funder": "州政府",
-   "action": "查找采购方原始公告或联系采购方获取招标文件，核实资格、截止时间与提交方式后再决定是否参与。",
-   "risk": "仅见于 DGMarket，需以采购方文件为准；未找到采购方原始公告链接，发布日期未知。",
-   "verified_note": "2026-12-12 ego 浏览器读取 DGMarket 会员公告页摘要",
-   "status": "已截止（待评审）",
-   "completeness": 9,
-   "deadline_ms": 1798585140000
-  },
-  {
    "location": "尼日利亚 SPIN 项目模式 1、模式 2 灌溉区",
    "ref_no": "FMWR&S/SPIN/QCBS/CS/2026/37",
    "amount": "未披露",
@@ -1702,7 +1630,7 @@
    "conditions": "",
    "action": "按公告要求向联邦水资源与卫生部 SPIN 项目办提交意向书（公司简介、类似灌溉/用水者协会/地籍测绘业绩、关键人员），截止前核实提交地址与方式。",
    "risk": "世界银行官方公告；属咨询服务，偏重社会与机构建设，工程施工内容少；截止时间为尼日利亚当地时间（WAT）。",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "terminal_at": null,
    "added_at": "2026-12-12T23:17:53.407Z",
    "id": "225819054ded",
@@ -1724,7 +1652,7 @@
    "origin": "世界银行",
    "origin_type": "国际机构官方",
    "discovery": "世界银行采购公告 API（云端自动收录）",
-   "verified_note": "2026-12-31 世界银行 API 核对，公告仍在列、截止日期未变",
+   "verified_note": "2027-01-02 世界银行 API 核对，公告仍在列、截止日期未变",
    "status": "开放中",
    "completeness": 11,
    "deadline_ms": 1799326800000
@@ -2049,8 +1977,8 @@
    "conditions": "需在 IOM 供应商门户注册（新供应商需先注册）后响应；具体资格要求以招标文件为准。",
    "action": "在 IOM 供应商门户注册并下载招标文件，安排现场踏勘；截止 2027-01-10 23:59（GMT）。",
    "risk": "小型单体涵洞工程、工期短，位于加纳北部安全敏感地区；金额未披露，适合本地合作伙伴，以 IOM 招标文件为准。",
-   "verified_at": "2026-12-31",
-   "verified_note": "2026-12-31 复核 UNGM 公告详情页，截止日期未变",
+   "verified_at": "2027-01-02",
+   "verified_note": "2027-01-02 复核 UNGM 公告详情页，截止日期未变",
    "terminal_at": null,
    "added_at": "2026-12-18T08:06:34.995Z",
    "status": "开放中",
@@ -2360,7 +2288,7 @@
    "conditions": "需制造商授权；投标保证金 3,500 万 FCFA（约 53,357 欧元）；纸质密封递交，不接受电子投标。",
    "terminal_at": null,
    "added_at": "2026-12-23T08:08:21.681Z",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "id": "wbOP00487405",
    "title": "多哥 PASLT 项目：31 组 54 kg 钢轨道岔供货（国际竞争性招标）",
    "title_original": "FOURNITURES DE 31 APPAREILS DE VOIE DE 54 KG",
@@ -2384,7 +2312,7 @@
    "funder": "世界银行 IDA（信贷 8056-TG / 8057-TG）",
    "action": "向多哥交通部 PRMP（sprmpmtraf@gmail.com）书面索取法文招标文件（免费电邮发送），可与同项目钢轨、轨枕两个供货包一并评估。",
    "risk": "货物供货合同，适合有铁路道岔供货渠道的企业；金额未披露，以招标文件为准。",
-   "verified_note": "2026-12-31 世界银行 API 核对，公告仍在列、截止日期未变",
+   "verified_note": "2027-01-02 世界银行 API 核对，公告仍在列、截止日期未变",
    "status": "开放中",
    "completeness": 11,
    "deadline_ms": 1800871200000
@@ -2396,7 +2324,7 @@
    "conditions": "至少 10 年环境与社会评估经验，至少 5 份国际金融机构资助的电力或线性工程环评业绩（须附完工证明）；外国咨询机构须联合多哥认可的本国机构或至少一名认可的本国顾问。",
    "terminal_at": null,
    "added_at": "2026-12-23T08:08:21.681Z",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "country": "TG",
    "sectors": [
     "工程咨询",
@@ -2412,7 +2340,7 @@
    "discovery": "世界银行采购公告 API 关键词查询（区域项目，国家字段为“西部和中部非洲”）",
    "funder": "世界银行 IDA（IDA-D8270，项目 P167569 BEST / P515184 RAISE）",
    "stage_note": "Request for Expression of Interest；按咨询顾问资质选择（CQS）；公告落款 2026-12-12，世界银行网站 2026-12-13 上线",
-   "verified_note": "2026-12-31 世界银行 API 核对，公告仍在列、截止日期未变",
+   "verified_note": "2027-01-02 世界银行 API 核对，公告仍在列、截止日期未变",
    "id": "wbOP00487193",
    "title": "多哥 5 个大区电网扩展与加密工程环境与社会影响评估（EIES）咨询意向征集",
    "title_original": "Preparation of Environmental and Social Impact Assessment (ESIA) in Togo",
@@ -2433,7 +2361,7 @@
    "conditions": "至少 10 年环境与社会研究经验，近 10 年至少 3 项国际金融机构资助的线性或电力工程安置计划业绩（须附完工证明）；能同时投入两个全国性工作组和一个双语综合组。",
    "terminal_at": null,
    "added_at": "2026-12-23T08:08:21.681Z",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "country": "TG",
    "sectors": [
     "工程咨询",
@@ -2449,7 +2377,7 @@
    "discovery": "世界银行采购公告 API 关键词查询（区域项目，国家字段为“西部和中部非洲”）",
    "funder": "世界银行 IDA（IDA-D8270，项目 P167569 BEST / P515184 RAISE）",
    "stage_note": "Request for Expression of Interest；按咨询顾问资质选择（CQS）；公告落款 2026-12-12，世界银行网站 2026-12-13 上线",
-   "verified_note": "2026-12-31 世界银行 API 核对，公告仍在列、截止日期未变",
+   "verified_note": "2027-01-02 世界银行 API 核对，公告仍在列、截止日期未变",
    "id": "wbOP00487195",
    "title": "多哥 5 个大区电力接入工程移民安置行动计划（PAR）编制咨询意向征集",
    "title_original": "Preparation of Resettlement Action Plans (RAPs) in Togo",
@@ -2470,7 +2398,7 @@
    "conditions": "至少完成 UNGM 基础级（Basic）注册；只接受通过 UNGM 门户提交的投标。",
    "terminal_at": null,
    "added_at": "2026-12-23T08:08:21.681Z",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "id": "ungm326047",
    "title": "尼日利亚包奇、贡贝、吉加瓦、卡诺、约贝州社区苗圃围栏建设",
    "title_original": "ITB (2026/FRNIR/FRNIR/138560) - Fencing of Community Nursery in Bauchi, Gombe, Jigawa, Kano and Yobe State.",
@@ -2494,7 +2422,7 @@
    "funder": "",
    "action": "注册或登录 UNGM 下载招标文件，核实各州工程量与标段划分。",
    "risk": "小型分散工程，涉及尼日利亚东北部安全敏感州；工程量与金额未披露。",
-   "verified_note": "2026-12-31 复核 UNGM 公告详情页，截止日期未变",
+   "verified_note": "2027-01-02 复核 UNGM 公告详情页，截止日期未变",
    "status": "开放中",
    "completeness": 11,
    "deadline_ms": 1799942400000
@@ -2590,8 +2518,8 @@
    "conditions": "州政府承包商登记、CAC 注册、有效完税证明、DSIR 卡、同类业绩与财务能力证明；标书费 15 万奈拉；标书一式两份密封递交。",
    "terminal_at": null,
    "added_at": "2026-12-24T10:51:31.774Z",
-   "verified_at": "2026-12-24",
-   "verified_note": "2026-12-24 读取转载公告全文",
+   "verified_at": "2027-01-02",
+   "verified_note": "2027-01-02 转载站公告仍在列",
    "id": "dg119369139",
    "title": "三角洲州中小学教育部：Aniocha North 与 Ughelli North 小学教室楼新建与修缮",
    "sectors": [
@@ -2626,8 +2554,8 @@
    "conditions": "公告写明主要通过国内公开竞争性采购进行，适用世界银行采购规则第 7 版。",
    "terminal_at": null,
    "added_at": "2026-12-24T10:51:31.774Z",
-   "verified_at": "2026-12-31",
-   "verified_note": "2026-12-31 转载站公告仍在列",
+   "verified_at": "2027-01-02",
+   "verified_note": "2027-01-02 转载站公告仍在列",
    "id": "dg119448256",
    "title": "尼日利亚 RAAMP-SU 项目：至少 3,000 km 农村道路升级修复及设计监理总采购公告",
    "sectors": [
@@ -2663,8 +2591,8 @@
    "conditions": "仅限尼日利亚本土注册建筑师事务所：执业至少 15 年，近 10 年至少 10 项同类业绩，须有 ARCON 注册。",
    "terminal_at": null,
    "added_at": "2026-12-24T10:51:31.774Z",
-   "verified_at": "2026-12-31",
-   "verified_note": "2026-12-31 转载站公告仍在列",
+   "verified_at": "2027-01-02",
+   "verified_note": "2027-01-02 转载站公告仍在列",
    "id": "dg119513940",
    "title": "尼日利亚国家人权委员会：总部、州办事处及 Karu 会议中心等基建项目施工监理咨询意向征集",
    "sectors": [
@@ -2700,8 +2628,8 @@
    "conditions": "",
    "terminal_at": null,
    "added_at": "2026-12-24T10:51:31.774Z",
-   "verified_at": "2026-12-31",
-   "verified_note": "2026-12-31 转载站公告仍在列",
+   "verified_at": "2027-01-02",
+   "verified_note": "2027-01-02 转载站公告仍在列",
    "id": "dg119628095",
    "title": "卡诺州 Nassarawa 地方政府：箱涵、12 口手压井、校舍修缮等工程资格预审",
    "sectors": [
@@ -2738,8 +2666,8 @@
    "conditions": "CAC 注册、近三年完税、养老金、ITF、NSITF 合规证明，BPP 承包商数据库登记（IRR），审计报表、银行资信及同类业绩。标书费 1 万奈拉；每家只能投一份标书。",
    "terminal_at": null,
    "added_at": "2026-12-24T10:51:31.774Z",
-   "verified_at": "2026-12-31",
-   "verified_note": "2026-12-31 转载站公告仍在列",
+   "verified_at": "2027-01-02",
+   "verified_note": "2027-01-02 转载站公告仍在列",
    "id": "dg119628099",
    "title": "克罗斯河州 Obudu 联邦教育学院：职业中心修缮及太阳能供电安装（标段 1）",
    "sectors": [
@@ -2775,8 +2703,8 @@
    "conditions": "CAC 注册、近三年完税、养老金、ITF、NSITF 合规证明，BPP 承包商数据库登记（IRR），审计报表、银行资信及同类业绩。每标段标书费 1 万奈拉；每家最多投 2 个标段。",
    "terminal_at": null,
    "added_at": "2026-12-24T10:51:31.774Z",
-   "verified_at": "2026-12-31",
-   "verified_note": "2026-12-31 转载站公告仍在列",
+   "verified_at": "2027-01-02",
+   "verified_note": "2027-01-02 转载站公告仍在列",
    "id": "ppNIFOR2026",
    "title": "尼日利亚油棕研究所 NIFOR：道路、排水防蚀、太阳能水井等 5 个工程标段",
    "sectors": [
@@ -2814,8 +2742,8 @@
    "conditions": "CAC 注册、三年完税证明、财务能力和同类业绩。",
    "terminal_at": "2026-12-30T22:59:00.000Z",
    "added_at": "2026-12-24T10:51:31.774Z",
-   "verified_at": "2026-12-31",
-   "verified_note": "2026-12-31 转载站公告仍在列",
+   "verified_at": "2027-01-02",
+   "verified_note": "2027-01-02 转载站公告仍在列",
    "id": "ppIbadanNW",
    "title": "奥约州 Ibadan North West 地方政府：Danax—Oke-Padre—Ogunpa River 沿线道路沥青路面工程",
    "sectors": [
@@ -2850,8 +2778,8 @@
    "conditions": "向有融资能力和建筑开发业绩的公司及联合体开放，接受国际投资方。",
    "terminal_at": null,
    "added_at": "2026-12-24T10:51:31.774Z",
-   "verified_at": "2026-12-31",
-   "verified_note": "2026-12-31 转载站公告仍在列",
+   "verified_at": "2027-01-02",
+   "verified_note": "2027-01-02 转载站公告仍在列",
    "id": "ppOyoHousing",
    "title": "奥约州住房公司：Ajoda 与 Owode 住宅区土地开发 PPP 意向征集",
    "sectors": [
@@ -2988,8 +2916,8 @@
    "sector_raw": "转载公告（本机人工分类）",
    "terminal_at": null,
    "added_at": "2026-12-25T08:06:51.031Z",
-   "verified_at": "2026-12-31",
-   "verified_note": "2026-12-31 转载站公告仍在列",
+   "verified_at": "2027-01-02",
+   "verified_note": "2027-01-02 转载站公告仍在列",
    "id": "ppIseyinRoad",
    "title": "奥约州 Iseyin 地方政府：Ajepero 村至 Aweni 农场道路沥青罩面（3.0 km）",
    "title_original": "Iseyin Local Government Iseyin, Oyo State-Invitation To Tender For The Execution Of Projects",
@@ -3024,8 +2952,8 @@
    "sector_raw": "转载公告（本机人工分类）",
    "terminal_at": "2026-12-31T11:00:00.000Z",
    "added_at": "2026-12-25T08:06:51.031Z",
-   "verified_at": "2026-12-31",
-   "verified_note": "2026-12-31 转载站公告仍在列",
+   "verified_at": "2027-01-02",
+   "verified_note": "2027-01-02 转载站公告仍在列",
    "id": "ppCATAI277",
    "title": "博尔诺州 Monguno RRR 营地：太阳能机井、20,000 升水塔、管网及围栏",
    "title_original": "Drilling of a Solar-Motorised Borehole, 20,000-Litre Stanchion, Reticulation and Fencing at RRR Camp, Monguno, Borno State",
@@ -3238,7 +3166,7 @@
    "amount": "未披露",
    "discovery": "DGMarket 会员公告",
    "dgmarket": true,
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "terminal_at": null,
    "added_at": "2026-12-30T10:37:29.701Z",
    "sector_raw": "DGMarket 列表（本机人工分类）",
@@ -3262,7 +3190,7 @@
    "conditions": "",
    "action": "在 Coginta 官网招标页下载招标文件（Tender.zip），核实分标、资格、保证金、递交时刻与方式。",
    "risk": "官网只写截止日期，未写具体时刻；招标文件压缩包本次未下载，分标、资格与保证金要求未核；工地分散在多个大区，需考虑运输与安保成本。",
-   "verified_note": "2026-12-31 复核 Coginta 官网招标页，截止日期未变",
+   "verified_note": "2027-01-02 复核 Coginta 官网招标页，截止日期未变",
    "status": "开放中",
    "completeness": 9,
    "deadline_ms": 1801871940000
@@ -3346,7 +3274,7 @@
    "dgmarket": false,
    "terminal_at": null,
    "added_at": "2026-12-31T08:05:48.265Z",
-   "verified_at": "2026-12-31",
+   "verified_at": "2027-01-02",
    "id": "ppYobeRoads",
    "country": "NG",
    "sectors": [
@@ -3372,7 +3300,7 @@
    "conditions": "公告要求提交：CAC 注册证书、2023–2025 年公司所得税完税证明、2023–2025 年审计报表、公司简介、银行资信函等财务能力证明、约贝州公共采购局登记证明。招标文件费 15 万奈拉，不退；投标有效期最长 120 天。",
    "action": "尽快联系约贝州工程部常务秘书办公室购买招标文件，并确认实际截止日；标书一式两份密封递交，按较早的 2027-01-11 12:00 准备。",
    "risk": "公告自相矛盾：正文写 2027-01-11 12:00 截止并开标，文末计划表写 2027-01-12，本站按较早日期记录。金额未披露；达马图鲁位于东北部，需先评估安保。原文来自转载站，未找到采购方官网公告，投标前须向采购方核实。",
-   "verified_note": "2026-12-31 读取转载公告全文；约贝州政府官网返回 503，未能核对原件",
+   "verified_note": "2027-01-02 转载站公告仍在列",
    "status": "开放中",
    "completeness": 10,
    "deadline_ms": 1799665200000
@@ -3423,7 +3351,7 @@
    "funder": "",
    "conditions": "",
    "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "云端自动收录，中文标题与工程范围待人工复核；金额未披露。",
+   "risk": "云端自动收录，中文标题与工程范围待复核：2027-01-02 GHANEPS 拒绝自动读取，未能打开原公告核实；金额未披露。",
    "verified_at": "2026-12-31",
    "terminal_at": null,
    "added_at": "2026-12-31T15:36:55.756Z",
@@ -3460,7 +3388,7 @@
    "funder": "",
    "conditions": "",
    "action": "自动收录：登录官方平台下载招标文件，核实资格、保证金与工程量。",
-   "risk": "云端自动收录，中文标题与工程范围待人工复核；金额未披露。",
+   "risk": "云端自动收录，中文标题与工程范围待复核：2027-01-02 GHANEPS 拒绝自动读取，未能打开原公告核实；金额未披露。",
    "verified_at": "2026-12-31",
    "terminal_at": null,
    "added_at": "2026-12-31T15:36:55.756Z",
