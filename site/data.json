@@ -12,7 +12,7 @@
    "note": "核心来源 GHANEPS 拒绝自动化访问，未读到数据；世界银行已读取。新增 0 条，核对既有记录 23 条。DGMarket 与 AfDB 停在安全验证。GHANEPS 最近一次实际读到数据是 2026-12-31。"
   },
   "dgmarket_authorized": false,
-  "built_at": "2027-01-02T08:03:36.947Z",
+  "built_at": "2027-01-02T08:04:21.834Z",
   "purge_rule": "终态（已授标/已取消/已截止）满 72 小时自动删除"
  },
  "sources": [
